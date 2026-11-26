@@ -27,7 +27,7 @@ It is a guide and a code base to copy from, not a hosted product.
 | **Theme** | Measured colour, type, radius, shadow and layout tokens: [`docs/THEME_TOKENS.md`](docs/THEME_TOKENS.md) |
 | **Customizer** | Every Settings option and how to add more: [`docs/CUSTOMIZER.md`](docs/CUSTOMIZER.md) |
 | **Icons** | 178 (99 Solar + 79 Tabler) icons used, with copyable names, previews and full Solar and Tabler name lists: [`icons/`](icons) |
-| **Images** | 139 image slots, each with placement, purpose, type, size and format: [`docs/IMAGE_SPECIFICATIONS.md`](docs/IMAGE_SPECIFICATIONS.md) |
+| **Images** | 139 image slots, each with placement, purpose, type, size and format: [`docs/IMAGE_SPECIFICATIONS.md`](docs/IMAGE_SPECIFICATIONS.md); plain-language shopping list with AI prompts: [`docs/IMAGES_TO_CREATE.md`](docs/IMAGES_TO_CREATE.md) |
 | **Coverage** | Status of all 158 reference screenshots (19 match, 121 close, 18 partial, each with a note): [`reference/coverage.json`](reference/coverage.json) |
 
 

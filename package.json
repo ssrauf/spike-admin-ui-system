@@ -14,7 +14,7 @@
     "lint": "eslint .",
     "icons:solar": "node scripts/build-solar-subset.mjs",
     "docs:icons": "node scripts/generate-icon-catalog.mjs",
-    "docs:images": "node scripts/generate-image-specs.mjs",
+    "docs:images": "node scripts/generate-image-specs.mjs && node scripts/generate-image-checklist.mjs",
     "docs": "npm run icons:solar && npm run docs:icons && npm run docs:images && npm run docs:index && npm run docs:palette",
     "docs:index": "node scripts/generate-index-docs.mjs",
     "docs:palette": "node scripts/generate-palette.mjs"
