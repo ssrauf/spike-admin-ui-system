@@ -92,6 +92,10 @@ customising table); export it from the group's `index.ts`; add a demo page and r
 list it in `docs/COMPONENTS.md` ("Extra components"); run `npm run docs`. Example: `ThemeRevealToggle` (animated
 light/dark mode switch) in `src/components/animated/theme-reveal-toggle/`.
 
+### Pull supplied components from their source (do not recreate)
+
+When the user provides a component repository or registry, first retrieve the exact source components. Do not recreate them from screenshots, rewrite them, or combine them into a replacement component. Keep every component as a separate file and preserve its original groups/categories. Use the repository's documented installation method (for example, the shadcn CLI); verify resulting source against upstream if the installer transforms it. Add attribution/licence notes and a directory README with component names and import paths. If the repository is private and cannot be accessed, skip it and tell the user rather than approximating it. Example: `src/modules/hugeicons-animated/`.
+
 ### Verify visually against a reference screenshot
 
 ```bash

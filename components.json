@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "new-york",
+  "rsc": false,
+  "tsx": true,
+  "tailwind": {
+    "config": "",
+    "css": "",
+    "baseColor": "neutral",
+    "cssVariables": false
+  },
+  "aliases": {
+    "components": "src/modules/hugeicons-animated",
+    "ui": "src/modules/hugeicons-animated",
+    "lib": "src/lib",
+    "hooks": "src/modules/hugeicons-animated/hooks",
+    "utils": "src/lib/utils"
+  },
+  "registries": {
+    "@hugeicons-animated": "https://hugeicons-animated.com/r/{name}.json"
+  }
+}

@@ -23,11 +23,11 @@ It is a guide and a code base to copy from, not a hosted product.
 |---|---|
 | **Reference** | 158 screenshots in [`reference/screenshots/`](reference/screenshots) (lossless WebP), each mapped to the code that rebuilds it in [`docs/SCREENSHOT_INDEX.md`](docs/SCREENSHOT_INDEX.md) |
 | **Pages** | 108 routes in 20 feature modules: [`docs/ROUTES.md`](docs/ROUTES.md) |
-| **Components** | 214 commented component files: [`docs/COMPONENT_INDEX.md`](docs/COMPONENT_INDEX.md) |
+| **Components** | 214 Spike/Materialm UI component files: [`docs/COMPONENT_INDEX.md`](docs/COMPONENT_INDEX.md), plus 26 separate source-pulled animated icon components |
 | **Theme** | Measured colour, type, radius, shadow and layout tokens: [`docs/THEME_TOKENS.md`](docs/THEME_TOKENS.md) |
 | **Extra components** | Components added beyond the screenshots, each named and documented: **ThemeRevealToggle** (animated light/dark mode switch with a blob page reveal), see [`docs/COMPONENTS.md`](docs/COMPONENTS.md#extra-components-not-in-the-reference-screenshots) |
 | **Customizer** | Every Settings option and how to add more: [`docs/CUSTOMIZER.md`](docs/CUSTOMIZER.md) |
-| **Icons** | 178 (99 Solar + 79 Tabler) icons used, with copyable names, previews and full Solar and Tabler name lists: [`icons/`](icons) |
+| **Icons** | 178 used icons (99 Solar + 79 Tabler), with copyable names, previews and full name lists: [`icons/`](icons); plus a grouped, copyable list of the [26 source-pulled animated Hugeicons](icons/HUGEICONS_ANIMATED.md) |
 | **Images** | 139 image slots, each with placement, purpose, type, size and format: [`docs/IMAGE_SPECIFICATIONS.md`](docs/IMAGE_SPECIFICATIONS.md); plain-language shopping list with AI prompts: [`docs/IMAGES_TO_CREATE.md`](docs/IMAGES_TO_CREATE.md) |
 | **Coverage** | Status of all 158 reference screenshots (19 match, 121 close, 18 partial, each with a note): [`reference/coverage.json`](reference/coverage.json) |
 
@@ -42,6 +42,10 @@ for reference, and full-page screenshots of the original are in `reference/mater
 
 **Licence note:** WrapPixel's product page states "MIT License", but the GitHub repository ships **no LICENSE file**.
 Treat it as MIT-advertised, keep the attribution, credit WrapPixel, and confirm with the vendor before publishing or selling anything derived from it.
+
+## Source-pulled animated icons
+
+The guide-listed **26 Hugeicons Animated** icons have been pulled from the public shadcn registry and preserved as individual source files in five category folders: [`src/modules/hugeicons-animated/`](src/modules/hugeicons-animated/README.md). The project does not re-create their SVGs. To repeat the exact install, use [`scripts/install-hugeicons-animated.sh`](scripts/install-hugeicons-animated.sh); source and MIT attribution are recorded in [`vendor/hugeicons-animated/ATTRIBUTION.md`](vendor/hugeicons-animated/ATTRIBUTION.md).
 
 ## Quick start
 
