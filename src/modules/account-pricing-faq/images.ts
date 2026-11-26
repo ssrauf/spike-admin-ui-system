@@ -1,0 +1,98 @@
+/**
+ * Image slots — module: account-pricing-faq.
+ * -----------------------------------------------------------------------------
+ * Reference: 017, 018, 022. All visual image roles are declared here and
+ * rendered through ImageSlot; replace the suggested files without changing the
+ * page components. The shell avatar/flag slots remain owned by the shell.
+ */
+import type { ImageSpec } from '@/assets/imageSpec.types';
+
+const images: ImageSpec[] = [
+  {
+    id: 'account-pricing-faq.pricing.silver-medal',
+    kind: 'illustration',
+    description: 'Silver membership medal with a dark ribbon',
+    purpose: 'Silver pricing tier artwork.',
+    usedIn: ['modules/account-pricing-faq/pages/PricingPage.tsx'],
+    screenshots: ['017'],
+    displaySize: { width: 72, height: 80 },
+    recommendedSize: { width: 144, height: 160 },
+    aspectRatio: '9:10',
+    formats: ['png', 'webp', 'svg'],
+    transparent: true,
+    notes: 'Centre the medal and ribbon; preserve transparent edges.',
+    suggestedPath: 'public/images/account-pricing-faq/silver-medal.png',
+    src: '/images/account-pricing-faq/silver-medal.png',
+    alt: 'Silver membership medal',
+  },
+  {
+    id: 'account-pricing-faq.pricing.bronze-medal',
+    kind: 'illustration',
+    description: 'Bronze membership medal with a dark ribbon',
+    purpose: 'Bronze pricing tier artwork.',
+    usedIn: ['modules/account-pricing-faq/pages/PricingPage.tsx'],
+    screenshots: ['017'],
+    displaySize: { width: 72, height: 80 },
+    recommendedSize: { width: 144, height: 160 },
+    aspectRatio: '9:10',
+    formats: ['png', 'webp', 'svg'],
+    transparent: true,
+    notes: 'Centre the medal and ribbon; preserve transparent edges.',
+    suggestedPath: 'public/images/account-pricing-faq/bronze-medal.png',
+    src: '/images/account-pricing-faq/bronze-medal.png',
+    alt: 'Bronze membership medal',
+  },
+  {
+    id: 'account-pricing-faq.pricing.gold-medal',
+    kind: 'illustration',
+    description: 'Gold membership medal with a dark ribbon',
+    purpose: 'Gold pricing tier artwork.',
+    usedIn: ['modules/account-pricing-faq/pages/PricingPage.tsx'],
+    screenshots: ['017'],
+    displaySize: { width: 72, height: 80 },
+    recommendedSize: { width: 144, height: 160 },
+    aspectRatio: '9:10',
+    formats: ['png', 'webp', 'svg'],
+    transparent: true,
+    notes: 'Centre the medal and ribbon; preserve transparent edges.',
+    suggestedPath: 'public/images/account-pricing-faq/gold-medal.png',
+    src: '/images/account-pricing-faq/gold-medal.png',
+    alt: 'Gold membership medal',
+  },
+  {
+    id: 'account-pricing-faq.account.profile-avatar',
+    kind: 'avatar',
+    description: 'Bearded profile portrait on a warm circular background',
+    purpose: 'Account profile image in Change Profile.',
+    usedIn: ['modules/account-pricing-faq/pages/AccountSettingsPage.tsx'],
+    screenshots: ['018', '046'],
+    displaySize: { width: 98, height: 98 },
+    recommendedSize: { width: 196, height: 196 },
+    aspectRatio: '1:1',
+    formats: ['png', 'webp'],
+    transparent: true,
+    notes: 'Render circularly; keep head and shoulders centred.',
+    suggestedPath: 'public/images/account-pricing-faq/profile-avatar.png',
+    src: '/images/account-pricing-faq/profile-avatar.png',
+    alt: 'Profile avatar',
+  },
+  ...(['one', 'two', 'three'] as const).map((name, index): ImageSpec => ({
+    id: `account-pricing-faq.faq.support-avatar-${name}`,
+    kind: 'avatar',
+    description: `Support team member ${index + 1} avatar`,
+    purpose: 'Small support-team avatar row above the FAQ contact CTA.',
+    usedIn: ['modules/account-pricing-faq/pages/FaqPage.tsx'],
+    screenshots: ['022'],
+    displaySize: { width: 34, height: 34 },
+    recommendedSize: { width: 102, height: 102 },
+    aspectRatio: '1:1',
+    formats: ['png', 'webp'],
+    transparent: true,
+    notes: 'Circular crop; overlap the three avatars by 4px.',
+    suggestedPath: `public/images/account-pricing-faq/support-avatar-${name}.png`,
+    src: `/images/account-pricing-faq/support-avatar-${name}.png`,
+    alt: `Support team member ${index + 1}`,
+  })),
+];
+
+export default images;

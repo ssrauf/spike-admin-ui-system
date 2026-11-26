@@ -1,0 +1,1337 @@
+{
+  "generatedBy": "scripts/generate-icon-catalog.mjs",
+  "solar": [
+    {
+      "name": "solar:airbuds-case-minimalistic-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:align-bottom-linear",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:align-horizontal-spacing-line-duotone",
+      "files": [
+        "src/layouts/full/shared/customizer/Customizer.tsx"
+      ]
+    },
+    {
+      "name": "solar:align-left-line-duotone",
+      "files": [
+        "src/layouts/full/shared/customizer/Customizer.tsx",
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:align-right-line-duotone",
+      "files": [
+        "src/layouts/full/shared/customizer/Customizer.tsx",
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:align-top-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:align-vertical-spacing-line-duotone",
+      "files": [
+        "src/layouts/full/shared/customizer/Customizer.tsx",
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:alt-arrow-left-line-duotone",
+      "files": [
+        "src/modules/notes-calendar/components/CalendarWorkspace.tsx"
+      ]
+    },
+    {
+      "name": "solar:alt-arrow-right-line-duotone",
+      "files": [
+        "src/modules/notes-calendar/components/CalendarWorkspace.tsx"
+      ]
+    },
+    {
+      "name": "solar:archive-check-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:archive-minimalistic-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:asteroid-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:bell-bing-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/header/Notifications.tsx"
+      ]
+    },
+    {
+      "name": "solar:benzene-ring-linear",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:bug-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:calendar-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts",
+        "src/modules/ui-components-a/pages/ListPage.tsx"
+      ]
+    },
+    {
+      "name": "solar:card-2-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/header/data.ts"
+      ]
+    },
+    {
+      "name": "solar:card-search-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:cart-3-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/header/Cart.tsx"
+      ]
+    },
+    {
+      "name": "solar:chart-2-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:chart-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:chart-linear",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:chart-square-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:chart-square-linear",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:chat-round-unread-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:check-circle-line-duotone",
+      "files": [
+        "src/modules/notes-calendar/components/NotesWorkspace.tsx",
+        "src/modules/ui-components-a/pages/AlertPage.tsx"
+      ]
+    },
+    {
+      "name": "solar:check-square-line-duotone",
+      "files": [
+        "src/modules/account-pricing-faq/data/account.ts"
+      ]
+    },
+    {
+      "name": "solar:checklist-minimalistic-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:clock-circle-line-duotone",
+      "files": [
+        "src/modules/account-pricing-faq/data/account.ts"
+      ]
+    },
+    {
+      "name": "solar:code-scan-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:colour-tuning-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:danger-triangle-line-duotone",
+      "files": [
+        "src/modules/ui-components-a/pages/AlertPage.tsx"
+      ]
+    },
+    {
+      "name": "solar:delivery-line-duotone",
+      "files": [
+        "src/modules/account-pricing-faq/data/account.ts"
+      ]
+    },
+    {
+      "name": "solar:document-text-line-duotone",
+      "files": [
+        "src/layouts/full/shared/customizer/Customizer.tsx",
+        "src/modules/account-pricing-faq/data/account.ts",
+        "src/pages/NotCaptured.tsx"
+      ]
+    },
+    {
+      "name": "solar:documents-minimalistic-line-duotone",
+      "files": [
+        "src/layouts/full/shared/customizer/Customizer.tsx"
+      ]
+    },
+    {
+      "name": "solar:double-alt-arrow-down-bold-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:feed-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:flip-vertical-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:forbidden-circle-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:forbidden-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:full-screen-line-duotone",
+      "files": [
+        "src/layouts/full/shared/customizer/Customizer.tsx"
+      ]
+    },
+    {
+      "name": "solar:full-screen-square-line-duotone",
+      "files": [
+        "src/layouts/full/shared/customizer/Customizer.tsx"
+      ]
+    },
+    {
+      "name": "solar:gallery-edit-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:gallery-line-duotone",
+      "files": [
+        "src/modules/ui-components-a/pages/ListPage.tsx"
+      ]
+    },
+    {
+      "name": "solar:hamburger-menu-line-duotone",
+      "files": [
+        "src/modules/notes-calendar/components/NotesWorkspace.tsx"
+      ]
+    },
+    {
+      "name": "solar:heart-line-duotone",
+      "files": [
+        "src/modules/ui-components-b/pages/TabsPage.tsx"
+      ]
+    },
+    {
+      "name": "solar:info-circle-line-duotone",
+      "files": [
+        "src/modules/ui-components-a/pages/AlertPage.tsx"
+      ]
+    },
+    {
+      "name": "solar:layers-minimalistic-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:letter-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/header/Profile.tsx",
+        "src/modules/account-pricing-faq/data/account.ts",
+        "src/modules/ui-components-a/pages/ListPage.tsx"
+      ]
+    },
+    {
+      "name": "solar:link-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:list-check-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:list-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/header/Header.tsx"
+      ]
+    },
+    {
+      "name": "solar:login-2-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:logout-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/SidebarProfile.tsx"
+      ]
+    },
+    {
+      "name": "solar:magnifer-linear",
+      "files": [
+        "src/modules/notes-calendar/components/NotesWorkspace.tsx"
+      ]
+    },
+    {
+      "name": "solar:magnifier-linear",
+      "files": [
+        "src/layouts/full/vertical/header/Search.tsx"
+      ]
+    },
+    {
+      "name": "solar:mailbox-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:menu-dots-circle-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:moon-bold-duotone",
+      "files": [
+        "src/layouts/full/shared/customizer/Customizer.tsx"
+      ]
+    },
+    {
+      "name": "solar:moon-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/header/Header.tsx"
+      ]
+    },
+    {
+      "name": "solar:notes-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:notification-unread-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:panel-right-linear",
+      "files": [
+        "src/layouts/full/shared/customizer/Customizer.tsx"
+      ]
+    },
+    {
+      "name": "solar:panel-text-right-linear",
+      "files": [
+        "src/layouts/full/shared/customizer/Customizer.tsx"
+      ]
+    },
+    {
+      "name": "solar:phone-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts",
+        "src/modules/ui-components-b/pages/TabsPage.tsx"
+      ]
+    },
+    {
+      "name": "solar:pie-chart-2-linear",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:pie-chart-3-bold-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:pie-chart-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:pie-chart-linear",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:plain-2-line-duotone",
+      "files": [
+        "src/modules/ui-components-a/pages/ListPage.tsx"
+      ]
+    },
+    {
+      "name": "solar:posts-carousel-horizontal-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:posts-carousel-vertical-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:question-circle-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:receive-twice-square-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:screencast-2-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:settings-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:settings-minimalistic-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:shield-minimalistic-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/header/data.ts"
+      ]
+    },
+    {
+      "name": "solar:shield-warning-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:smart-speaker-minimalistic-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:smile-circle-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts",
+        "src/modules/ui-components-a/pages/AvatarPage.tsx"
+      ]
+    },
+    {
+      "name": "solar:square-academic-cap-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:star-line-duotone",
+      "files": [
+        "src/modules/ui-components-a/pages/ListPage.tsx"
+      ]
+    },
+    {
+      "name": "solar:sun-2-bold-duotone",
+      "files": [
+        "src/layouts/full/shared/customizer/Customizer.tsx"
+      ]
+    },
+    {
+      "name": "solar:sun-2-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/header/Header.tsx"
+      ]
+    },
+    {
+      "name": "solar:tablet-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:tag-price-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:ticket-sale-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:trash-bin-minimalistic-line-duotone",
+      "files": [
+        "src/modules/notes-calendar/components/NotesWorkspace.tsx",
+        "src/modules/ui-components-b/pages/TooltipPage.tsx"
+      ]
+    },
+    {
+      "name": "solar:user-line-duotone",
+      "files": [
+        "src/modules/ui-components-b/pages/TabsPage.tsx"
+      ]
+    },
+    {
+      "name": "solar:user-plus-rounded-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:user-rounded-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:user-speak-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:users-group-rounded-line-duotone",
+      "files": [
+        "src/modules/ui-components-a/pages/ListPage.tsx"
+      ]
+    },
+    {
+      "name": "solar:users-group-two-rounded-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:wallet-2-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/header/data.ts"
+      ]
+    },
+    {
+      "name": "solar:widget-3-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:widget-5-line-duotone",
+      "files": [
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    },
+    {
+      "name": "solar:widget-add-line-duotone",
+      "files": [
+        "src/icons/index.ts",
+        "src/layouts/full/vertical/sidebar/MenuItems.ts"
+      ]
+    }
+  ],
+  "tabler": [
+    {
+      "component": "IconActivity",
+      "id": "activity",
+      "style": "outline",
+      "files": [
+        "src/modules/frontend-pages/pages/AboutPage.tsx"
+      ]
+    },
+    {
+      "component": "IconArrowDownRight",
+      "id": "arrow-down-right",
+      "style": "outline",
+      "files": [
+        "src/modules/widgets/pages/ChartsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconArrowUp",
+      "id": "arrow-up",
+      "style": "outline",
+      "files": [
+        "src/modules/frontend-pages/pages/BlogDetailPage.tsx"
+      ]
+    },
+    {
+      "component": "IconArrowUpRight",
+      "id": "arrow-up-right",
+      "style": "outline",
+      "files": [
+        "src/modules/widgets/pages/ChartsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconArticle",
+      "id": "article",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile/components/profile/SocialPost.tsx"
+      ]
+    },
+    {
+      "component": "IconBell",
+      "id": "bell",
+      "style": "outline",
+      "files": [
+        "src/modules/account-pricing-faq/components/SettingsParts.tsx"
+      ]
+    },
+    {
+      "component": "IconBold",
+      "id": "bold",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile-v2/components/FeedCards.tsx"
+      ]
+    },
+    {
+      "component": "IconBook",
+      "id": "book",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile-v2/pages/ProfilePage.tsx"
+      ]
+    },
+    {
+      "component": "IconBrandFacebook",
+      "id": "brand-facebook",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile-v2/pages/ProjectsPage.tsx",
+        "src/modules/user-profile/components/profile/ProfileHero.tsx"
+      ]
+    },
+    {
+      "component": "IconBrandGithub",
+      "id": "brand-github",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile-v2/pages/ProjectsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconBrandInstagram",
+      "id": "brand-instagram",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile-v2/pages/ProjectsPage.tsx",
+        "src/modules/user-profile/components/profile/ProfileHero.tsx"
+      ]
+    },
+    {
+      "component": "IconBrandSkype",
+      "id": "brand-skype",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile-v2/pages/ProfilePage.tsx"
+      ]
+    },
+    {
+      "component": "IconBrandTwitter",
+      "id": "brand-twitter",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile-v2/pages/ProjectsPage.tsx",
+        "src/modules/user-profile/components/profile/ProfileHero.tsx"
+      ]
+    },
+    {
+      "component": "IconBrandYoutube",
+      "id": "brand-youtube",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile/components/profile/ProfileHero.tsx"
+      ]
+    },
+    {
+      "component": "IconBriefcase",
+      "id": "briefcase",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile-v2/pages/ProfilePage.tsx",
+        "src/modules/user-profile/pages/ProfilePage.tsx"
+      ]
+    },
+    {
+      "component": "IconBuilding",
+      "id": "building",
+      "style": "outline",
+      "files": [
+        "src/modules/form-layouts/components/FormPrimitives.tsx"
+      ]
+    },
+    {
+      "component": "IconBuildingStore",
+      "id": "building-store",
+      "style": "outline",
+      "files": [
+        "src/modules/frontend-pages/pages/AboutPage.tsx"
+      ]
+    },
+    {
+      "component": "IconCalendar",
+      "id": "calendar",
+      "style": "outline",
+      "files": [
+        "src/modules/frontend-pages/pages/BlogDetailPage.tsx"
+      ]
+    },
+    {
+      "component": "IconCash",
+      "id": "cash",
+      "style": "outline",
+      "files": [
+        "src/modules/widgets/pages/CardsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconCheck",
+      "id": "check",
+      "style": "outline",
+      "files": [
+        "src/layouts/full/shared/customizer/CustomizerParts.tsx",
+        "src/modules/account-pricing-faq/pages/PricingPage.tsx",
+        "src/modules/invoice/components/InvoicePrimitives.tsx",
+        "src/modules/ui-components-a/pages/ChipPage.tsx"
+      ]
+    },
+    {
+      "component": "IconChevronDown",
+      "id": "chevron-down",
+      "style": "outline",
+      "files": [
+        "src/icons/index.ts",
+        "src/layouts/full/horizontal/HorizontalNav.tsx",
+        "src/layouts/full/vertical/sidebar/NavItems.tsx",
+        "src/modules/account-pricing-faq/pages/FaqPage.tsx",
+        "src/modules/dashboards/pages/DashboardPage.tsx",
+        "src/modules/react-tables/components/TableVisuals.tsx",
+        "src/modules/tables/components/TableParts.tsx",
+        "src/modules/ui-components-a/pages/AccordionPage.tsx"
+      ]
+    },
+    {
+      "component": "IconChevronLeft",
+      "id": "chevron-left",
+      "style": "outline",
+      "files": [
+        "src/modules/dashboards/pages/DashboardPage.tsx",
+        "src/modules/react-tables/components/TableVisuals.tsx",
+        "src/modules/tables/components/TableParts.tsx"
+      ]
+    },
+    {
+      "component": "IconChevronRight",
+      "id": "chevron-right",
+      "style": "outline",
+      "files": [
+        "src/layouts/full/horizontal/HorizontalNav.tsx",
+        "src/modules/dashboards/pages/DashboardPage.tsx",
+        "src/modules/react-tables/components/TableVisuals.tsx",
+        "src/modules/tables/components/TableParts.tsx"
+      ]
+    },
+    {
+      "component": "IconChevronUp",
+      "id": "chevron-up",
+      "style": "outline",
+      "files": [
+        "src/modules/account-pricing-faq/pages/FaqPage.tsx",
+        "src/modules/tables/components/TableParts.tsx",
+        "src/modules/ui-components-a/pages/AccordionPage.tsx"
+      ]
+    },
+    {
+      "component": "IconChevronsLeft",
+      "id": "chevrons-left",
+      "style": "outline",
+      "files": [
+        "src/modules/react-tables/components/TableVisuals.tsx",
+        "src/modules/tables/components/TableParts.tsx"
+      ]
+    },
+    {
+      "component": "IconChevronsRight",
+      "id": "chevrons-right",
+      "style": "outline",
+      "files": [
+        "src/modules/react-tables/components/TableVisuals.tsx",
+        "src/modules/tables/components/TableParts.tsx"
+      ]
+    },
+    {
+      "component": "IconClock",
+      "id": "clock",
+      "style": "outline",
+      "files": [
+        "src/modules/invoice/components/InvoicePrimitives.tsx"
+      ]
+    },
+    {
+      "component": "IconCode",
+      "id": "code",
+      "style": "outline",
+      "files": [
+        "src/modules/form-layouts/components/FormPrimitives.tsx",
+        "src/modules/mui-trees/components/TreePrimitives.tsx",
+        "src/modules/ui-components-a/components/DemoCard.tsx",
+        "src/modules/widgets/components/WidgetPrimitives.tsx",
+        "src/modules/widgets/pages/BannersPage.tsx"
+      ]
+    },
+    {
+      "component": "IconCoin",
+      "id": "coin",
+      "style": "outline",
+      "files": [
+        "src/modules/frontend-pages/pages/AboutPage.tsx"
+      ]
+    },
+    {
+      "component": "IconCreditCard",
+      "id": "credit-card",
+      "style": "outline",
+      "files": [
+        "src/modules/account-pricing-faq/components/SettingsParts.tsx"
+      ]
+    },
+    {
+      "component": "IconDatabase",
+      "id": "database",
+      "style": "outline",
+      "files": [
+        "src/modules/widgets/pages/CardsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconDeviceDesktop",
+      "id": "device-desktop",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile/pages/ProfilePage.tsx",
+        "src/modules/widgets/pages/CardsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconDeviceLaptop",
+      "id": "device-laptop",
+      "style": "outline",
+      "files": [
+        "src/modules/account-pricing-faq/pages/AccountSettingsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconDeviceMobile",
+      "id": "device-mobile",
+      "style": "outline",
+      "files": [
+        "src/modules/account-pricing-faq/pages/AccountSettingsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconDots",
+      "id": "dots",
+      "style": "outline",
+      "files": [
+        "src/layouts/full/vertical/sidebar/NavItems.tsx"
+      ]
+    },
+    {
+      "component": "IconDotsVertical",
+      "id": "dots-vertical",
+      "style": "outline",
+      "files": [
+        "src/modules/account-pricing-faq/pages/AccountSettingsPage.tsx",
+        "src/modules/dashboards/pages/DashboardPage.tsx",
+        "src/modules/frontend-pages/pages/PortfolioPage.tsx",
+        "src/modules/tables/components/TableParts.tsx",
+        "src/modules/user-profile-v2/components/ProfileParts.tsx",
+        "src/modules/user-profile-v2/pages/ConnectionsPage.tsx",
+        "src/modules/user-profile/pages/ChatsPage.tsx",
+        "src/modules/user-profile/pages/GalleryPage.tsx"
+      ]
+    },
+    {
+      "component": "IconDownload",
+      "id": "download",
+      "style": "outline",
+      "files": [
+        "src/modules/react-tables/components/TableVisuals.tsx",
+        "src/modules/user-profile/pages/ChatsPage.tsx",
+        "src/modules/widgets/pages/CardsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconEdit",
+      "id": "edit",
+      "style": "outline",
+      "files": [
+        "src/modules/invoice/components/InvoicePrimitives.tsx",
+        "src/modules/react-tables/components/TableVisuals.tsx"
+      ]
+    },
+    {
+      "component": "IconEye",
+      "id": "eye",
+      "style": "outline",
+      "files": [
+        "src/modules/frontend-pages/pages/BlogDetailPage.tsx",
+        "src/modules/invoice/components/InvoicePrimitives.tsx",
+        "src/modules/widgets/components/WidgetPrimitives.tsx"
+      ]
+    },
+    {
+      "component": "IconFileDescription",
+      "id": "file-description",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile/components/profile/ProfileHero.tsx"
+      ]
+    },
+    {
+      "component": "IconFileInvoice",
+      "id": "file-invoice",
+      "style": "outline",
+      "files": [
+        "src/modules/invoice/components/InvoicePrimitives.tsx"
+      ]
+    },
+    {
+      "component": "IconFilter",
+      "id": "filter",
+      "style": "outline",
+      "files": [
+        "src/modules/dashboards/pages/DashboardPage.tsx",
+        "src/modules/tables/components/TableParts.tsx"
+      ]
+    },
+    {
+      "component": "IconGift",
+      "id": "gift",
+      "style": "outline",
+      "files": [
+        "src/modules/widgets/pages/CardsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconGridDots",
+      "id": "grid-dots",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile-v2/components/ProfileHeader.tsx",
+        "src/modules/widgets/pages/ChartsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconGripVertical",
+      "id": "grip-vertical",
+      "style": "outline",
+      "files": [
+        "src/modules/react-tables/components/TableVisuals.tsx"
+      ]
+    },
+    {
+      "component": "IconHeart",
+      "id": "heart",
+      "style": "outline",
+      "files": [
+        "src/modules/form-elements/components/FormElementsShowcase.tsx",
+        "src/modules/user-profile/components/profile/ProfileHero.tsx"
+      ]
+    },
+    {
+      "component": "IconItalic",
+      "id": "italic",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile-v2/components/FeedCards.tsx"
+      ]
+    },
+    {
+      "component": "IconLanguage",
+      "id": "language",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile-v2/pages/ProfilePage.tsx"
+      ]
+    },
+    {
+      "component": "IconLink",
+      "id": "link",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile-v2/components/FeedCards.tsx"
+      ]
+    },
+    {
+      "component": "IconList",
+      "id": "list",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile-v2/components/FeedCards.tsx"
+      ]
+    },
+    {
+      "component": "IconLock",
+      "id": "lock",
+      "style": "outline",
+      "files": [
+        "src/modules/account-pricing-faq/components/SettingsParts.tsx",
+        "src/modules/form-layouts/components/FormPrimitives.tsx"
+      ]
+    },
+    {
+      "component": "IconMail",
+      "id": "mail",
+      "style": "outline",
+      "files": [
+        "src/modules/account-pricing-faq/pages/AccountSettingsPage.tsx",
+        "src/modules/form-layouts/components/FormPrimitives.tsx",
+        "src/modules/user-profile-v2/pages/ProfilePage.tsx",
+        "src/modules/user-profile/pages/ProfilePage.tsx"
+      ]
+    },
+    {
+      "component": "IconMapPin",
+      "id": "map-pin",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile-v2/pages/ProfilePage.tsx",
+        "src/modules/user-profile-v2/pages/TeamsPage.tsx",
+        "src/modules/user-profile/components/profile/PeopleGrid.tsx",
+        "src/modules/user-profile/pages/ProfilePage.tsx",
+        "src/modules/widgets/pages/CardsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconMessage",
+      "id": "message",
+      "style": "outline",
+      "files": [
+        "src/modules/form-layouts/components/FormPrimitives.tsx",
+        "src/modules/widgets/pages/CardsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconMessageCircle",
+      "id": "message-circle",
+      "style": "outline",
+      "files": [
+        "src/modules/frontend-pages/pages/BlogDetailPage.tsx",
+        "src/modules/user-profile-v2/components/FeedCards.tsx",
+        "src/modules/user-profile-v2/components/ProfileHeader.tsx",
+        "src/modules/user-profile/components/profile/SocialPost.tsx",
+        "src/modules/widgets/components/WidgetPrimitives.tsx"
+      ]
+    },
+    {
+      "component": "IconMoodSmile",
+      "id": "mood-smile",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile-v2/components/FeedCards.tsx"
+      ]
+    },
+    {
+      "component": "IconPaperclip",
+      "id": "paperclip",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile-v2/components/FeedCards.tsx",
+        "src/modules/user-profile/pages/ChatsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconPhone",
+      "id": "phone",
+      "style": "outline",
+      "files": [
+        "src/modules/form-layouts/components/FormPrimitives.tsx",
+        "src/modules/user-profile-v2/pages/ProfilePage.tsx",
+        "src/modules/user-profile/pages/ChatsPage.tsx",
+        "src/modules/widgets/pages/CardsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconPhoto",
+      "id": "photo",
+      "style": "outline",
+      "files": [
+        "src/components/shared/ImageSlot.tsx",
+        "src/modules/user-profile/components/profile/ProfileHero.tsx",
+        "src/modules/user-profile/components/profile/SocialPost.tsx",
+        "src/modules/user-profile/pages/ChatsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconPlus",
+      "id": "plus",
+      "style": "outline",
+      "files": [
+        "src/modules/account-pricing-faq/pages/AccountSettingsPage.tsx",
+        "src/modules/invoice/components/InvoicePrimitives.tsx",
+        "src/modules/user-profile-v2/components/ProfileHeader.tsx"
+      ]
+    },
+    {
+      "component": "IconSearch",
+      "id": "search",
+      "style": "outline",
+      "files": [
+        "src/modules/dashboards/pages/DashboardPage.tsx",
+        "src/modules/frontend-pages/pages/PortfolioPage.tsx",
+        "src/modules/invoice/components/InvoicePrimitives.tsx",
+        "src/modules/react-tables/components/TableVisuals.tsx",
+        "src/modules/tables/components/TableParts.tsx",
+        "src/modules/user-profile-v2/components/ProfileParts.tsx",
+        "src/modules/user-profile/components/profile/PeopleGrid.tsx",
+        "src/modules/user-profile/pages/ChatsPage.tsx",
+        "src/modules/user-profile/pages/GalleryPage.tsx"
+      ]
+    },
+    {
+      "component": "IconSend",
+      "id": "send",
+      "style": "outline",
+      "files": [
+        "src/modules/form-elements/components/FormElementsShowcase.tsx",
+        "src/modules/user-profile/pages/ChatsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconSettings",
+      "id": "settings",
+      "style": "outline",
+      "files": [
+        "src/layouts/full/shared/customizer/Customizer.tsx"
+      ]
+    },
+    {
+      "component": "IconShare",
+      "id": "share",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile-v2/components/FeedCards.tsx"
+      ]
+    },
+    {
+      "component": "IconShare3",
+      "id": "share-3",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile/components/profile/SocialPost.tsx"
+      ]
+    },
+    {
+      "component": "IconShieldLock",
+      "id": "shield-lock",
+      "style": "outline",
+      "files": [
+        "src/modules/account-pricing-faq/pages/AccountSettingsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconShoppingBag",
+      "id": "shopping-bag",
+      "style": "outline",
+      "files": [
+        "src/modules/invoice/components/InvoicePrimitives.tsx"
+      ]
+    },
+    {
+      "component": "IconShoppingCart",
+      "id": "shopping-cart",
+      "style": "outline",
+      "files": [
+        "src/modules/dashboards/pages/DashboardPage.tsx",
+        "src/modules/widgets/pages/ChartsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconThumbUp",
+      "id": "thumb-up",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile-v2/components/FeedCards.tsx",
+        "src/modules/user-profile/components/profile/SocialPost.tsx"
+      ]
+    },
+    {
+      "component": "IconTrash",
+      "id": "trash",
+      "style": "outline",
+      "files": [
+        "src/modules/form-elements/components/FormElementsShowcase.tsx",
+        "src/modules/invoice/components/InvoicePrimitives.tsx",
+        "src/modules/tables/components/TableParts.tsx"
+      ]
+    },
+    {
+      "component": "IconTruckDelivery",
+      "id": "truck-delivery",
+      "style": "outline",
+      "files": [
+        "src/modules/dashboards/pages/DashboardPage.tsx",
+        "src/modules/invoice/components/InvoicePrimitives.tsx"
+      ]
+    },
+    {
+      "component": "IconUnderline",
+      "id": "underline",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile-v2/components/FeedCards.tsx"
+      ]
+    },
+    {
+      "component": "IconUpload",
+      "id": "upload",
+      "style": "outline",
+      "files": [
+        "src/modules/account-pricing-faq/pages/AccountSettingsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconUser",
+      "id": "user",
+      "style": "outline",
+      "files": [
+        "src/components/shared/ImageSlot.tsx",
+        "src/modules/form-layouts/components/FormPrimitives.tsx"
+      ]
+    },
+    {
+      "component": "IconUserCircle",
+      "id": "user-circle",
+      "style": "outline",
+      "files": [
+        "src/modules/account-pricing-faq/components/SettingsParts.tsx",
+        "src/modules/user-profile-v2/components/ProfileHeader.tsx",
+        "src/modules/user-profile/components/profile/ProfileHero.tsx"
+      ]
+    },
+    {
+      "component": "IconUsers",
+      "id": "users",
+      "style": "outline",
+      "files": [
+        "src/modules/frontend-pages/pages/AboutPage.tsx",
+        "src/modules/user-profile-v2/components/ProfileHeader.tsx",
+        "src/modules/user-profile/components/profile/ProfileHero.tsx"
+      ]
+    },
+    {
+      "component": "IconVideo",
+      "id": "video",
+      "style": "outline",
+      "files": [
+        "src/modules/user-profile/pages/ChatsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconVolume",
+      "id": "volume",
+      "style": "outline",
+      "files": [
+        "src/modules/form-elements/components/FormElementsShowcase.tsx",
+        "src/modules/widgets/pages/CardsPage.tsx"
+      ]
+    },
+    {
+      "component": "IconX",
+      "id": "x",
+      "style": "outline",
+      "files": [
+        "src/layouts/full/shared/customizer/Customizer.tsx",
+        "src/layouts/full/vertical/header/Cart.tsx",
+        "src/layouts/full/vertical/header/Search.tsx",
+        "src/modules/account-pricing-faq/pages/PricingPage.tsx",
+        "src/modules/frontend-pages/components/MarketingShell.tsx",
+        "src/modules/invoice/components/InvoicePrimitives.tsx",
+        "src/modules/ui-components-a/pages/ChipPage.tsx"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+# Spike Admin UI System
+
+A complete **UI design system and reference codebase** rebuilt from 158 screenshots of the Spike Admin
+dashboard template. Every screen (dashboards, apps, account pages, widgets, forms, tables, charts, UI components,
+auth and front-end pages) is reproduced as typed, commented **React + TypeScript + MUI** code, with the measured
+colours, spacing and text of the original. A live **Settings** drawer (gear button, bottom-right) re-themes
+everything: 12 colour presets plus a custom colour, light and dark, LTR and RTL, vertical or horizontal layout,
+boxed or full width, full or mini sidebar, border or shadow cards, radius, font and font size.
+
+It is a guide and a code base to copy from, not a hosted product.
+
+![Dashboard, light mode](docs/assets/preview-dashboard-light.png)
+
+| Dark mode | Settings drawer |
+|---|---|
+| ![Dashboard, dark mode](docs/assets/preview-dashboard-dark.png) | ![Settings customizer](docs/assets/preview-customizer.png) |
+
+---
+
+## What is inside
+
+| | |
+|---|---|
+| **Reference** | 158 screenshots in [`reference/screenshots/`](reference/screenshots) (lossless WebP), each mapped to the code that rebuilds it in [`docs/SCREENSHOT_INDEX.md`](docs/SCREENSHOT_INDEX.md) |
+| **Pages** | 96 routes in 18 feature modules: [`docs/ROUTES.md`](docs/ROUTES.md) |
+| **Components** | 159 commented component files: [`docs/COMPONENT_INDEX.md`](docs/COMPONENT_INDEX.md) |
+| **Theme** | Measured colour, type, radius, shadow and layout tokens: [`docs/THEME_TOKENS.md`](docs/THEME_TOKENS.md) |
+| **Customizer** | Every Settings option and how to add more: [`docs/CUSTOMIZER.md`](docs/CUSTOMIZER.md) |
+| **Icons** | 178 (99 Solar + 79 Tabler) icons used, with copyable names, previews and full Solar and Tabler name lists: [`icons/`](icons) |
+| **Images** | 139 image slots, each with placement, purpose, type, size and format: [`docs/IMAGE_SPECIFICATIONS.md`](docs/IMAGE_SPECIFICATIONS.md) |
+| **Coverage** | Status of all 158 reference screenshots (19 match, 121 close, 18 partial, each with a note): [`reference/coverage.json`](reference/coverage.json) |
+
+
+## Quick start
+
+```bash
+git clone https://github.com/ssrauf/spike-admin-ui-system.git
+cd spike-admin-ui-system
+npm install
+npm run dev          # http://localhost:5173
+```
+
+Requires Node 20 or newer. Everything (fonts, icons, flags) is bundled, so it also works offline.
+
+| Command | Does |
+|---|---|
+| `npm run dev` | Start the dev server with hot reload |
+| `npm run build` | Type-check and build into `dist/` |
+| `npm run typecheck` / `npm run lint` | TypeScript / ESLint |
+| `npm run docs` | Regenerate the icon catalog, image specifications, route, screenshot and component indexes, and the palette sheet |
+
+## Documentation
+
+| Document | For |
+|---|---|
+| [AGENT_GUIDE.md](AGENT_GUIDE.md) | **Start here if you are an AI agent** (or want the rules and recipes in one page) |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Stack, folder map, data flow, commands |
+| [docs/THEME_TOKENS.md](docs/THEME_TOKENS.md) | Every colour (light and dark), preset, type size, radius, shadow and layout constant |
+| [docs/CUSTOMIZER.md](docs/CUSTOMIZER.md) | The Settings drawer: options, state, persistence, adding presets and options |
+| [docs/LAYOUT_SHELL.md](docs/LAYOUT_SHELL.md) | Sidebar, header, dropdowns, horizontal nav, measured geometry |
+| [docs/COMPONENTS.md](docs/COMPONENTS.md) | Shared building blocks, their props, and recurring UI patterns |
+| [docs/CONVENTIONS.md](docs/CONVENTIONS.md) | The contract every module follows (structure, comments, colours, images, icons) |
+| [docs/ROUTES.md](docs/ROUTES.md) | All routes with page files, sidebar paths and screenshots *(generated)* |
+| [docs/SCREENSHOT_INDEX.md](docs/SCREENSHOT_INDEX.md) | All 158 screenshots and where each is rebuilt *(generated)* |
+| [docs/COMPONENT_INDEX.md](docs/COMPONENT_INDEX.md) | Every component file and its purpose *(generated)* |
+| [docs/IMAGE_SPECIFICATIONS.md](docs/IMAGE_SPECIFICATIONS.md) | Image checklist for designers *(generated; also `.csv` and `.json`)* |
+| [icons/README.md](icons/README.md) | Finding, swapping and replacing icons |
+| `src/modules/<module>/README.md` | Screenshot-by-screenshot analysis and component map of each module |
+
+## Folder structure
+
+```
+├── AGENT_GUIDE.md            rules and recipes for agents
+├── docs/                     design-system documentation
+├── icons/                    icon catalog, name lists, SVG previews
+├── reference/screenshots/    the 158 reference screenshots
+├── public/images/            sample and brand images (see IMAGE_SPECIFICATIONS)
+├── scripts/                  doc generators and dev/verification tools
+└── src/
+    ├── config/theme.config.ts   defaults of every setting, layout constants, brand
+    ├── theme/                   tokens (palette, presets, typography) and the MUI theme factory
+    ├── context/                 customizer state
+    ├── layouts/                 sidebar, header, dropdowns, horizontal nav, Settings drawer
+    ├── components/              shared building blocks and form elements
+    ├── icons/                   icon barrel, Solar subset, custom icons, logo
+    ├── assets/                  image specification types and registry
+    ├── routes/                  router
+    └── modules/                 18 feature modules (pages, components, data, images, README)
+```
+
+## Make it yours
+
+| Change | Where |
+|---|---|
+| Default theme, layout, radius, font | Open Settings, choose, click **Copy JSON**, paste into `DEFAULT_CUSTOMIZER` in `src/config/theme.config.ts` |
+| Brand colours | `src/theme/tokens/presets.ts` (add a preset) or the Custom Color picker |
+| Status colours, greys, backgrounds | `src/theme/tokens/palette.ts` |
+| Product name and signed-in user | `BRAND` in `src/config/theme.config.ts` |
+| Logo | `src/icons/custom/SpikeLogoMark.tsx` |
+| Sidebar menu | `src/layouts/full/vertical/sidebar/MenuItems.ts` |
+| An icon | Change its name (see [icons/README.md](icons/README.md)) |
+| An image | Follow its entry in [docs/IMAGE_SPECIFICATIONS.md](docs/IMAGE_SPECIFICATIONS.md) |
+
+## Notice
+
+This is a personal study and reference rebuild of the publicly viewable Spike Admin template demo
+(spike-nextjs-pro-main.vercel.app), written from scratch from screenshots. It is not affiliated with the
+template's authors. Sample images in `public/images/` are crops of the reference screenshots or simple generated
+SVGs; replace them with your own brand art before any public use.

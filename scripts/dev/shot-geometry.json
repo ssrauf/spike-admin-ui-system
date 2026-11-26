@@ -1,0 +1,2056 @@
+{
+ "001": {
+  "viewport": [
+   0,
+   122,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   928
+  ],
+  "note": "1920x1050 capture with bookmarks bar; viewport 1920x928"
+ },
+ "002": {
+  "viewport": [
+   0,
+   122,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   928
+  ],
+  "note": "1920x1050 capture with bookmarks bar; viewport 1920x928"
+ },
+ "003": {
+  "viewport": [
+   0,
+   122,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   928
+  ],
+  "note": "1920x1050 capture with bookmarks bar; viewport 1920x928"
+ },
+ "004": {
+  "viewport": [
+   0,
+   122,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   928
+  ],
+  "note": "1920x1050 capture with bookmarks bar; viewport 1920x928"
+ },
+ "005": {
+  "viewport": [
+   0,
+   122,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   928
+  ],
+  "note": "1920x1050 capture with bookmarks bar; viewport 1920x928"
+ },
+ "006": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "007": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "008": {
+  "viewport": [
+   24,
+   88,
+   1944,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1944x1078 capture (24px left shadow); viewport 1920x962"
+ },
+ "009": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "010": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "011": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "012": {
+  "viewport": [
+   23,
+   103,
+   1846,
+   1044
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture (1869x1080); viewport 1823x941"
+ },
+ "013": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "014": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "015": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "016": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "017": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "018": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "019": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "020": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "021": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "022": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "023": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "024": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "025": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "026": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "027": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "028": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "029": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "030": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "031": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "032": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "033": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "034": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "035": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "036": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "037": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "038": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "039": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "040": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "041": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "042": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "043": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "044": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "045": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "046": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "047": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "048": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "049": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "050": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "051": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "052": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "053": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "054": {
+  "viewport": [
+   56,
+   125,
+   1879,
+   1066
+  ],
+  "size": [
+   1823,
+   941
+  ],
+  "note": "macOS window capture with shadow (1935x1146); viewport 1823x941"
+ },
+ "055": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "056": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "057": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "058": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "059": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "060": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "061": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "062": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "063": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "064": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "065": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "066": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "067": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "068": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "069": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "070": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "071": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "072": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "073": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "074": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "075": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "076": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "077": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "078": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "079": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "080": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "081": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "082": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "083": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "084": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "085": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "086": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "087": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "088": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "089": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "090": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "091": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "092": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "093": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "094": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "095": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "096": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "097": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "098": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "099": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "100": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "101": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "102": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "103": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "104": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "105": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "106": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "107": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "108": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "109": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "110": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "111": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "112": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "113": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "114": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "115": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "116": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "117": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "118": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "119": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "120": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "121": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "122": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "123": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "124": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "125": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "126": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "127": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "128": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "129": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "130": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "131": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "132": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "133": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "134": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "135": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "136": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "137": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "138": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "139": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "140": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "141": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "142": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "143": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "144": {
+  "viewport": [
+   0,
+   0,
+   452,
+   213
+  ],
+  "size": [
+   452,
+   213
+  ],
+  "note": "tight crop of the customizer FAB + tooltip"
+ },
+ "145": {
+  "viewport": [
+   0,
+   90,
+   862,
+   1052
+  ],
+  "size": [
+   862,
+   962
+  ],
+  "note": "partial crop of a wider window: right part of the header + dropdown/customizer; 862x962"
+ },
+ "146": {
+  "viewport": [
+   0,
+   90,
+   862,
+   1052
+  ],
+  "size": [
+   862,
+   962
+  ],
+  "note": "partial crop of a wider window: right part of the header + dropdown/customizer; 862x962"
+ },
+ "147": {
+  "viewport": [
+   0,
+   90,
+   862,
+   1052
+  ],
+  "size": [
+   862,
+   962
+  ],
+  "note": "partial crop of a wider window: right part of the header + dropdown/customizer; 862x962"
+ },
+ "148": {
+  "viewport": [
+   0,
+   90,
+   862,
+   1052
+  ],
+  "size": [
+   862,
+   962
+  ],
+  "note": "partial crop of a wider window: right part of the header + dropdown/customizer; 862x962"
+ },
+ "149": {
+  "viewport": [
+   0,
+   90,
+   862,
+   1052
+  ],
+  "size": [
+   862,
+   962
+  ],
+  "note": "partial crop of a wider window: right part of the header + dropdown/customizer; 862x962"
+ },
+ "150": {
+  "viewport": [
+   0,
+   90,
+   862,
+   1052
+  ],
+  "size": [
+   862,
+   962
+  ],
+  "note": "partial crop of a wider window: right part of the header + dropdown/customizer; 862x962"
+ },
+ "151": {
+  "viewport": [
+   0,
+   90,
+   862,
+   1052
+  ],
+  "size": [
+   862,
+   962
+  ],
+  "note": "partial crop of a wider window: right part of the header + dropdown/customizer; 862x962"
+ },
+ "152": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "153": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "154": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "155": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "156": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "157": {
+  "viewport": [
+   0,
+   88,
+   1920,
+   1050
+  ],
+  "size": [
+   1920,
+   962
+  ],
+  "note": "1920x1050 capture; viewport 1920x962"
+ },
+ "158": {
+  "viewport": [
+   0,
+   0,
+   582,
+   440
+  ],
+  "size": [
+   582,
+   440
+  ],
+  "note": "tight crop (no browser chrome)"
+ }
+}

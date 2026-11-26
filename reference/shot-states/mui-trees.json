@@ -1,0 +1,23 @@
+{
+  "105": {
+    "wait": 12000
+  },
+  "106": {
+    "wait": 12000
+  },
+  "107": {
+    "wait": 12000
+  },
+  "108": {
+    "wait": 12000,
+    "click": ["role=button[name='Expand Data Grid']"],
+    "scroll": "auto"
+  },
+  "109": {
+    "wait": 12000,
+    "scroll": "auto"
+  },
+  "110": {
+    "wait": 12000
+  }
+}

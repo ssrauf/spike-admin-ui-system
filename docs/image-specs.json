@@ -1,0 +1,4663 @@
+{
+  "generatedBy": "scripts/generate-image-specs.mjs",
+  "count": 139,
+  "images": [
+    {
+      "id": "shell.user.avatar",
+      "kind": "avatar",
+      "description": "Signed-in user (Mike Nielsen) — 3D character with cap and glasses",
+      "purpose": "Header profile button (40px), profile dropdown (95px) and sidebar profile card (40px).",
+      "usedIn": [
+        "layouts/full/vertical/header/Profile.tsx",
+        "layouts/full/vertical/sidebar/SidebarProfile.tsx"
+      ],
+      "screenshots": [
+        "002",
+        "003",
+        "147"
+      ],
+      "displaySize": {
+        "width": 95,
+        "height": 95
+      },
+      "recommendedSize": {
+        "width": 285,
+        "height": 285
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "3D cartoon character, head & shoulders, centred, on a transparent background. Rendered inside a circle with a pale primary tint behind it.",
+      "suggestedPath": "public/images/shell/user-avatar.png",
+      "src": "/images/shell/user-avatar.png",
+      "alt": "Signed-in user (Mike Nielsen) — 3D character with cap and glasses",
+      "module": "shell",
+      "status": "Sample included"
+    },
+    {
+      "id": "shell.notifications.user1",
+      "kind": "avatar",
+      "description": "Roman — bearded man, orange background",
+      "purpose": "Notification row avatar (48px).",
+      "usedIn": [
+        "layouts/full/vertical/header/Notifications.tsx"
+      ],
+      "screenshots": [
+        "148"
+      ],
+      "displaySize": {
+        "width": 48,
+        "height": 48
+      },
+      "recommendedSize": {
+        "width": 160,
+        "height": 160
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "3D cartoon character, head & shoulders, centred, on a transparent background. Rendered inside a circle with a pale primary tint behind it.",
+      "suggestedPath": "public/images/shell/notifications-user1.png",
+      "src": "/images/shell/notifications-user1.png",
+      "alt": "Roman — bearded man, orange background",
+      "module": "shell",
+      "status": "Sample included"
+    },
+    {
+      "id": "shell.notifications.user2",
+      "kind": "avatar",
+      "description": "Salma — man with glasses, peach background",
+      "purpose": "Notification row avatar (48px).",
+      "usedIn": [
+        "layouts/full/vertical/header/Notifications.tsx"
+      ],
+      "screenshots": [
+        "148"
+      ],
+      "displaySize": {
+        "width": 48,
+        "height": 48
+      },
+      "recommendedSize": {
+        "width": 160,
+        "height": 160
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "3D cartoon character, head & shoulders, centred, on a transparent background. Rendered inside a circle with a pale primary tint behind it.",
+      "suggestedPath": "public/images/shell/notifications-user2.png",
+      "src": "/images/shell/notifications-user2.png",
+      "alt": "Salma — man with glasses, peach background",
+      "module": "shell",
+      "status": "Sample included"
+    },
+    {
+      "id": "shell.notifications.user3",
+      "kind": "avatar",
+      "description": "Payment — person on blue background",
+      "purpose": "Notification row avatar (48px).",
+      "usedIn": [
+        "layouts/full/vertical/header/Notifications.tsx"
+      ],
+      "screenshots": [
+        "148"
+      ],
+      "displaySize": {
+        "width": 48,
+        "height": 48
+      },
+      "recommendedSize": {
+        "width": 160,
+        "height": 160
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "3D cartoon character, head & shoulders, centred, on a transparent background. Rendered inside a circle with a pale primary tint behind it.",
+      "suggestedPath": "public/images/shell/notifications-user3.png",
+      "src": "/images/shell/notifications-user3.png",
+      "alt": "Payment — person on blue background",
+      "module": "shell",
+      "status": "Sample included"
+    },
+    {
+      "id": "shell.notifications.user4",
+      "kind": "avatar",
+      "description": "Jolly — woman with yellow hair, lilac background",
+      "purpose": "Notification row avatar (48px).",
+      "usedIn": [
+        "layouts/full/vertical/header/Notifications.tsx"
+      ],
+      "screenshots": [
+        "148"
+      ],
+      "displaySize": {
+        "width": 48,
+        "height": 48
+      },
+      "recommendedSize": {
+        "width": 160,
+        "height": 160
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "3D cartoon character, head & shoulders, centred, on a transparent background. Rendered inside a circle with a pale primary tint behind it.",
+      "suggestedPath": "public/images/shell/notifications-user4.png",
+      "src": "/images/shell/notifications-user4.png",
+      "alt": "Jolly — woman with yellow hair, lilac background",
+      "module": "shell",
+      "status": "Sample included"
+    },
+    {
+      "id": "shell.notifications.user5",
+      "kind": "avatar",
+      "description": "Roman (repeat) — bearded man",
+      "purpose": "Notification row avatar (48px).",
+      "usedIn": [
+        "layouts/full/vertical/header/Notifications.tsx"
+      ],
+      "screenshots": [
+        "148"
+      ],
+      "displaySize": {
+        "width": 48,
+        "height": 48
+      },
+      "recommendedSize": {
+        "width": 160,
+        "height": 160
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "3D cartoon character, head & shoulders, centred, on a transparent background. Rendered inside a circle with a pale primary tint behind it.",
+      "suggestedPath": "public/images/shell/notifications-user5.png",
+      "src": "/images/shell/notifications-user5.png",
+      "alt": "Roman (repeat) — bearded man",
+      "module": "shell",
+      "status": "Sample included"
+    },
+    {
+      "id": "shell.flag.en",
+      "kind": "flag",
+      "description": "United Kingdom flag",
+      "purpose": "Language switcher (header) — current language button and dropdown rows.",
+      "usedIn": [
+        "layouts/full/vertical/header/Language.tsx"
+      ],
+      "screenshots": [
+        "150"
+      ],
+      "displaySize": {
+        "width": 20,
+        "height": 20
+      },
+      "recommendedSize": {
+        "width": 64,
+        "height": 64
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "svg",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "Circular flag icon. Simple round SVG flags ship in public/images/flags — overwrite them to restyle.",
+      "suggestedPath": "public/images/flags/en.svg",
+      "src": "/images/flags/en.svg",
+      "alt": "United Kingdom flag",
+      "module": "shell",
+      "status": "Sample included"
+    },
+    {
+      "id": "shell.flag.zh",
+      "kind": "flag",
+      "description": "China flag",
+      "purpose": "Language switcher (header) — current language button and dropdown rows.",
+      "usedIn": [
+        "layouts/full/vertical/header/Language.tsx"
+      ],
+      "screenshots": [
+        "150"
+      ],
+      "displaySize": {
+        "width": 20,
+        "height": 20
+      },
+      "recommendedSize": {
+        "width": 64,
+        "height": 64
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "svg",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "Circular flag icon. Simple round SVG flags ship in public/images/flags — overwrite them to restyle.",
+      "suggestedPath": "public/images/flags/zh.svg",
+      "src": "/images/flags/zh.svg",
+      "alt": "China flag",
+      "module": "shell",
+      "status": "Sample included"
+    },
+    {
+      "id": "shell.flag.fr",
+      "kind": "flag",
+      "description": "France flag",
+      "purpose": "Language switcher (header) — current language button and dropdown rows.",
+      "usedIn": [
+        "layouts/full/vertical/header/Language.tsx"
+      ],
+      "screenshots": [
+        "150"
+      ],
+      "displaySize": {
+        "width": 20,
+        "height": 20
+      },
+      "recommendedSize": {
+        "width": 64,
+        "height": 64
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "svg",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "Circular flag icon. Simple round SVG flags ship in public/images/flags — overwrite them to restyle.",
+      "suggestedPath": "public/images/flags/fr.svg",
+      "src": "/images/flags/fr.svg",
+      "alt": "France flag",
+      "module": "shell",
+      "status": "Sample included"
+    },
+    {
+      "id": "shell.flag.ar",
+      "kind": "flag",
+      "description": "Saudi Arabia flag",
+      "purpose": "Language switcher (header) — current language button and dropdown rows.",
+      "usedIn": [
+        "layouts/full/vertical/header/Language.tsx"
+      ],
+      "screenshots": [
+        "150"
+      ],
+      "displaySize": {
+        "width": 20,
+        "height": 20
+      },
+      "recommendedSize": {
+        "width": 64,
+        "height": 64
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "svg",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "Circular flag icon. Simple round SVG flags ship in public/images/flags — overwrite them to restyle.",
+      "suggestedPath": "public/images/flags/ar.svg",
+      "src": "/images/flags/ar.svg",
+      "alt": "Saudi Arabia flag",
+      "module": "shell",
+      "status": "Sample included"
+    },
+    {
+      "id": "shell.cart.empty",
+      "kind": "illustration",
+      "description": "Flat illustration: woman looking into an empty shopping basket with a question-mark speech bubble",
+      "purpose": "Empty state of the Shopping Cart drawer (header cart icon).",
+      "usedIn": [
+        "layouts/full/vertical/header/Cart.tsx"
+      ],
+      "screenshots": [
+        "149"
+      ],
+      "displaySize": {
+        "width": 200,
+        "height": 165
+      },
+      "recommendedSize": {
+        "width": 600,
+        "height": 495
+      },
+      "aspectRatio": "40:33",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "Use brand primary + one accent colour. Keep generous whitespace; drawer is 320px wide.",
+      "suggestedPath": "public/images/shell/cart-empty.svg",
+      "src": "/images/shell/cart-empty.png",
+      "alt": "Empty shopping cart",
+      "module": "shell",
+      "status": "Sample included"
+    },
+    {
+      "id": "dashboards.welcome.illustration",
+      "kind": "illustration",
+      "description": "Person with laptop and plants used in the Congratulations Mike card",
+      "purpose": "Adds the welcome-card illustration on the dashboard hero panel",
+      "usedIn": [
+        "modules/dashboards/pages/DashboardPage.tsx"
+      ],
+      "screenshots": [
+        "001",
+        "002",
+        "003",
+        "157"
+      ],
+      "displaySize": {
+        "width": 260,
+        "height": 170
+      },
+      "recommendedSize": {
+        "width": 520,
+        "height": 340
+      },
+      "aspectRatio": "26:17",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "Transparent cut-out; anchor to the lower-right edge of the welcome panel.",
+      "suggestedPath": "public/images/dashboards/welcome-illustration.webp",
+      "src": "/images/dashboards/welcome-illustration.png",
+      "alt": "Person working on a laptop beside leafy plants",
+      "module": "dashboards",
+      "status": "Sample included"
+    },
+    {
+      "id": "dashboards.map.usa",
+      "kind": "illustration",
+      "description": "Light USA map with four coloured location markers",
+      "purpose": "Shows top US locations in the Visit From USA card",
+      "usedIn": [
+        "modules/dashboards/pages/DashboardPage.tsx"
+      ],
+      "screenshots": [
+        "004",
+        "157"
+      ],
+      "displaySize": {
+        "width": 270,
+        "height": 175
+      },
+      "recommendedSize": {
+        "width": 540,
+        "height": 350
+      },
+      "aspectRatio": "54:35",
+      "formats": [
+        "svg",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "Keep the map centred with whitespace around the markers.",
+      "suggestedPath": "public/images/dashboards/usa-map.svg",
+      "src": "/images/dashboards/usa-map.png",
+      "alt": "Map of the United States with location markers",
+      "module": "dashboards",
+      "status": "Sample included"
+    },
+    {
+      "id": "dashboards.product.iphone",
+      "kind": "product",
+      "description": "iPhone 13 Pro Max product thumbnail",
+      "purpose": "Product thumbnail in the dashboard products and Latest reviews rows",
+      "usedIn": [
+        "modules/dashboards/pages/DashboardPage.tsx"
+      ],
+      "screenshots": [
+        "004",
+        "005",
+        "006",
+        "007",
+        "008",
+        "009",
+        "157"
+      ],
+      "displaySize": {
+        "width": 48,
+        "height": 36
+      },
+      "recommendedSize": {
+        "width": 96,
+        "height": 72
+      },
+      "aspectRatio": "4:3",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "notes": "Use object-fit contain on a transparent or very pale thumbnail background.",
+      "suggestedPath": "public/images/dashboards/iphone.webp",
+      "src": "/images/dashboards/iphone.png",
+      "alt": "iPhone 13 Pro Max phone product thumbnail",
+      "module": "dashboards",
+      "status": "Sample included"
+    },
+    {
+      "id": "dashboards.product.macbook",
+      "kind": "product",
+      "description": "Apple MacBook Pro 13 product thumbnail",
+      "purpose": "Product thumbnail in the dashboard products and Latest reviews rows",
+      "usedIn": [
+        "modules/dashboards/pages/DashboardPage.tsx"
+      ],
+      "screenshots": [
+        "004",
+        "005",
+        "006",
+        "007",
+        "008",
+        "009",
+        "157"
+      ],
+      "displaySize": {
+        "width": 48,
+        "height": 36
+      },
+      "recommendedSize": {
+        "width": 96,
+        "height": 72
+      },
+      "aspectRatio": "4:3",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "notes": "Use object-fit contain on a transparent or very pale thumbnail background.",
+      "suggestedPath": "public/images/dashboards/macbook.webp",
+      "src": "/images/dashboards/macbook.png",
+      "alt": "Apple MacBook Pro product thumbnail",
+      "module": "dashboards",
+      "status": "Sample included"
+    },
+    {
+      "id": "dashboards.product.playstation",
+      "kind": "product",
+      "description": "PlayStation 5 DualSense product thumbnail",
+      "purpose": "Product thumbnail in the dashboard products and Latest reviews rows",
+      "usedIn": [
+        "modules/dashboards/pages/DashboardPage.tsx"
+      ],
+      "screenshots": [
+        "004",
+        "005",
+        "006",
+        "007",
+        "008",
+        "009",
+        "157"
+      ],
+      "displaySize": {
+        "width": 48,
+        "height": 36
+      },
+      "recommendedSize": {
+        "width": 96,
+        "height": 72
+      },
+      "aspectRatio": "4:3",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "notes": "Use object-fit contain on a transparent or very pale thumbnail background.",
+      "suggestedPath": "public/images/dashboards/playstation.webp",
+      "src": "/images/dashboards/playstation.png",
+      "alt": "PlayStation 5 DualSense controller product thumbnail",
+      "module": "dashboards",
+      "status": "Sample included"
+    },
+    {
+      "id": "dashboards.product.chair",
+      "kind": "product",
+      "description": "Amazon Basics Mesh chair product thumbnail",
+      "purpose": "Product thumbnail in the dashboard products and Latest reviews rows",
+      "usedIn": [
+        "modules/dashboards/pages/DashboardPage.tsx"
+      ],
+      "screenshots": [
+        "004",
+        "005",
+        "006",
+        "007",
+        "008",
+        "009",
+        "157"
+      ],
+      "displaySize": {
+        "width": 48,
+        "height": 36
+      },
+      "recommendedSize": {
+        "width": 96,
+        "height": 72
+      },
+      "aspectRatio": "4:3",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "notes": "Use object-fit contain on a transparent or very pale thumbnail background.",
+      "suggestedPath": "public/images/dashboards/chair.webp",
+      "src": "/images/dashboards/chair.png",
+      "alt": "Amazon Basics office chair product thumbnail",
+      "module": "dashboards",
+      "status": "Sample included"
+    },
+    {
+      "id": "dashboards.product.sony",
+      "kind": "product",
+      "description": "Sony X85J television product thumbnail",
+      "purpose": "Product thumbnail in the dashboard products and Latest reviews rows",
+      "usedIn": [
+        "modules/dashboards/pages/DashboardPage.tsx"
+      ],
+      "screenshots": [
+        "004",
+        "005",
+        "006",
+        "007",
+        "008",
+        "009",
+        "157"
+      ],
+      "displaySize": {
+        "width": 48,
+        "height": 36
+      },
+      "recommendedSize": {
+        "width": 96,
+        "height": 72
+      },
+      "aspectRatio": "4:3",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "notes": "Use object-fit contain on a transparent or very pale thumbnail background.",
+      "suggestedPath": "public/images/dashboards/sony.webp",
+      "src": "/images/dashboards/sony.png",
+      "alt": "Sony television product thumbnail",
+      "module": "dashboards",
+      "status": "Sample included"
+    },
+    {
+      "id": "dashboards.avatar.arlene",
+      "kind": "avatar",
+      "description": "Arlene McCoy customer avatar",
+      "purpose": "Customer avatar in the Latest reviews table and purchaser stack",
+      "usedIn": [
+        "modules/dashboards/pages/DashboardPage.tsx"
+      ],
+      "screenshots": [
+        "001",
+        "002",
+        "003",
+        "005",
+        "006",
+        "007",
+        "008",
+        "009",
+        "157"
+      ],
+      "displaySize": {
+        "width": 30,
+        "height": 30
+      },
+      "recommendedSize": {
+        "width": 60,
+        "height": 60
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png"
+      ],
+      "transparent": true,
+      "notes": "Circle-cropped customer face from the dashboard reference.",
+      "suggestedPath": "public/images/dashboards/avatar-arlene.png",
+      "src": "/images/dashboards/avatar-arlene.png",
+      "alt": "Arlene McCoy customer avatar",
+      "module": "dashboards",
+      "status": "Sample included"
+    },
+    {
+      "id": "dashboards.avatar.jerome",
+      "kind": "avatar",
+      "description": "Jerome Bell customer avatar",
+      "purpose": "Customer avatar in the Latest reviews table and purchaser stack",
+      "usedIn": [
+        "modules/dashboards/pages/DashboardPage.tsx"
+      ],
+      "screenshots": [
+        "001",
+        "002",
+        "003",
+        "005",
+        "006",
+        "007",
+        "008",
+        "009",
+        "157"
+      ],
+      "displaySize": {
+        "width": 30,
+        "height": 30
+      },
+      "recommendedSize": {
+        "width": 60,
+        "height": 60
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png"
+      ],
+      "transparent": true,
+      "notes": "Circle-cropped customer face from the dashboard reference.",
+      "suggestedPath": "public/images/dashboards/avatar-jerome.png",
+      "src": "/images/dashboards/avatar-jerome.png",
+      "alt": "Jerome Bell customer avatar",
+      "module": "dashboards",
+      "status": "Sample included"
+    },
+    {
+      "id": "dashboards.avatar.jacob",
+      "kind": "avatar",
+      "description": "Jacob Jones customer avatar",
+      "purpose": "Customer avatar in the Latest reviews table and purchaser stack",
+      "usedIn": [
+        "modules/dashboards/pages/DashboardPage.tsx"
+      ],
+      "screenshots": [
+        "001",
+        "002",
+        "003",
+        "005",
+        "006",
+        "007",
+        "008",
+        "009",
+        "157"
+      ],
+      "displaySize": {
+        "width": 30,
+        "height": 30
+      },
+      "recommendedSize": {
+        "width": 60,
+        "height": 60
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png"
+      ],
+      "transparent": true,
+      "notes": "Circle-cropped customer face from the dashboard reference.",
+      "suggestedPath": "public/images/dashboards/avatar-jacob.png",
+      "src": "/images/dashboards/avatar-jacob.png",
+      "alt": "Jacob Jones customer avatar",
+      "module": "dashboards",
+      "status": "Sample included"
+    },
+    {
+      "id": "dashboards.avatar.annette",
+      "kind": "avatar",
+      "description": "Annette Black customer avatar",
+      "purpose": "Customer avatar in the Latest reviews table and purchaser stack",
+      "usedIn": [
+        "modules/dashboards/pages/DashboardPage.tsx"
+      ],
+      "screenshots": [
+        "001",
+        "002",
+        "003",
+        "005",
+        "006",
+        "007",
+        "008",
+        "009",
+        "157"
+      ],
+      "displaySize": {
+        "width": 30,
+        "height": 30
+      },
+      "recommendedSize": {
+        "width": 60,
+        "height": 60
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png"
+      ],
+      "transparent": true,
+      "notes": "Circle-cropped customer face from the dashboard reference.",
+      "suggestedPath": "public/images/dashboards/avatar-annette.png",
+      "src": "/images/dashboards/avatar-annette.png",
+      "alt": "Annette Black customer avatar",
+      "module": "dashboards",
+      "status": "Sample included"
+    },
+    {
+      "id": "dashboards.avatar.albert",
+      "kind": "avatar",
+      "description": "Albert Flores customer avatar",
+      "purpose": "Customer avatar in the Latest reviews table and purchaser stack",
+      "usedIn": [
+        "modules/dashboards/pages/DashboardPage.tsx"
+      ],
+      "screenshots": [
+        "001",
+        "002",
+        "003",
+        "005",
+        "006",
+        "007",
+        "008",
+        "009",
+        "157"
+      ],
+      "displaySize": {
+        "width": 30,
+        "height": 30
+      },
+      "recommendedSize": {
+        "width": 60,
+        "height": 60
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png"
+      ],
+      "transparent": true,
+      "notes": "Circle-cropped customer face from the dashboard reference.",
+      "suggestedPath": "public/images/dashboards/avatar-albert.png",
+      "src": "/images/dashboards/avatar-albert.png",
+      "alt": "Albert Flores customer avatar",
+      "module": "dashboards",
+      "status": "Sample included"
+    },
+    {
+      "id": "invoice.detail.brand-logo",
+      "kind": "logo",
+      "description": "Blue Spike Admin rocket mark printed in the invoice heading",
+      "purpose": "Brands the invoice detail header without coupling the page to a fixed image URL",
+      "usedIn": [
+        "modules/invoice/components/InvoicePrimitives.tsx"
+      ],
+      "screenshots": [
+        "013",
+        "043"
+      ],
+      "displaySize": {
+        "width": 26,
+        "height": 30
+      },
+      "recommendedSize": {
+        "width": 52,
+        "height": 60
+      },
+      "aspectRatio": "13:15",
+      "formats": [
+        "svg",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "Keep the mark centered with transparent safe area; shown immediately before “Spike Admin”.",
+      "suggestedPath": "public/images/invoice/spike-logo.svg",
+      "src": "/images/invoice/spike-logo.svg",
+      "alt": "Spike Admin logo",
+      "module": "invoice",
+      "status": "Sample included"
+    },
+    {
+      "id": "account-pricing-faq.pricing.silver-medal",
+      "kind": "illustration",
+      "description": "Silver membership medal with a dark ribbon",
+      "purpose": "Silver pricing tier artwork.",
+      "usedIn": [
+        "modules/account-pricing-faq/pages/PricingPage.tsx"
+      ],
+      "screenshots": [
+        "017"
+      ],
+      "displaySize": {
+        "width": 72,
+        "height": 80
+      },
+      "recommendedSize": {
+        "width": 144,
+        "height": 160
+      },
+      "aspectRatio": "9:10",
+      "formats": [
+        "png",
+        "webp",
+        "svg"
+      ],
+      "transparent": true,
+      "notes": "Centre the medal and ribbon; preserve transparent edges.",
+      "suggestedPath": "public/images/account-pricing-faq/silver-medal.png",
+      "src": "/images/account-pricing-faq/silver-medal.png",
+      "alt": "Silver membership medal",
+      "module": "account-pricing-faq",
+      "status": "Sample included"
+    },
+    {
+      "id": "account-pricing-faq.pricing.bronze-medal",
+      "kind": "illustration",
+      "description": "Bronze membership medal with a dark ribbon",
+      "purpose": "Bronze pricing tier artwork.",
+      "usedIn": [
+        "modules/account-pricing-faq/pages/PricingPage.tsx"
+      ],
+      "screenshots": [
+        "017"
+      ],
+      "displaySize": {
+        "width": 72,
+        "height": 80
+      },
+      "recommendedSize": {
+        "width": 144,
+        "height": 160
+      },
+      "aspectRatio": "9:10",
+      "formats": [
+        "png",
+        "webp",
+        "svg"
+      ],
+      "transparent": true,
+      "notes": "Centre the medal and ribbon; preserve transparent edges.",
+      "suggestedPath": "public/images/account-pricing-faq/bronze-medal.png",
+      "src": "/images/account-pricing-faq/bronze-medal.png",
+      "alt": "Bronze membership medal",
+      "module": "account-pricing-faq",
+      "status": "Sample included"
+    },
+    {
+      "id": "account-pricing-faq.pricing.gold-medal",
+      "kind": "illustration",
+      "description": "Gold membership medal with a dark ribbon",
+      "purpose": "Gold pricing tier artwork.",
+      "usedIn": [
+        "modules/account-pricing-faq/pages/PricingPage.tsx"
+      ],
+      "screenshots": [
+        "017"
+      ],
+      "displaySize": {
+        "width": 72,
+        "height": 80
+      },
+      "recommendedSize": {
+        "width": 144,
+        "height": 160
+      },
+      "aspectRatio": "9:10",
+      "formats": [
+        "png",
+        "webp",
+        "svg"
+      ],
+      "transparent": true,
+      "notes": "Centre the medal and ribbon; preserve transparent edges.",
+      "suggestedPath": "public/images/account-pricing-faq/gold-medal.png",
+      "src": "/images/account-pricing-faq/gold-medal.png",
+      "alt": "Gold membership medal",
+      "module": "account-pricing-faq",
+      "status": "Sample included"
+    },
+    {
+      "id": "account-pricing-faq.account.profile-avatar",
+      "kind": "avatar",
+      "description": "Bearded profile portrait on a warm circular background",
+      "purpose": "Account profile image in Change Profile.",
+      "usedIn": [
+        "modules/account-pricing-faq/pages/AccountSettingsPage.tsx"
+      ],
+      "screenshots": [
+        "018",
+        "046"
+      ],
+      "displaySize": {
+        "width": 98,
+        "height": 98
+      },
+      "recommendedSize": {
+        "width": 196,
+        "height": 196
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": true,
+      "notes": "Render circularly; keep head and shoulders centred.",
+      "suggestedPath": "public/images/account-pricing-faq/profile-avatar.png",
+      "src": "/images/account-pricing-faq/profile-avatar.png",
+      "alt": "Profile avatar",
+      "module": "account-pricing-faq",
+      "status": "Sample included"
+    },
+    {
+      "id": "account-pricing-faq.faq.support-avatar-one",
+      "kind": "avatar",
+      "description": "Support team member 1 avatar",
+      "purpose": "Small support-team avatar row above the FAQ contact CTA.",
+      "usedIn": [
+        "modules/account-pricing-faq/pages/FaqPage.tsx"
+      ],
+      "screenshots": [
+        "022"
+      ],
+      "displaySize": {
+        "width": 34,
+        "height": 34
+      },
+      "recommendedSize": {
+        "width": 102,
+        "height": 102
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": true,
+      "notes": "Circular crop; overlap the three avatars by 4px.",
+      "suggestedPath": "public/images/account-pricing-faq/support-avatar-one.png",
+      "src": "/images/account-pricing-faq/support-avatar-one.png",
+      "alt": "Support team member 1",
+      "module": "account-pricing-faq",
+      "status": "Sample included"
+    },
+    {
+      "id": "account-pricing-faq.faq.support-avatar-two",
+      "kind": "avatar",
+      "description": "Support team member 2 avatar",
+      "purpose": "Small support-team avatar row above the FAQ contact CTA.",
+      "usedIn": [
+        "modules/account-pricing-faq/pages/FaqPage.tsx"
+      ],
+      "screenshots": [
+        "022"
+      ],
+      "displaySize": {
+        "width": 34,
+        "height": 34
+      },
+      "recommendedSize": {
+        "width": 102,
+        "height": 102
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": true,
+      "notes": "Circular crop; overlap the three avatars by 4px.",
+      "suggestedPath": "public/images/account-pricing-faq/support-avatar-two.png",
+      "src": "/images/account-pricing-faq/support-avatar-two.png",
+      "alt": "Support team member 2",
+      "module": "account-pricing-faq",
+      "status": "Sample included"
+    },
+    {
+      "id": "account-pricing-faq.faq.support-avatar-three",
+      "kind": "avatar",
+      "description": "Support team member 3 avatar",
+      "purpose": "Small support-team avatar row above the FAQ contact CTA.",
+      "usedIn": [
+        "modules/account-pricing-faq/pages/FaqPage.tsx"
+      ],
+      "screenshots": [
+        "022"
+      ],
+      "displaySize": {
+        "width": 34,
+        "height": 34
+      },
+      "recommendedSize": {
+        "width": 102,
+        "height": 102
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": true,
+      "notes": "Circular crop; overlap the three avatars by 4px.",
+      "suggestedPath": "public/images/account-pricing-faq/support-avatar-three.png",
+      "src": "/images/account-pricing-faq/support-avatar-three.png",
+      "alt": "Support team member 3",
+      "module": "account-pricing-faq",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.cover",
+      "kind": "banner",
+      "description": "Abstract pastel profile cover with spheres and flowing shapes",
+      "purpose": "Profile hero cover behind Mathew Anderson’s avatar.",
+      "usedIn": [
+        "src/modules/user-profile/components/profile/ProfileHero.tsx"
+      ],
+      "screenshots": [
+        "024",
+        "026",
+        "027"
+      ],
+      "displaySize": {
+        "width": 930,
+        "height": 280
+      },
+      "recommendedSize": {
+        "width": 1860,
+        "height": 560
+      },
+      "aspectRatio": "4.11:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Use the measured full-width cover crop; keep the large peach sphere near centre.",
+      "suggestedPath": "public/images/user-profile/profile-cover.png",
+      "src": "/images/user-profile/profile-cover.png",
+      "alt": "Abstract pastel profile cover",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.profile-avatar",
+      "kind": "avatar",
+      "description": "Mathew Anderson profile avatar",
+      "purpose": "User profile, chat list, follower or friend avatar.",
+      "usedIn": [
+        "src/modules/user-profile/pages/ChatsPage.tsx",
+        "src/modules/user-profile/components/profile/ProfileHero.tsx"
+      ],
+      "screenshots": [
+        "024"
+      ],
+      "displaySize": {
+        "width": 88,
+        "height": 88
+      },
+      "recommendedSize": {
+        "width": 264,
+        "height": 264
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Keep the crop centred on the 3D character head and shoulders.",
+      "suggestedPath": "public/images/user-profile/profile-avatar.png",
+      "src": "/images/user-profile/profile-avatar.png",
+      "alt": "Mathew Anderson profile avatar",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.post-media",
+      "kind": "thumbnail",
+      "description": "Yellow Ridley book graphic with paper planes",
+      "purpose": "Large media image in the profile feed post.",
+      "usedIn": [
+        "src/modules/user-profile/pages/ProfilePage.tsx"
+      ],
+      "screenshots": [
+        "025",
+        "029"
+      ],
+      "displaySize": {
+        "width": 574,
+        "height": 293
+      },
+      "recommendedSize": {
+        "width": 1148,
+        "height": 586
+      },
+      "aspectRatio": "1.96:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Rounded 28px corners in the feed; cropped from the reference media.",
+      "suggestedPath": "public/images/user-profile/ridley-post.png",
+      "src": "/images/user-profile/ridley-post.png",
+      "alt": "Ridley book graphic",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.chat-media",
+      "kind": "thumbnail",
+      "description": "Dark abstract ring and branch image",
+      "purpose": "Shared media preview inside the chat conversation.",
+      "usedIn": [
+        "src/modules/user-profile/pages/ChatsPage.tsx"
+      ],
+      "screenshots": [
+        "023"
+      ],
+      "displaySize": {
+        "width": 202,
+        "height": 134
+      },
+      "recommendedSize": {
+        "width": 404,
+        "height": 268
+      },
+      "aspectRatio": "1.5:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Keep the dark crop and rounded 15px corners.",
+      "suggestedPath": "public/images/user-profile/chat-media.png",
+      "src": "/images/user-profile/chat-media.png",
+      "alt": "Shared chat media",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.photo-1",
+      "kind": "avatar",
+      "description": "Profile photo 1",
+      "purpose": "Small photo tile in the Photos card.",
+      "usedIn": [
+        "src/modules/user-profile/components/profile/PhotosCard.tsx"
+      ],
+      "screenshots": [
+        "025",
+        "029",
+        "158"
+      ],
+      "displaySize": {
+        "width": 74,
+        "height": 74
+      },
+      "recommendedSize": {
+        "width": 222,
+        "height": 222
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Square crop with 5px rounded corners.",
+      "suggestedPath": "public/images/user-profile/photo-1.png",
+      "src": "/images/user-profile/photo-1.png",
+      "alt": "Profile photo 1",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.photo-2",
+      "kind": "avatar",
+      "description": "Profile photo 2",
+      "purpose": "Small photo tile in the Photos card.",
+      "usedIn": [
+        "src/modules/user-profile/components/profile/PhotosCard.tsx"
+      ],
+      "screenshots": [
+        "025",
+        "029",
+        "158"
+      ],
+      "displaySize": {
+        "width": 74,
+        "height": 74
+      },
+      "recommendedSize": {
+        "width": 222,
+        "height": 222
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Square crop with 5px rounded corners.",
+      "suggestedPath": "public/images/user-profile/photo-2.png",
+      "src": "/images/user-profile/photo-2.png",
+      "alt": "Profile photo 2",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.photo-3",
+      "kind": "avatar",
+      "description": "Profile photo 3",
+      "purpose": "Small photo tile in the Photos card.",
+      "usedIn": [
+        "src/modules/user-profile/components/profile/PhotosCard.tsx"
+      ],
+      "screenshots": [
+        "025",
+        "029",
+        "158"
+      ],
+      "displaySize": {
+        "width": 74,
+        "height": 74
+      },
+      "recommendedSize": {
+        "width": 222,
+        "height": 222
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Square crop with 5px rounded corners.",
+      "suggestedPath": "public/images/user-profile/photo-3.png",
+      "src": "/images/user-profile/photo-3.png",
+      "alt": "Profile photo 3",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.photo-4",
+      "kind": "avatar",
+      "description": "Profile photo 4",
+      "purpose": "Small photo tile in the Photos card.",
+      "usedIn": [
+        "src/modules/user-profile/components/profile/PhotosCard.tsx"
+      ],
+      "screenshots": [
+        "025",
+        "029",
+        "158"
+      ],
+      "displaySize": {
+        "width": 74,
+        "height": 74
+      },
+      "recommendedSize": {
+        "width": 222,
+        "height": 222
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Square crop with 5px rounded corners.",
+      "suggestedPath": "public/images/user-profile/photo-4.png",
+      "src": "/images/user-profile/photo-4.png",
+      "alt": "Profile photo 4",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.photo-5",
+      "kind": "avatar",
+      "description": "Profile photo 5",
+      "purpose": "Small photo tile in the Photos card.",
+      "usedIn": [
+        "src/modules/user-profile/components/profile/PhotosCard.tsx"
+      ],
+      "screenshots": [
+        "025",
+        "029",
+        "158"
+      ],
+      "displaySize": {
+        "width": 74,
+        "height": 74
+      },
+      "recommendedSize": {
+        "width": 222,
+        "height": 222
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Square crop with 5px rounded corners.",
+      "suggestedPath": "public/images/user-profile/photo-5.png",
+      "src": "/images/user-profile/photo-5.png",
+      "alt": "Profile photo 5",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.photo-6",
+      "kind": "avatar",
+      "description": "Profile photo 6",
+      "purpose": "Small photo tile in the Photos card.",
+      "usedIn": [
+        "src/modules/user-profile/components/profile/PhotosCard.tsx"
+      ],
+      "screenshots": [
+        "025",
+        "029",
+        "158"
+      ],
+      "displaySize": {
+        "width": 74,
+        "height": 74
+      },
+      "recommendedSize": {
+        "width": 222,
+        "height": 222
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Square crop with 5px rounded corners.",
+      "suggestedPath": "public/images/user-profile/photo-6.png",
+      "src": "/images/user-profile/photo-6.png",
+      "alt": "Profile photo 6",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.photo-7",
+      "kind": "avatar",
+      "description": "Profile photo 7",
+      "purpose": "Small photo tile in the Photos card.",
+      "usedIn": [
+        "src/modules/user-profile/components/profile/PhotosCard.tsx"
+      ],
+      "screenshots": [
+        "025",
+        "029",
+        "158"
+      ],
+      "displaySize": {
+        "width": 74,
+        "height": 74
+      },
+      "recommendedSize": {
+        "width": 222,
+        "height": 222
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Square crop with 5px rounded corners.",
+      "suggestedPath": "public/images/user-profile/photo-7.png",
+      "src": "/images/user-profile/photo-7.png",
+      "alt": "Profile photo 7",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.photo-8",
+      "kind": "avatar",
+      "description": "Profile photo 8",
+      "purpose": "Small photo tile in the Photos card.",
+      "usedIn": [
+        "src/modules/user-profile/components/profile/PhotosCard.tsx"
+      ],
+      "screenshots": [
+        "025",
+        "029",
+        "158"
+      ],
+      "displaySize": {
+        "width": 74,
+        "height": 74
+      },
+      "recommendedSize": {
+        "width": 222,
+        "height": 222
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Square crop with 5px rounded corners.",
+      "suggestedPath": "public/images/user-profile/photo-8.png",
+      "src": "/images/user-profile/photo-8.png",
+      "alt": "Profile photo 8",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.photo-9",
+      "kind": "avatar",
+      "description": "Profile photo 9",
+      "purpose": "Small photo tile in the Photos card.",
+      "usedIn": [
+        "src/modules/user-profile/components/profile/PhotosCard.tsx"
+      ],
+      "screenshots": [
+        "025",
+        "029",
+        "158"
+      ],
+      "displaySize": {
+        "width": 74,
+        "height": 74
+      },
+      "recommendedSize": {
+        "width": 222,
+        "height": 222
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Square crop with 5px rounded corners.",
+      "suggestedPath": "public/images/user-profile/photo-9.png",
+      "src": "/images/user-profile/photo-9.png",
+      "alt": "Profile photo 9",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.chat-avatar-1",
+      "kind": "avatar",
+      "description": "Chat contact 1",
+      "purpose": "User profile, chat list, follower or friend avatar.",
+      "usedIn": [
+        "src/modules/user-profile/pages/ChatsPage.tsx",
+        "src/modules/user-profile/components/profile/ProfileHero.tsx"
+      ],
+      "screenshots": [
+        "023"
+      ],
+      "displaySize": {
+        "width": 36,
+        "height": 36
+      },
+      "recommendedSize": {
+        "width": 108,
+        "height": 108
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Keep the crop centred on the 3D character head and shoulders.",
+      "suggestedPath": "public/images/user-profile/chat-avatar-1.png",
+      "src": "/images/user-profile/chat-avatar-1.png",
+      "alt": "Chat contact 1",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.chat-avatar-2",
+      "kind": "avatar",
+      "description": "Chat contact 2",
+      "purpose": "User profile, chat list, follower or friend avatar.",
+      "usedIn": [
+        "src/modules/user-profile/pages/ChatsPage.tsx",
+        "src/modules/user-profile/components/profile/ProfileHero.tsx"
+      ],
+      "screenshots": [
+        "023"
+      ],
+      "displaySize": {
+        "width": 36,
+        "height": 36
+      },
+      "recommendedSize": {
+        "width": 108,
+        "height": 108
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Keep the crop centred on the 3D character head and shoulders.",
+      "suggestedPath": "public/images/user-profile/chat-avatar-2.png",
+      "src": "/images/user-profile/chat-avatar-2.png",
+      "alt": "Chat contact 2",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.chat-avatar-3",
+      "kind": "avatar",
+      "description": "Chat contact 3",
+      "purpose": "User profile, chat list, follower or friend avatar.",
+      "usedIn": [
+        "src/modules/user-profile/pages/ChatsPage.tsx",
+        "src/modules/user-profile/components/profile/ProfileHero.tsx"
+      ],
+      "screenshots": [
+        "023"
+      ],
+      "displaySize": {
+        "width": 36,
+        "height": 36
+      },
+      "recommendedSize": {
+        "width": 108,
+        "height": 108
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Keep the crop centred on the 3D character head and shoulders.",
+      "suggestedPath": "public/images/user-profile/chat-avatar-3.png",
+      "src": "/images/user-profile/chat-avatar-3.png",
+      "alt": "Chat contact 3",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.chat-avatar-4",
+      "kind": "avatar",
+      "description": "Chat contact 4",
+      "purpose": "User profile, chat list, follower or friend avatar.",
+      "usedIn": [
+        "src/modules/user-profile/pages/ChatsPage.tsx",
+        "src/modules/user-profile/components/profile/ProfileHero.tsx"
+      ],
+      "screenshots": [
+        "023"
+      ],
+      "displaySize": {
+        "width": 36,
+        "height": 36
+      },
+      "recommendedSize": {
+        "width": 108,
+        "height": 108
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Keep the crop centred on the 3D character head and shoulders.",
+      "suggestedPath": "public/images/user-profile/chat-avatar-4.png",
+      "src": "/images/user-profile/chat-avatar-4.png",
+      "alt": "Chat contact 4",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.chat-avatar-5",
+      "kind": "avatar",
+      "description": "Chat contact 5",
+      "purpose": "User profile, chat list, follower or friend avatar.",
+      "usedIn": [
+        "src/modules/user-profile/pages/ChatsPage.tsx",
+        "src/modules/user-profile/components/profile/ProfileHero.tsx"
+      ],
+      "screenshots": [
+        "023"
+      ],
+      "displaySize": {
+        "width": 36,
+        "height": 36
+      },
+      "recommendedSize": {
+        "width": 108,
+        "height": 108
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Keep the crop centred on the 3D character head and shoulders.",
+      "suggestedPath": "public/images/user-profile/chat-avatar-5.png",
+      "src": "/images/user-profile/chat-avatar-5.png",
+      "alt": "Chat contact 5",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.chat-avatar-6",
+      "kind": "avatar",
+      "description": "Chat contact 6",
+      "purpose": "User profile, chat list, follower or friend avatar.",
+      "usedIn": [
+        "src/modules/user-profile/pages/ChatsPage.tsx",
+        "src/modules/user-profile/components/profile/ProfileHero.tsx"
+      ],
+      "screenshots": [
+        "023"
+      ],
+      "displaySize": {
+        "width": 36,
+        "height": 36
+      },
+      "recommendedSize": {
+        "width": 108,
+        "height": 108
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Keep the crop centred on the 3D character head and shoulders.",
+      "suggestedPath": "public/images/user-profile/chat-avatar-6.png",
+      "src": "/images/user-profile/chat-avatar-6.png",
+      "alt": "Chat contact 6",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.chat-avatar-7",
+      "kind": "avatar",
+      "description": "Chat contact 7",
+      "purpose": "User profile, chat list, follower or friend avatar.",
+      "usedIn": [
+        "src/modules/user-profile/pages/ChatsPage.tsx",
+        "src/modules/user-profile/components/profile/ProfileHero.tsx"
+      ],
+      "screenshots": [
+        "023"
+      ],
+      "displaySize": {
+        "width": 36,
+        "height": 36
+      },
+      "recommendedSize": {
+        "width": 108,
+        "height": 108
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Keep the crop centred on the 3D character head and shoulders.",
+      "suggestedPath": "public/images/user-profile/chat-avatar-7.png",
+      "src": "/images/user-profile/chat-avatar-7.png",
+      "alt": "Chat contact 7",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.chat-avatar-8",
+      "kind": "avatar",
+      "description": "Chat contact 8",
+      "purpose": "User profile, chat list, follower or friend avatar.",
+      "usedIn": [
+        "src/modules/user-profile/pages/ChatsPage.tsx",
+        "src/modules/user-profile/components/profile/ProfileHero.tsx"
+      ],
+      "screenshots": [
+        "023"
+      ],
+      "displaySize": {
+        "width": 36,
+        "height": 36
+      },
+      "recommendedSize": {
+        "width": 108,
+        "height": 108
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Keep the crop centred on the 3D character head and shoulders.",
+      "suggestedPath": "public/images/user-profile/chat-avatar-8.png",
+      "src": "/images/user-profile/chat-avatar-8.png",
+      "alt": "Chat contact 8",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.gallery-1",
+      "kind": "thumbnail",
+      "description": "Gallery image 1",
+      "purpose": "Gallery card image.",
+      "usedIn": [
+        "src/modules/user-profile/pages/GalleryPage.tsx"
+      ],
+      "screenshots": [
+        "027",
+        "028"
+      ],
+      "displaySize": {
+        "width": 296,
+        "height": 177
+      },
+      "recommendedSize": {
+        "width": 592,
+        "height": 354
+      },
+      "aspectRatio": "5:3",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Use object-fit cover with 14px top corners.",
+      "suggestedPath": "public/images/user-profile/gallery-1.png",
+      "src": "/images/user-profile/gallery-1.png",
+      "alt": "Gallery image 1",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.gallery-2",
+      "kind": "thumbnail",
+      "description": "Gallery image 2",
+      "purpose": "Gallery card image.",
+      "usedIn": [
+        "src/modules/user-profile/pages/GalleryPage.tsx"
+      ],
+      "screenshots": [
+        "027",
+        "028"
+      ],
+      "displaySize": {
+        "width": 296,
+        "height": 177
+      },
+      "recommendedSize": {
+        "width": 592,
+        "height": 354
+      },
+      "aspectRatio": "5:3",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Use object-fit cover with 14px top corners.",
+      "suggestedPath": "public/images/user-profile/gallery-2.png",
+      "src": "/images/user-profile/gallery-2.png",
+      "alt": "Gallery image 2",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.gallery-3",
+      "kind": "thumbnail",
+      "description": "Gallery image 3",
+      "purpose": "Gallery card image.",
+      "usedIn": [
+        "src/modules/user-profile/pages/GalleryPage.tsx"
+      ],
+      "screenshots": [
+        "027",
+        "028"
+      ],
+      "displaySize": {
+        "width": 296,
+        "height": 177
+      },
+      "recommendedSize": {
+        "width": 592,
+        "height": 354
+      },
+      "aspectRatio": "5:3",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Use object-fit cover with 14px top corners.",
+      "suggestedPath": "public/images/user-profile/gallery-3.png",
+      "src": "/images/user-profile/gallery-3.png",
+      "alt": "Gallery image 3",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.gallery-4",
+      "kind": "thumbnail",
+      "description": "Gallery image 4",
+      "purpose": "Gallery card image.",
+      "usedIn": [
+        "src/modules/user-profile/pages/GalleryPage.tsx"
+      ],
+      "screenshots": [
+        "027",
+        "028"
+      ],
+      "displaySize": {
+        "width": 296,
+        "height": 177
+      },
+      "recommendedSize": {
+        "width": 592,
+        "height": 354
+      },
+      "aspectRatio": "5:3",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Use object-fit cover with 14px top corners.",
+      "suggestedPath": "public/images/user-profile/gallery-4.png",
+      "src": "/images/user-profile/gallery-4.png",
+      "alt": "Gallery image 4",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.gallery-5",
+      "kind": "thumbnail",
+      "description": "Gallery image 5",
+      "purpose": "Gallery card image.",
+      "usedIn": [
+        "src/modules/user-profile/pages/GalleryPage.tsx"
+      ],
+      "screenshots": [
+        "027",
+        "028"
+      ],
+      "displaySize": {
+        "width": 296,
+        "height": 177
+      },
+      "recommendedSize": {
+        "width": 592,
+        "height": 354
+      },
+      "aspectRatio": "5:3",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Use object-fit cover with 14px top corners.",
+      "suggestedPath": "public/images/user-profile/gallery-5.png",
+      "src": "/images/user-profile/gallery-5.png",
+      "alt": "Gallery image 5",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile.gallery-6",
+      "kind": "thumbnail",
+      "description": "Gallery image 6",
+      "purpose": "Gallery card image.",
+      "usedIn": [
+        "src/modules/user-profile/pages/GalleryPage.tsx"
+      ],
+      "screenshots": [
+        "027",
+        "028"
+      ],
+      "displaySize": {
+        "width": 296,
+        "height": 177
+      },
+      "recommendedSize": {
+        "width": 592,
+        "height": 354
+      },
+      "aspectRatio": "5:3",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Use object-fit cover with 14px top corners.",
+      "suggestedPath": "public/images/user-profile/gallery-6.png",
+      "src": "/images/user-profile/gallery-6.png",
+      "alt": "Gallery image 6",
+      "module": "user-profile",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile-v2.profile.cover",
+      "kind": "banner",
+      "description": "Abstract green, cream, lilac and blue profile cover artwork",
+      "purpose": "Wide cover banner behind the Mike Nielsen profile summary.",
+      "usedIn": [
+        "modules/user-profile-v2/components/ProfileHeader.tsx"
+      ],
+      "screenshots": [
+        "030",
+        "034",
+        "035"
+      ],
+      "displaySize": {
+        "width": "fluid",
+        "height": 266
+      },
+      "recommendedSize": {
+        "width": 1600,
+        "height": 460
+      },
+      "aspectRatio": "16:5",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "notes": "Crop sampled directly from the reference cover artwork.",
+      "suggestedPath": "public/images/user-profile-v2/profile-cover.webp",
+      "src": "/images/user-profile-v2/profile-cover.webp",
+      "alt": "Abstract profile cover",
+      "module": "user-profile-v2",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile-v2.avatar.mike",
+      "kind": "avatar",
+      "description": "Mike Nielsen profile avatar",
+      "purpose": "People avatar in the Users v2 profile module.",
+      "usedIn": [
+        "modules/user-profile-v2/components/ProfileHeader.tsx",
+        "modules/user-profile-v2/pages/ProfilePage.tsx"
+      ],
+      "screenshots": [
+        "030",
+        "031",
+        "034",
+        "035"
+      ],
+      "displaySize": {
+        "width": 48,
+        "height": 48
+      },
+      "recommendedSize": {
+        "width": 144,
+        "height": 144
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "notes": "Reference-derived circular crop; circle clipping is applied by ImageSlot.",
+      "suggestedPath": "public/images/user-profile-v2/mike.webp",
+      "src": "/images/user-profile-v2/avatar-mike.webp",
+      "alt": "Mike Nielsen profile avatar",
+      "module": "user-profile-v2",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile-v2.avatar.macky",
+      "kind": "avatar",
+      "description": "Macky Dawn avatar",
+      "purpose": "People avatar in the Users v2 profile module.",
+      "usedIn": [
+        "modules/user-profile-v2/components/ProfileHeader.tsx",
+        "modules/user-profile-v2/pages/ProfilePage.tsx"
+      ],
+      "screenshots": [
+        "031"
+      ],
+      "displaySize": {
+        "width": 48,
+        "height": 48
+      },
+      "recommendedSize": {
+        "width": 144,
+        "height": 144
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "notes": "Reference-derived circular crop; circle clipping is applied by ImageSlot.",
+      "suggestedPath": "public/images/user-profile-v2/macky.webp",
+      "src": "/images/user-profile-v2/avatar-macky.webp",
+      "alt": "Macky Dawn avatar",
+      "module": "user-profile-v2",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile-v2.avatar.deran",
+      "kind": "avatar",
+      "description": "Deran Mac avatar",
+      "purpose": "People avatar in the Users v2 profile module.",
+      "usedIn": [
+        "modules/user-profile-v2/components/ProfileHeader.tsx",
+        "modules/user-profile-v2/pages/ProfilePage.tsx"
+      ],
+      "screenshots": [
+        "032"
+      ],
+      "displaySize": {
+        "width": 48,
+        "height": 48
+      },
+      "recommendedSize": {
+        "width": 144,
+        "height": 144
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "notes": "Reference-derived circular crop; circle clipping is applied by ImageSlot.",
+      "suggestedPath": "public/images/user-profile-v2/deran.webp",
+      "src": "/images/user-profile-v2/avatar-deran.webp",
+      "alt": "Deran Mac avatar",
+      "module": "user-profile-v2",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile-v2.avatar.jonathan",
+      "kind": "avatar",
+      "description": "Jonathan Bg avatar",
+      "purpose": "People avatar in the Users v2 profile module.",
+      "usedIn": [
+        "modules/user-profile-v2/components/ProfileHeader.tsx",
+        "modules/user-profile-v2/pages/ProfilePage.tsx"
+      ],
+      "screenshots": [
+        "032"
+      ],
+      "displaySize": {
+        "width": 48,
+        "height": 48
+      },
+      "recommendedSize": {
+        "width": 144,
+        "height": 144
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "notes": "Reference-derived circular crop; circle clipping is applied by ImageSlot.",
+      "suggestedPath": "public/images/user-profile-v2/jonathan.webp",
+      "src": "/images/user-profile-v2/avatar-jonathan.webp",
+      "alt": "Jonathan Bg avatar",
+      "module": "user-profile-v2",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile-v2.avatar.carry",
+      "kind": "avatar",
+      "description": "Carry minati avatar",
+      "purpose": "People avatar in the Users v2 profile module.",
+      "usedIn": [
+        "modules/user-profile-v2/components/ProfileHeader.tsx",
+        "modules/user-profile-v2/pages/ProfilePage.tsx"
+      ],
+      "screenshots": [
+        "032"
+      ],
+      "displaySize": {
+        "width": 48,
+        "height": 48
+      },
+      "recommendedSize": {
+        "width": 144,
+        "height": 144
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "notes": "Reference-derived circular crop; circle clipping is applied by ImageSlot.",
+      "suggestedPath": "public/images/user-profile-v2/carry.webp",
+      "src": "/images/user-profile-v2/avatar-carry.webp",
+      "alt": "Carry minati avatar",
+      "module": "user-profile-v2",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile-v2.avatar.himesh",
+      "kind": "avatar",
+      "description": "Himesh R avatar",
+      "purpose": "People avatar in the Users v2 profile module.",
+      "usedIn": [
+        "modules/user-profile-v2/components/ProfileHeader.tsx",
+        "modules/user-profile-v2/pages/ProfilePage.tsx"
+      ],
+      "screenshots": [
+        "033"
+      ],
+      "displaySize": {
+        "width": 48,
+        "height": 48
+      },
+      "recommendedSize": {
+        "width": 144,
+        "height": 144
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "notes": "Reference-derived circular crop; circle clipping is applied by ImageSlot.",
+      "suggestedPath": "public/images/user-profile-v2/himesh.webp",
+      "src": "/images/user-profile-v2/avatar-himesh.webp",
+      "alt": "Himesh R avatar",
+      "module": "user-profile-v2",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile-v2.connection.book-innovation",
+      "kind": "thumbnail",
+      "description": "Yellow Matt Ridley book cover",
+      "purpose": "Gallery thumbnail in the connections page and feed attachment.",
+      "usedIn": [
+        "modules/user-profile-v2/pages/ConnectionsPage.tsx",
+        "modules/user-profile-v2/pages/ProfilePage.tsx"
+      ],
+      "screenshots": [
+        "031",
+        "036"
+      ],
+      "displaySize": {
+        "width": 284,
+        "height": 178
+      },
+      "recommendedSize": {
+        "width": 568,
+        "height": 356
+      },
+      "aspectRatio": "8:5",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/user-profile-v2/book-innovation.webp",
+      "src": "/images/user-profile-v2/book-innovation.webp",
+      "alt": "Matt Ridley book cover",
+      "module": "user-profile-v2",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile-v2.connection.book-psalms",
+      "kind": "thumbnail",
+      "description": "Psalms book and greenery photograph",
+      "purpose": "Gallery thumbnail.",
+      "usedIn": [
+        "modules/user-profile-v2/pages/ConnectionsPage.tsx"
+      ],
+      "screenshots": [
+        "036"
+      ],
+      "displaySize": {
+        "width": 284,
+        "height": 178
+      },
+      "recommendedSize": {
+        "width": 568,
+        "height": 356
+      },
+      "aspectRatio": "8:5",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/user-profile-v2/book-psalms.webp",
+      "src": "/images/user-profile-v2/book-psalms.webp",
+      "alt": "Psalms book photograph",
+      "module": "user-profile-v2",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile-v2.connection.book-money",
+      "kind": "thumbnail",
+      "description": "The Psychology of Money book cover",
+      "purpose": "Gallery thumbnail.",
+      "usedIn": [
+        "modules/user-profile-v2/pages/ConnectionsPage.tsx"
+      ],
+      "screenshots": [
+        "036"
+      ],
+      "displaySize": {
+        "width": 284,
+        "height": 178
+      },
+      "recommendedSize": {
+        "width": 568,
+        "height": 356
+      },
+      "aspectRatio": "8:5",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/user-profile-v2/book-money.webp",
+      "src": "/images/user-profile-v2/book-money.webp",
+      "alt": "The Psychology of Money book cover",
+      "module": "user-profile-v2",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile-v2.connection.headphones",
+      "kind": "thumbnail",
+      "description": "Pink headphones on a warm gradient",
+      "purpose": "Gallery thumbnail.",
+      "usedIn": [
+        "modules/user-profile-v2/pages/ConnectionsPage.tsx"
+      ],
+      "screenshots": [
+        "036"
+      ],
+      "displaySize": {
+        "width": 284,
+        "height": 178
+      },
+      "recommendedSize": {
+        "width": 568,
+        "height": 356
+      },
+      "aspectRatio": "8:5",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/user-profile-v2/headphones.webp",
+      "src": "/images/user-profile-v2/headphones.webp",
+      "alt": "Pink headphones",
+      "module": "user-profile-v2",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile-v2.connection.laptop",
+      "kind": "thumbnail",
+      "description": "Laptop on a dark background",
+      "purpose": "Gallery thumbnail.",
+      "usedIn": [
+        "modules/user-profile-v2/pages/ConnectionsPage.tsx"
+      ],
+      "screenshots": [
+        "036"
+      ],
+      "displaySize": {
+        "width": 284,
+        "height": 178
+      },
+      "recommendedSize": {
+        "width": 568,
+        "height": 356
+      },
+      "aspectRatio": "8:5",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/user-profile-v2/laptop.webp",
+      "src": "/images/user-profile-v2/laptop.webp",
+      "alt": "Laptop",
+      "module": "user-profile-v2",
+      "status": "Sample included"
+    },
+    {
+      "id": "user-profile-v2.connection.gamepad",
+      "kind": "thumbnail",
+      "description": "Black game controller on yellow",
+      "purpose": "Gallery thumbnail.",
+      "usedIn": [
+        "modules/user-profile-v2/pages/ConnectionsPage.tsx"
+      ],
+      "screenshots": [
+        "036"
+      ],
+      "displaySize": {
+        "width": 284,
+        "height": 178
+      },
+      "recommendedSize": {
+        "width": 568,
+        "height": 356
+      },
+      "aspectRatio": "8:5",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/user-profile-v2/gamepad.webp",
+      "src": "/images/user-profile-v2/gamepad.webp",
+      "alt": "Game controller",
+      "module": "user-profile-v2",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.cards.article.dark",
+      "kind": "thumbnail",
+      "description": "Dark editorial still life with branch and vase",
+      "purpose": "First article card hero image",
+      "usedIn": [
+        "modules/widgets/pages/CardsPage.tsx"
+      ],
+      "screenshots": [
+        "048"
+      ],
+      "displaySize": {
+        "width": "fluid",
+        "height": 190
+      },
+      "recommendedSize": {
+        "width": 720,
+        "height": 380
+      },
+      "aspectRatio": "16:9",
+      "formats": [
+        "webp",
+        "jpg"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/widgets/article-dark.webp",
+      "src": "/images/widgets/article-dark.webp",
+      "alt": "Dark still life article",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.cards.article.pastel",
+      "kind": "thumbnail",
+      "description": "Pastel geometric still life",
+      "purpose": "Second article card hero image",
+      "usedIn": [
+        "modules/widgets/pages/CardsPage.tsx"
+      ],
+      "screenshots": [
+        "048"
+      ],
+      "displaySize": {
+        "width": "fluid",
+        "height": 190
+      },
+      "recommendedSize": {
+        "width": 720,
+        "height": 380
+      },
+      "aspectRatio": "16:9",
+      "formats": [
+        "webp",
+        "jpg"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/widgets/article-pastel.webp",
+      "src": "/images/widgets/article-pastel.webp",
+      "alt": "Pastel still life article",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.cards.article.balls",
+      "kind": "thumbnail",
+      "description": "White tabletop with wooden balls",
+      "purpose": "Third article card hero image",
+      "usedIn": [
+        "modules/widgets/pages/CardsPage.tsx"
+      ],
+      "screenshots": [
+        "048"
+      ],
+      "displaySize": {
+        "width": "fluid",
+        "height": 190
+      },
+      "recommendedSize": {
+        "width": 720,
+        "height": 380
+      },
+      "aspectRatio": "16:9",
+      "formats": [
+        "webp",
+        "jpg"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/widgets/article-balls.webp",
+      "src": "/images/widgets/article-balls.webp",
+      "alt": "Wooden balls article",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.cards.product.headphone",
+      "kind": "product",
+      "description": "Rose-gold over-ear headphones",
+      "purpose": "Product card image",
+      "usedIn": [
+        "modules/widgets/pages/CardsPage.tsx"
+      ],
+      "screenshots": [
+        "049"
+      ],
+      "displaySize": {
+        "width": "fluid",
+        "height": 216
+      },
+      "recommendedSize": {
+        "width": 480,
+        "height": 432
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "jpg"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/widgets/product-headphone.webp",
+      "src": "/images/widgets/product-headphone.webp",
+      "alt": "Boat Headphone",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.cards.product.macbook",
+      "kind": "product",
+      "description": "Open laptop on black background",
+      "purpose": "Product card image",
+      "usedIn": [
+        "modules/widgets/pages/CardsPage.tsx"
+      ],
+      "screenshots": [
+        "049"
+      ],
+      "displaySize": {
+        "width": "fluid",
+        "height": 216
+      },
+      "recommendedSize": {
+        "width": 480,
+        "height": 432
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "jpg"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/widgets/product-macbook.webp",
+      "src": "/images/widgets/product-macbook.webp",
+      "alt": "MacBook Air Pro",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.cards.product.dress",
+      "kind": "product",
+      "description": "Model wearing a red velvet dress",
+      "purpose": "Product card image",
+      "usedIn": [
+        "modules/widgets/pages/CardsPage.tsx"
+      ],
+      "screenshots": [
+        "049"
+      ],
+      "displaySize": {
+        "width": "fluid",
+        "height": 216
+      },
+      "recommendedSize": {
+        "width": 480,
+        "height": 432
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "jpg"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/widgets/product-dress.webp",
+      "src": "/images/widgets/product-dress.webp",
+      "alt": "Red Valvet Dress",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.cards.product.teddy",
+      "kind": "product",
+      "description": "Striped soft teddy bear",
+      "purpose": "Product card image",
+      "usedIn": [
+        "modules/widgets/pages/CardsPage.tsx"
+      ],
+      "screenshots": [
+        "049"
+      ],
+      "displaySize": {
+        "width": "fluid",
+        "height": 216
+      },
+      "recommendedSize": {
+        "width": 480,
+        "height": 432
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "jpg"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/widgets/product-teddy.webp",
+      "src": "/images/widgets/product-teddy.webp",
+      "alt": "Cute Soft Teddybear",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.cards.music.uptown",
+      "kind": "thumbnail",
+      "description": "Neutral abstract music tile",
+      "purpose": "Uptown player card image",
+      "usedIn": [
+        "modules/widgets/pages/CardsPage.tsx"
+      ],
+      "screenshots": [
+        "049"
+      ],
+      "displaySize": {
+        "width": "fluid",
+        "height": 146
+      },
+      "recommendedSize": {
+        "width": 420,
+        "height": 292
+      },
+      "aspectRatio": "3:2",
+      "formats": [
+        "webp",
+        "jpg"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/widgets/music-uptown.webp",
+      "src": "/images/widgets/music-uptown.webp",
+      "alt": "Uptown music art",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.cards.music.blank",
+      "kind": "thumbnail",
+      "description": "Abstract stone ring artwork",
+      "purpose": "Blank Space player card image",
+      "usedIn": [
+        "modules/widgets/pages/CardsPage.tsx"
+      ],
+      "screenshots": [
+        "049"
+      ],
+      "displaySize": {
+        "width": "fluid",
+        "height": 146
+      },
+      "recommendedSize": {
+        "width": 420,
+        "height": 292
+      },
+      "aspectRatio": "3:2",
+      "formats": [
+        "webp",
+        "jpg"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/widgets/music-blank.webp",
+      "src": "/images/widgets/music-blank.webp",
+      "alt": "Blank Space music art",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.cards.music.lean",
+      "kind": "thumbnail",
+      "description": "White tabletop with wooden balls",
+      "purpose": "Lean On player card image",
+      "usedIn": [
+        "modules/widgets/pages/CardsPage.tsx"
+      ],
+      "screenshots": [
+        "049"
+      ],
+      "displaySize": {
+        "width": "fluid",
+        "height": 146
+      },
+      "recommendedSize": {
+        "width": 420,
+        "height": 292
+      },
+      "aspectRatio": "3:2",
+      "formats": [
+        "webp",
+        "jpg"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/widgets/music-lean.webp",
+      "src": "/images/widgets/music-lean.webp",
+      "alt": "Lean On music art",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.cards.avatar.andrew",
+      "kind": "avatar",
+      "description": "Andrew Grant portrait",
+      "purpose": "Profile portrait used in the widget card",
+      "usedIn": [
+        "modules/widgets/pages/CardsPage.tsx"
+      ],
+      "screenshots": [
+        "048",
+        "049",
+        "050",
+        "051"
+      ],
+      "displaySize": {
+        "width": 64,
+        "height": 64
+      },
+      "recommendedSize": {
+        "width": 128,
+        "height": 128
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "notes": "Circular crop; keep face centered",
+      "suggestedPath": "public/images/widgets/avatar-andrew.webp",
+      "alt": "Andrew Grant portrait",
+      "src": "/images/widgets/avatar-andrew.webp",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.cards.avatar.leo",
+      "kind": "avatar",
+      "description": "Leo Pratt portrait",
+      "purpose": "Profile portrait used in the widget card",
+      "usedIn": [
+        "modules/widgets/pages/CardsPage.tsx"
+      ],
+      "screenshots": [
+        "048",
+        "049",
+        "050",
+        "051"
+      ],
+      "displaySize": {
+        "width": 64,
+        "height": 64
+      },
+      "recommendedSize": {
+        "width": 128,
+        "height": 128
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "notes": "Circular crop; keep face centered",
+      "suggestedPath": "public/images/widgets/avatar-leo.webp",
+      "alt": "Leo Pratt portrait",
+      "src": "/images/widgets/avatar-leo.webp",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.cards.avatar.charles",
+      "kind": "avatar",
+      "description": "Charles Nunez portrait",
+      "purpose": "Profile portrait used in the widget card",
+      "usedIn": [
+        "modules/widgets/pages/CardsPage.tsx"
+      ],
+      "screenshots": [
+        "048",
+        "049",
+        "050",
+        "051"
+      ],
+      "displaySize": {
+        "width": 64,
+        "height": 64
+      },
+      "recommendedSize": {
+        "width": 128,
+        "height": 128
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "notes": "Circular crop; keep face centered",
+      "suggestedPath": "public/images/widgets/avatar-charles.webp",
+      "alt": "Charles Nunez portrait",
+      "src": "/images/widgets/avatar-charles.webp",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.cards.avatar.lora",
+      "kind": "avatar",
+      "description": "Lora Powers portrait",
+      "purpose": "Profile portrait used in the widget card",
+      "usedIn": [
+        "modules/widgets/pages/CardsPage.tsx"
+      ],
+      "screenshots": [
+        "048",
+        "049",
+        "050",
+        "051"
+      ],
+      "displaySize": {
+        "width": 64,
+        "height": 64
+      },
+      "recommendedSize": {
+        "width": 128,
+        "height": 128
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "notes": "Circular crop; keep face centered",
+      "suggestedPath": "public/images/widgets/avatar-lora.webp",
+      "alt": "Lora Powers portrait",
+      "src": "/images/widgets/avatar-lora.webp",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.cards.avatar.adam",
+      "kind": "avatar",
+      "description": "Adam Johnson portrait",
+      "purpose": "Profile portrait used in the widget card",
+      "usedIn": [
+        "modules/widgets/pages/CardsPage.tsx"
+      ],
+      "screenshots": [
+        "048",
+        "049",
+        "050",
+        "051"
+      ],
+      "displaySize": {
+        "width": 64,
+        "height": 64
+      },
+      "recommendedSize": {
+        "width": 128,
+        "height": 128
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "notes": "Circular crop; keep face centered",
+      "suggestedPath": "public/images/widgets/avatar-adam.webp",
+      "alt": "Adam Johnson portrait",
+      "src": "/images/widgets/avatar-adam.webp",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.cards.gift.yellow",
+      "kind": "banner",
+      "description": "Yellow innovation book gift banner",
+      "purpose": "Andrew Grant gift card artwork",
+      "usedIn": [
+        "modules/widgets/pages/CardsPage.tsx"
+      ],
+      "screenshots": [
+        "050",
+        "051"
+      ],
+      "displaySize": {
+        "width": "fluid",
+        "height": 128
+      },
+      "recommendedSize": {
+        "width": 640,
+        "height": 256
+      },
+      "aspectRatio": "5:2",
+      "formats": [
+        "webp",
+        "jpg"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/widgets/gift-yellow.webp",
+      "src": "/images/widgets/gift-yellow.webp",
+      "alt": "Innovation gift",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.cards.gift.psalms",
+      "kind": "banner",
+      "description": "Psalms book and foliage gift banner",
+      "purpose": "Leo Pratt gift card artwork",
+      "usedIn": [
+        "modules/widgets/pages/CardsPage.tsx"
+      ],
+      "screenshots": [
+        "050",
+        "051"
+      ],
+      "displaySize": {
+        "width": "fluid",
+        "height": 128
+      },
+      "recommendedSize": {
+        "width": 640,
+        "height": 256
+      },
+      "aspectRatio": "5:2",
+      "formats": [
+        "webp",
+        "jpg"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/widgets/gift-psalms.webp",
+      "src": "/images/widgets/gift-psalms.webp",
+      "alt": "Psalms gift",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.cards.feature.gift",
+      "kind": "illustration",
+      "description": "Pink and blue present illustration",
+      "purpose": "Feature card hero artwork",
+      "usedIn": [
+        "modules/widgets/pages/CardsPage.tsx"
+      ],
+      "screenshots": [
+        "050",
+        "051"
+      ],
+      "displaySize": {
+        "width": "fluid",
+        "height": 140
+      },
+      "recommendedSize": {
+        "width": 640,
+        "height": 280
+      },
+      "aspectRatio": "16:7",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": true,
+      "suggestedPath": "public/images/widgets/feature-gift.webp",
+      "src": "/images/widgets/feature-gift.webp",
+      "alt": "Gift illustration",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.banners.transaction",
+      "kind": "illustration",
+      "description": "Person holding laptop for transaction banner",
+      "purpose": "Transaction promotion illustration",
+      "usedIn": [
+        "modules/widgets/pages/BannersPage.tsx"
+      ],
+      "screenshots": [
+        "052",
+        "053"
+      ],
+      "displaySize": {
+        "width": 210,
+        "height": 190
+      },
+      "recommendedSize": {
+        "width": 420,
+        "height": 380
+      },
+      "aspectRatio": "11:10",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": true,
+      "suggestedPath": "public/images/widgets/banner-transaction.webp",
+      "src": "/images/widgets/banner-transaction.webp",
+      "alt": "Transaction illustration",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.banners.notification",
+      "kind": "illustration",
+      "description": "Level-up medal illustration",
+      "purpose": "Notification success artwork",
+      "usedIn": [
+        "modules/widgets/pages/BannersPage.tsx"
+      ],
+      "screenshots": [
+        "052"
+      ],
+      "displaySize": {
+        "width": 145,
+        "height": 145
+      },
+      "recommendedSize": {
+        "width": 290,
+        "height": 290
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": true,
+      "suggestedPath": "public/images/widgets/banner-notification.webp",
+      "src": "/images/widgets/banner-notification.webp",
+      "alt": "Level up medal",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.banners.error",
+      "kind": "illustration",
+      "description": "Blue device error illustration",
+      "purpose": "Error empty-state artwork",
+      "usedIn": [
+        "modules/widgets/pages/BannersPage.tsx"
+      ],
+      "screenshots": [
+        "052",
+        "053"
+      ],
+      "displaySize": {
+        "width": 190,
+        "height": 150
+      },
+      "recommendedSize": {
+        "width": 380,
+        "height": 300
+      },
+      "aspectRatio": "19:15",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": true,
+      "suggestedPath": "public/images/widgets/banner-error.webp",
+      "src": "/images/widgets/banner-error.webp",
+      "alt": "Error illustration",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.banners.emptyCart",
+      "kind": "illustration",
+      "description": "Person with empty shopping cart illustration",
+      "purpose": "Empty cart artwork",
+      "usedIn": [
+        "modules/widgets/pages/BannersPage.tsx"
+      ],
+      "screenshots": [
+        "052",
+        "053"
+      ],
+      "displaySize": {
+        "width": 200,
+        "height": 160
+      },
+      "recommendedSize": {
+        "width": 400,
+        "height": 320
+      },
+      "aspectRatio": "5:4",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": true,
+      "suggestedPath": "public/images/widgets/banner-empty-cart.webp",
+      "src": "/images/widgets/banner-empty-cart.webp",
+      "alt": "Empty cart illustration",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "widgets.banners.friend",
+      "kind": "avatar",
+      "description": "Tommorie Henderson portrait",
+      "purpose": "Friend request portrait",
+      "usedIn": [
+        "modules/widgets/pages/BannersPage.tsx"
+      ],
+      "screenshots": [
+        "052",
+        "053"
+      ],
+      "displaySize": {
+        "width": 112,
+        "height": 112
+      },
+      "recommendedSize": {
+        "width": 224,
+        "height": 224
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/widgets/friend-tommorie.webp",
+      "src": "/images/widgets/friend-tommorie.webp",
+      "alt": "Tommorie Henderson",
+      "module": "widgets",
+      "status": "Sample included"
+    },
+    {
+      "id": "tables.product.butterscotch",
+      "kind": "product",
+      "description": "Yellow butterscotch ice-cream product pack",
+      "purpose": "Product thumbnail in collapsible and fixed-header tables",
+      "usedIn": [
+        "modules/tables/pages/CollapsiblePage.tsx",
+        "modules/tables/pages/FixedHeaderPage.tsx"
+      ],
+      "screenshots": [
+        "076",
+        "077",
+        "080"
+      ],
+      "displaySize": {
+        "width": 72,
+        "height": 56
+      },
+      "recommendedSize": {
+        "width": 144,
+        "height": 112
+      },
+      "aspectRatio": "9:7",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": false,
+      "notes": "Rounded 8px crop; retain yellow packaging",
+      "suggestedPath": "public/images/tables/butterscotch.webp",
+      "src": "/images/tables/butterscotch.webp",
+      "alt": "Good butterscotch ice-cream",
+      "module": "tables",
+      "status": "Sample included"
+    },
+    {
+      "id": "tables.product.tomato",
+      "kind": "product",
+      "description": "Fresh tomato product photograph",
+      "purpose": "Product thumbnail in collapsible and fixed-header tables",
+      "usedIn": [
+        "modules/tables/pages/CollapsiblePage.tsx",
+        "modules/tables/pages/FixedHeaderPage.tsx"
+      ],
+      "screenshots": [
+        "076",
+        "077",
+        "080"
+      ],
+      "displaySize": {
+        "width": 72,
+        "height": 56
+      },
+      "recommendedSize": {
+        "width": 144,
+        "height": 112
+      },
+      "aspectRatio": "9:7",
+      "formats": [
+        "webp",
+        "jpg"
+      ],
+      "transparent": false,
+      "notes": "Rounded 8px crop",
+      "suggestedPath": "public/images/tables/tomato.webp",
+      "src": "/images/tables/tomato.webp",
+      "alt": "Supreme fresh tomato",
+      "module": "tables",
+      "status": "Sample included"
+    },
+    {
+      "id": "tables.product.gucci",
+      "kind": "product",
+      "description": "Green package of red color candy",
+      "purpose": "Product thumbnail in collapsible and fixed-header tables",
+      "usedIn": [
+        "modules/tables/pages/CollapsiblePage.tsx",
+        "modules/tables/pages/FixedHeaderPage.tsx"
+      ],
+      "screenshots": [
+        "076",
+        "077",
+        "080"
+      ],
+      "displaySize": {
+        "width": 72,
+        "height": 56
+      },
+      "recommendedSize": {
+        "width": 144,
+        "height": 112
+      },
+      "aspectRatio": "9:7",
+      "formats": [
+        "webp",
+        "jpg"
+      ],
+      "transparent": false,
+      "notes": "Rounded 8px crop",
+      "suggestedPath": "public/images/tables/gucci.webp",
+      "src": "/images/tables/gucci.webp",
+      "alt": "Red color candy from Gucci",
+      "module": "tables",
+      "status": "Sample included"
+    },
+    {
+      "id": "tables.product.lamp",
+      "kind": "product",
+      "description": "Pink night lamp product photograph",
+      "purpose": "Product thumbnail in collapsible and fixed-header tables",
+      "usedIn": [
+        "modules/tables/pages/CollapsiblePage.tsx",
+        "modules/tables/pages/FixedHeaderPage.tsx"
+      ],
+      "screenshots": [
+        "076",
+        "077",
+        "080"
+      ],
+      "displaySize": {
+        "width": 72,
+        "height": 56
+      },
+      "recommendedSize": {
+        "width": 144,
+        "height": 112
+      },
+      "aspectRatio": "9:7",
+      "formats": [
+        "webp",
+        "jpg"
+      ],
+      "transparent": false,
+      "notes": "Rounded 8px crop",
+      "suggestedPath": "public/images/tables/lamp.webp",
+      "src": "/images/tables/lamp.webp",
+      "alt": "Stylish night lamp for night",
+      "module": "tables",
+      "status": "Sample included"
+    },
+    {
+      "id": "tables.search.teddy",
+      "kind": "product",
+      "description": "Cute soft teddy bear product photo",
+      "purpose": "Search table product thumbnail",
+      "usedIn": [
+        "modules/tables/pages/SearchPage.tsx"
+      ],
+      "screenshots": [
+        "082",
+        "083"
+      ],
+      "displaySize": {
+        "width": 48,
+        "height": 48
+      },
+      "recommendedSize": {
+        "width": 96,
+        "height": 96
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "jpg"
+      ],
+      "transparent": false,
+      "notes": "Circle crop",
+      "suggestedPath": "public/images/tables/teddy.webp",
+      "src": "/images/tables/teddy.webp",
+      "alt": "Cute Soft Teddybear",
+      "module": "tables",
+      "status": "Sample included"
+    },
+    {
+      "id": "tables.search.laptop",
+      "kind": "product",
+      "description": "MacBook Air product photo",
+      "purpose": "Search table product thumbnail",
+      "usedIn": [
+        "modules/tables/pages/SearchPage.tsx"
+      ],
+      "screenshots": [
+        "082",
+        "083"
+      ],
+      "displaySize": {
+        "width": 48,
+        "height": 48
+      },
+      "recommendedSize": {
+        "width": 96,
+        "height": 96
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "jpg"
+      ],
+      "transparent": false,
+      "notes": "Circle crop",
+      "suggestedPath": "public/images/tables/laptop.webp",
+      "src": "/images/tables/laptop.webp",
+      "alt": "MacBook Air Pro",
+      "module": "tables",
+      "status": "Sample included"
+    },
+    {
+      "id": "tables.search.console",
+      "kind": "product",
+      "description": "Gaming console product photo",
+      "purpose": "Search table product thumbnail",
+      "usedIn": [
+        "modules/tables/pages/SearchPage.tsx"
+      ],
+      "screenshots": [
+        "082",
+        "083"
+      ],
+      "displaySize": {
+        "width": 48,
+        "height": 48
+      },
+      "recommendedSize": {
+        "width": 96,
+        "height": 96
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "jpg"
+      ],
+      "transparent": false,
+      "notes": "Circle crop",
+      "suggestedPath": "public/images/tables/console.webp",
+      "src": "/images/tables/console.webp",
+      "alt": "Gaming Console",
+      "module": "tables",
+      "status": "Sample included"
+    },
+    {
+      "id": "tables.search.headphone",
+      "kind": "product",
+      "description": "Black boat headphone product photo",
+      "purpose": "Search table product thumbnail",
+      "usedIn": [
+        "modules/tables/pages/SearchPage.tsx"
+      ],
+      "screenshots": [
+        "082",
+        "083"
+      ],
+      "displaySize": {
+        "width": 48,
+        "height": 48
+      },
+      "recommendedSize": {
+        "width": 96,
+        "height": 96
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "jpg"
+      ],
+      "transparent": false,
+      "notes": "Circle crop",
+      "suggestedPath": "public/images/tables/headphone.webp",
+      "src": "/images/tables/headphone.webp",
+      "alt": "Boat Headphone",
+      "module": "tables",
+      "status": "Sample included"
+    },
+    {
+      "id": "tables.search.dino",
+      "kind": "product",
+      "description": "Colourful toy dinosaur product photo",
+      "purpose": "Search table product thumbnail",
+      "usedIn": [
+        "modules/tables/pages/SearchPage.tsx"
+      ],
+      "screenshots": [
+        "082",
+        "083"
+      ],
+      "displaySize": {
+        "width": 48,
+        "height": 48
+      },
+      "recommendedSize": {
+        "width": 96,
+        "height": 96
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "jpg"
+      ],
+      "transparent": false,
+      "notes": "Circle crop",
+      "suggestedPath": "public/images/tables/dino.webp",
+      "src": "/images/tables/dino.webp",
+      "alt": "Toy Dino for Fun",
+      "module": "tables",
+      "status": "Sample included"
+    },
+    {
+      "id": "react-tables.avatar.sunil",
+      "kind": "avatar",
+      "description": "Sunil Joshi",
+      "purpose": "Customer or project member avatar shown in the React table rows.",
+      "usedIn": [
+        "modules/react-tables/components/TableVisuals.tsx"
+      ],
+      "screenshots": [
+        "084",
+        "085",
+        "086",
+        "087",
+        "089",
+        "090",
+        "091",
+        "094",
+        "095"
+      ],
+      "displaySize": {
+        "width": 34,
+        "height": 34
+      },
+      "recommendedSize": {
+        "width": 128,
+        "height": 128
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Reference-screenshot crop; circular clipping is applied by ImageSlot.",
+      "suggestedPath": "public/images/react-tables/avatar-sunil.jpg",
+      "src": "/images/react-tables/avatar-sunil.jpg",
+      "alt": "Sunil Joshi avatar",
+      "module": "react-tables",
+      "status": "Sample included"
+    },
+    {
+      "id": "react-tables.avatar.andrew",
+      "kind": "avatar",
+      "description": "Andrew McDownland",
+      "purpose": "Customer or project member avatar shown in the React table rows.",
+      "usedIn": [
+        "modules/react-tables/components/TableVisuals.tsx"
+      ],
+      "screenshots": [
+        "085",
+        "086",
+        "087",
+        "089",
+        "090",
+        "091",
+        "094",
+        "095"
+      ],
+      "displaySize": {
+        "width": 34,
+        "height": 34
+      },
+      "recommendedSize": {
+        "width": 128,
+        "height": 128
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Reference-screenshot crop; circular clipping is applied by ImageSlot.",
+      "suggestedPath": "public/images/react-tables/avatar-andrew.jpg",
+      "src": "/images/react-tables/avatar-andrew.jpg",
+      "alt": "Andrew McDownland avatar",
+      "module": "react-tables",
+      "status": "Sample included"
+    },
+    {
+      "id": "react-tables.avatar.christopher",
+      "kind": "avatar",
+      "description": "Christopher Jamil",
+      "purpose": "Customer or project member avatar shown in the React table rows.",
+      "usedIn": [
+        "modules/react-tables/components/TableVisuals.tsx"
+      ],
+      "screenshots": [
+        "085",
+        "086",
+        "087",
+        "089",
+        "090",
+        "091",
+        "094",
+        "095"
+      ],
+      "displaySize": {
+        "width": 34,
+        "height": 34
+      },
+      "recommendedSize": {
+        "width": 128,
+        "height": 128
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Reference-screenshot crop; circular clipping is applied by ImageSlot.",
+      "suggestedPath": "public/images/react-tables/avatar-christopher.jpg",
+      "src": "/images/react-tables/avatar-christopher.jpg",
+      "alt": "Christopher Jamil avatar",
+      "module": "react-tables",
+      "status": "Sample included"
+    },
+    {
+      "id": "react-tables.avatar.nirav",
+      "kind": "avatar",
+      "description": "Nirav Joshi",
+      "purpose": "Customer or project member avatar shown in the React table rows.",
+      "usedIn": [
+        "modules/react-tables/components/TableVisuals.tsx"
+      ],
+      "screenshots": [
+        "085",
+        "086",
+        "087",
+        "089",
+        "090",
+        "091",
+        "094",
+        "095"
+      ],
+      "displaySize": {
+        "width": 34,
+        "height": 34
+      },
+      "recommendedSize": {
+        "width": 128,
+        "height": 128
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Reference-screenshot crop; circular clipping is applied by ImageSlot.",
+      "suggestedPath": "public/images/react-tables/avatar-nirav.jpg",
+      "src": "/images/react-tables/avatar-nirav.jpg",
+      "alt": "Nirav Joshi avatar",
+      "module": "react-tables",
+      "status": "Sample included"
+    },
+    {
+      "id": "react-tables.avatar.micheal",
+      "kind": "avatar",
+      "description": "Micheal Doe",
+      "purpose": "Customer or project member avatar shown in the React table rows.",
+      "usedIn": [
+        "modules/react-tables/components/TableVisuals.tsx"
+      ],
+      "screenshots": [
+        "085",
+        "086",
+        "087",
+        "089",
+        "090",
+        "091",
+        "094",
+        "095"
+      ],
+      "displaySize": {
+        "width": 34,
+        "height": 34
+      },
+      "recommendedSize": {
+        "width": 128,
+        "height": 128
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Reference-screenshot crop; circular clipping is applied by ImageSlot.",
+      "suggestedPath": "public/images/react-tables/avatar-micheal.jpg",
+      "src": "/images/react-tables/avatar-micheal.jpg",
+      "alt": "Micheal Doe avatar",
+      "module": "react-tables",
+      "status": "Sample included"
+    },
+    {
+      "id": "react-tables.avatar.olivia",
+      "kind": "avatar",
+      "description": "Olivia Rhye",
+      "purpose": "Customer or project member avatar shown in the React table rows.",
+      "usedIn": [
+        "modules/react-tables/components/TableVisuals.tsx"
+      ],
+      "screenshots": [
+        "084",
+        "088",
+        "092"
+      ],
+      "displaySize": {
+        "width": 34,
+        "height": 34
+      },
+      "recommendedSize": {
+        "width": 128,
+        "height": 128
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Reference-screenshot crop; circular clipping is applied by ImageSlot.",
+      "suggestedPath": "public/images/react-tables/avatar-olivia.jpg",
+      "src": "/images/react-tables/avatar-olivia.jpg",
+      "alt": "Olivia Rhye avatar",
+      "module": "react-tables",
+      "status": "Sample included"
+    },
+    {
+      "id": "react-tables.avatar.barbara",
+      "kind": "avatar",
+      "description": "Barbara Steele",
+      "purpose": "Customer or project member avatar shown in the React table rows.",
+      "usedIn": [
+        "modules/react-tables/components/TableVisuals.tsx"
+      ],
+      "screenshots": [
+        "084",
+        "088",
+        "092"
+      ],
+      "displaySize": {
+        "width": 34,
+        "height": 34
+      },
+      "recommendedSize": {
+        "width": 128,
+        "height": 128
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Reference-screenshot crop; circular clipping is applied by ImageSlot.",
+      "suggestedPath": "public/images/react-tables/avatar-barbara.jpg",
+      "src": "/images/react-tables/avatar-barbara.jpg",
+      "alt": "Barbara Steele avatar",
+      "module": "react-tables",
+      "status": "Sample included"
+    },
+    {
+      "id": "react-tables.avatar.isabel",
+      "kind": "avatar",
+      "description": "Isabel Vasquez",
+      "purpose": "Customer or project member avatar shown in the React table rows.",
+      "usedIn": [
+        "modules/react-tables/components/TableVisuals.tsx"
+      ],
+      "screenshots": [
+        "084",
+        "088"
+      ],
+      "displaySize": {
+        "width": 34,
+        "height": 34
+      },
+      "recommendedSize": {
+        "width": 128,
+        "height": 128
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Reference-screenshot crop; circular clipping is applied by ImageSlot.",
+      "suggestedPath": "public/images/react-tables/avatar-isabel.jpg",
+      "src": "/images/react-tables/avatar-isabel.jpg",
+      "alt": "Isabel Vasquez avatar",
+      "module": "react-tables",
+      "status": "Sample included"
+    },
+    {
+      "id": "react-tables.avatar.leonard",
+      "kind": "avatar",
+      "description": "Leonard Gordon",
+      "purpose": "Customer or project member avatar shown in the React table rows.",
+      "usedIn": [
+        "modules/react-tables/components/TableVisuals.tsx"
+      ],
+      "screenshots": [
+        "084",
+        "088",
+        "090",
+        "091",
+        "092"
+      ],
+      "displaySize": {
+        "width": 34,
+        "height": 34
+      },
+      "recommendedSize": {
+        "width": 128,
+        "height": 128
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Reference-screenshot crop; circular clipping is applied by ImageSlot.",
+      "suggestedPath": "public/images/react-tables/avatar-leonard.jpg",
+      "src": "/images/react-tables/avatar-leonard.jpg",
+      "alt": "Leonard Gordon avatar",
+      "module": "react-tables",
+      "status": "Sample included"
+    },
+    {
+      "id": "react-tables.avatar.evelyn",
+      "kind": "avatar",
+      "description": "Evelyn Pope",
+      "purpose": "Customer or project member avatar shown in the React table rows.",
+      "usedIn": [
+        "modules/react-tables/components/TableVisuals.tsx"
+      ],
+      "screenshots": [
+        "084",
+        "088",
+        "092"
+      ],
+      "displaySize": {
+        "width": 34,
+        "height": 34
+      },
+      "recommendedSize": {
+        "width": 128,
+        "height": 128
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Reference-screenshot crop; circular clipping is applied by ImageSlot.",
+      "suggestedPath": "public/images/react-tables/avatar-evelyn.jpg",
+      "src": "/images/react-tables/avatar-evelyn.jpg",
+      "alt": "Evelyn Pope avatar",
+      "module": "react-tables",
+      "status": "Sample included"
+    },
+    {
+      "id": "react-tables.avatar.tommy",
+      "kind": "avatar",
+      "description": "Tommy Garza",
+      "purpose": "Customer or project member avatar shown in the React table rows.",
+      "usedIn": [
+        "modules/react-tables/components/TableVisuals.tsx"
+      ],
+      "screenshots": [
+        "084",
+        "088"
+      ],
+      "displaySize": {
+        "width": 34,
+        "height": 34
+      },
+      "recommendedSize": {
+        "width": 128,
+        "height": 128
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Reference-screenshot crop; circular clipping is applied by ImageSlot.",
+      "suggestedPath": "public/images/react-tables/avatar-tommy.jpg",
+      "src": "/images/react-tables/avatar-tommy.jpg",
+      "alt": "Tommy Garza avatar",
+      "module": "react-tables",
+      "status": "Sample included"
+    },
+    {
+      "id": "react-tables.empty.illustration",
+      "kind": "illustration",
+      "description": "Yellow empty folder with a magnifying glass and question mark",
+      "purpose": "Empty-state illustration centered below the empty table filters.",
+      "usedIn": [
+        "modules/react-tables/pages/EmptyPage.tsx"
+      ],
+      "screenshots": [
+        "093"
+      ],
+      "displaySize": {
+        "width": 160,
+        "height": 140
+      },
+      "recommendedSize": {
+        "width": 480,
+        "height": 420
+      },
+      "aspectRatio": "8:7",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Reference-screenshot crop centered in the empty table body.",
+      "suggestedPath": "public/images/react-tables/empty-table.png",
+      "src": "/images/react-tables/empty-table.png",
+      "alt": "Empty table illustration",
+      "module": "react-tables",
+      "status": "Sample included"
+    },
+    {
+      "id": "ui-components-a.avatar.person-1",
+      "kind": "avatar",
+      "description": "Blonde 3D avatar with lilac background",
+      "purpose": "Avatar component example demonstrating image, grouping, badges, or sizes.",
+      "usedIn": [
+        "modules/ui-components-a/pages/AvatarPage.tsx",
+        "modules/ui-components-a/pages/ChipPage.tsx"
+      ],
+      "screenshots": [
+        "115",
+        "116",
+        "117"
+      ],
+      "displaySize": {
+        "width": 40,
+        "height": 40
+      },
+      "recommendedSize": {
+        "width": 160,
+        "height": 160
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "Centered 3D head-and-shoulders character on a soft pastel background; crop as a circle.",
+      "suggestedPath": "public/images/ui-components-a/person-1.png",
+      "src": "/images/ui-components-a/person-1.png",
+      "alt": "Blonde 3D avatar with lilac background",
+      "module": "ui-components-a",
+      "status": "Sample included"
+    },
+    {
+      "id": "ui-components-a.avatar.person-2",
+      "kind": "avatar",
+      "description": "Bearded 3D avatar with teal background",
+      "purpose": "Avatar component example demonstrating image, grouping, badges, or sizes.",
+      "usedIn": [
+        "modules/ui-components-a/pages/AvatarPage.tsx",
+        "modules/ui-components-a/pages/ChipPage.tsx"
+      ],
+      "screenshots": [
+        "115",
+        "116",
+        "117"
+      ],
+      "displaySize": {
+        "width": 40,
+        "height": 40
+      },
+      "recommendedSize": {
+        "width": 160,
+        "height": 160
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "Centered 3D head-and-shoulders character on a soft pastel background; crop as a circle.",
+      "suggestedPath": "public/images/ui-components-a/person-2.png",
+      "src": "/images/ui-components-a/person-2.png",
+      "alt": "Bearded 3D avatar with teal background",
+      "module": "ui-components-a",
+      "status": "Sample included"
+    },
+    {
+      "id": "ui-components-a.avatar.person-3",
+      "kind": "avatar",
+      "description": "Young 3D avatar with purple background",
+      "purpose": "Avatar component example demonstrating image, grouping, badges, or sizes.",
+      "usedIn": [
+        "modules/ui-components-a/pages/AvatarPage.tsx",
+        "modules/ui-components-a/pages/ChipPage.tsx"
+      ],
+      "screenshots": [
+        "115",
+        "116",
+        "117"
+      ],
+      "displaySize": {
+        "width": 40,
+        "height": 40
+      },
+      "recommendedSize": {
+        "width": 160,
+        "height": 160
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "Centered 3D head-and-shoulders character on a soft pastel background; crop as a circle.",
+      "suggestedPath": "public/images/ui-components-a/person-3.png",
+      "src": "/images/ui-components-a/person-3.png",
+      "alt": "Young 3D avatar with purple background",
+      "module": "ui-components-a",
+      "status": "Sample included"
+    },
+    {
+      "id": "ui-components-a.avatar.person-4",
+      "kind": "avatar",
+      "description": "Green-shirt 3D avatar",
+      "purpose": "Avatar component example demonstrating image, grouping, badges, or sizes.",
+      "usedIn": [
+        "modules/ui-components-a/pages/AvatarPage.tsx",
+        "modules/ui-components-a/pages/ChipPage.tsx"
+      ],
+      "screenshots": [
+        "115",
+        "116",
+        "117"
+      ],
+      "displaySize": {
+        "width": 40,
+        "height": 40
+      },
+      "recommendedSize": {
+        "width": 160,
+        "height": 160
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "Centered 3D head-and-shoulders character on a soft pastel background; crop as a circle.",
+      "suggestedPath": "public/images/ui-components-a/person-4.png",
+      "src": "/images/ui-components-a/person-4.png",
+      "alt": "Green-shirt 3D avatar",
+      "module": "ui-components-a",
+      "status": "Sample included"
+    },
+    {
+      "id": "ui-components-a.avatar.person-5",
+      "kind": "avatar",
+      "description": "Blue-shirt 3D avatar",
+      "purpose": "Avatar component example demonstrating image, grouping, badges, or sizes.",
+      "usedIn": [
+        "modules/ui-components-a/pages/AvatarPage.tsx",
+        "modules/ui-components-a/pages/ChipPage.tsx"
+      ],
+      "screenshots": [
+        "115",
+        "116",
+        "117"
+      ],
+      "displaySize": {
+        "width": 40,
+        "height": 40
+      },
+      "recommendedSize": {
+        "width": 160,
+        "height": 160
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "Centered 3D head-and-shoulders character on a soft pastel background; crop as a circle.",
+      "suggestedPath": "public/images/ui-components-a/person-5.png",
+      "src": "/images/ui-components-a/person-5.png",
+      "alt": "Blue-shirt 3D avatar",
+      "module": "ui-components-a",
+      "status": "Sample included"
+    },
+    {
+      "id": "ui-components-a.avatar.person-6",
+      "kind": "avatar",
+      "description": "Cap-wearing 3D avatar",
+      "purpose": "Avatar component example demonstrating image, grouping, badges, or sizes.",
+      "usedIn": [
+        "modules/ui-components-a/pages/AvatarPage.tsx",
+        "modules/ui-components-a/pages/ChipPage.tsx"
+      ],
+      "screenshots": [
+        "115",
+        "116",
+        "117"
+      ],
+      "displaySize": {
+        "width": 40,
+        "height": 40
+      },
+      "recommendedSize": {
+        "width": 160,
+        "height": 160
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "Centered 3D head-and-shoulders character on a soft pastel background; crop as a circle.",
+      "suggestedPath": "public/images/ui-components-a/person-6.png",
+      "src": "/images/ui-components-a/person-6.png",
+      "alt": "Cap-wearing 3D avatar",
+      "module": "ui-components-a",
+      "status": "Sample included"
+    },
+    {
+      "id": "ui-components-a.avatar.person-7",
+      "kind": "avatar",
+      "description": "Young child 3D avatar",
+      "purpose": "Avatar component example demonstrating image, grouping, badges, or sizes.",
+      "usedIn": [
+        "modules/ui-components-a/pages/AvatarPage.tsx",
+        "modules/ui-components-a/pages/ChipPage.tsx"
+      ],
+      "screenshots": [
+        "115",
+        "116",
+        "117"
+      ],
+      "displaySize": {
+        "width": 40,
+        "height": 40
+      },
+      "recommendedSize": {
+        "width": 160,
+        "height": 160
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "Centered 3D head-and-shoulders character on a soft pastel background; crop as a circle.",
+      "suggestedPath": "public/images/ui-components-a/person-7.png",
+      "src": "/images/ui-components-a/person-7.png",
+      "alt": "Young child 3D avatar",
+      "module": "ui-components-a",
+      "status": "Sample included"
+    },
+    {
+      "id": "auth.auth.hero",
+      "kind": "illustration",
+      "description": "Spike Admin security illustration with two people, shields, piggy bank, and luggage",
+      "purpose": "Hero artwork on login, forgot-password, and two-step auth cards",
+      "usedIn": [
+        "src/modules/auth/components/AuthShell.tsx"
+      ],
+      "screenshots": [
+        "136",
+        "138",
+        "139"
+      ],
+      "displaySize": {
+        "width": 390,
+        "height": 360
+      },
+      "recommendedSize": {
+        "width": 780,
+        "height": 720
+      },
+      "aspectRatio": "13:12",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Keep the white card-colored surround and baseline aligned to the bottom edge.",
+      "suggestedPath": "public/images/auth/auth-hero.png",
+      "src": "/images/auth/auth-hero.png",
+      "alt": "Spike Admin security illustration",
+      "module": "auth",
+      "status": "Sample included"
+    },
+    {
+      "id": "auth.utility.error",
+      "kind": "illustration",
+      "description": "Blue 404 open-box illustration with a cat and cable",
+      "purpose": "Centered artwork for the error state",
+      "usedIn": [
+        "src/modules/auth/pages/UtilityPages.tsx"
+      ],
+      "screenshots": [
+        "141",
+        "143"
+      ],
+      "displaySize": {
+        "width": 420,
+        "height": 295
+      },
+      "recommendedSize": {
+        "width": 840,
+        "height": 590
+      },
+      "aspectRatio": "29:20",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Artwork includes the pale page-colored surround from the reference capture.",
+      "suggestedPath": "public/images/auth/error-illustration.png",
+      "src": "/images/auth/error-illustration.png",
+      "alt": "404 open box illustration",
+      "module": "auth",
+      "status": "Sample included"
+    },
+    {
+      "id": "auth.utility.maintenance",
+      "kind": "illustration",
+      "description": "Blue maintenance server illustration with a cat and cables",
+      "purpose": "Centered artwork for the maintenance state",
+      "usedIn": [
+        "src/modules/auth/pages/UtilityPages.tsx"
+      ],
+      "screenshots": [
+        "142"
+      ],
+      "displaySize": {
+        "width": 420,
+        "height": 223
+      },
+      "recommendedSize": {
+        "width": 840,
+        "height": 446
+      },
+      "aspectRatio": "15:8",
+      "formats": [
+        "png",
+        "webp"
+      ],
+      "transparent": false,
+      "notes": "Artwork includes the pale page-colored surround from the reference capture.",
+      "suggestedPath": "public/images/auth/maintenance-illustration.png",
+      "src": "/images/auth/maintenance-illustration.png",
+      "alt": "Maintenance mode illustration",
+      "module": "auth",
+      "status": "Sample included"
+    },
+    {
+      "id": "frontend-pages.portfolio.matt-ridley",
+      "kind": "thumbnail",
+      "description": "Yellow Matt Ridley book cover",
+      "purpose": "First portfolio gallery image",
+      "usedIn": [
+        "modules/frontend-pages/pages/PortfolioPage.tsx"
+      ],
+      "screenshots": [
+        "154"
+      ],
+      "displaySize": {
+        "width": 375,
+        "height": 225
+      },
+      "recommendedSize": {
+        "width": 750,
+        "height": 450
+      },
+      "aspectRatio": "5:3",
+      "formats": [
+        "jpg"
+      ],
+      "transparent": false,
+      "src": "/images/frontend-pages/portfolio-matt-ridley.jpg",
+      "notes": "Reference crop keeps the central book title legible.",
+      "suggestedPath": "public/images/frontend-pages/portfolio-matt-ridley.jpg",
+      "alt": "Matt Ridley book cover",
+      "module": "frontend-pages",
+      "status": "Sample included"
+    },
+    {
+      "id": "frontend-pages.portfolio.psalms",
+      "kind": "thumbnail",
+      "description": "White Psalms book with greenery",
+      "purpose": "Second portfolio gallery image",
+      "usedIn": [
+        "modules/frontend-pages/pages/PortfolioPage.tsx"
+      ],
+      "screenshots": [
+        "154"
+      ],
+      "displaySize": {
+        "width": 375,
+        "height": 225
+      },
+      "recommendedSize": {
+        "width": 750,
+        "height": 450
+      },
+      "aspectRatio": "5:3",
+      "formats": [
+        "jpg"
+      ],
+      "transparent": false,
+      "src": "/images/frontend-pages/portfolio-psalms.jpg",
+      "suggestedPath": "public/images/frontend-pages/portfolio-psalms.jpg",
+      "alt": "Psalms book with greenery",
+      "module": "frontend-pages",
+      "status": "Sample included"
+    },
+    {
+      "id": "frontend-pages.portfolio.psychology-money",
+      "kind": "thumbnail",
+      "description": "Psychology of Money book cover",
+      "purpose": "Third portfolio gallery image",
+      "usedIn": [
+        "modules/frontend-pages/pages/PortfolioPage.tsx"
+      ],
+      "screenshots": [
+        "154"
+      ],
+      "displaySize": {
+        "width": 375,
+        "height": 225
+      },
+      "recommendedSize": {
+        "width": 750,
+        "height": 450
+      },
+      "aspectRatio": "5:3",
+      "formats": [
+        "jpg"
+      ],
+      "transparent": false,
+      "src": "/images/frontend-pages/portfolio-psychology-money.jpg",
+      "suggestedPath": "public/images/frontend-pages/portfolio-psychology-money.jpg",
+      "alt": "Psychology of Money book cover",
+      "module": "frontend-pages",
+      "status": "Sample included"
+    },
+    {
+      "id": "frontend-pages.portfolio.headphones",
+      "kind": "thumbnail",
+      "description": "headphones portfolio thumbnail",
+      "purpose": "Portfolio gallery image",
+      "usedIn": [
+        "modules/frontend-pages/pages/PortfolioPage.tsx"
+      ],
+      "screenshots": [
+        "154"
+      ],
+      "displaySize": {
+        "width": 375,
+        "height": 225
+      },
+      "recommendedSize": {
+        "width": 750,
+        "height": 450
+      },
+      "aspectRatio": "5:3",
+      "formats": [
+        "webp",
+        "jpg",
+        "png"
+      ],
+      "transparent": false,
+      "src": "/images/frontend-pages/portfolio-headphones.jpg",
+      "suggestedPath": "public/images/frontend-pages/portfolio-headphones.jpg",
+      "alt": "headphones portfolio thumbnail",
+      "module": "frontend-pages",
+      "status": "Sample included"
+    },
+    {
+      "id": "frontend-pages.portfolio.laptop",
+      "kind": "thumbnail",
+      "description": "laptop portfolio thumbnail",
+      "purpose": "Portfolio gallery image",
+      "usedIn": [
+        "modules/frontend-pages/pages/PortfolioPage.tsx"
+      ],
+      "screenshots": [
+        "154"
+      ],
+      "displaySize": {
+        "width": 375,
+        "height": 225
+      },
+      "recommendedSize": {
+        "width": 750,
+        "height": 450
+      },
+      "aspectRatio": "5:3",
+      "formats": [
+        "webp",
+        "jpg",
+        "png"
+      ],
+      "transparent": false,
+      "src": "/images/frontend-pages/portfolio-laptop.jpg",
+      "suggestedPath": "public/images/frontend-pages/portfolio-laptop.jpg",
+      "alt": "laptop portfolio thumbnail",
+      "module": "frontend-pages",
+      "status": "Sample included"
+    },
+    {
+      "id": "frontend-pages.portfolio.controller",
+      "kind": "thumbnail",
+      "description": "controller portfolio thumbnail",
+      "purpose": "Portfolio gallery image",
+      "usedIn": [
+        "modules/frontend-pages/pages/PortfolioPage.tsx"
+      ],
+      "screenshots": [
+        "154"
+      ],
+      "displaySize": {
+        "width": 375,
+        "height": 225
+      },
+      "recommendedSize": {
+        "width": 750,
+        "height": 450
+      },
+      "aspectRatio": "5:3",
+      "formats": [
+        "webp",
+        "jpg",
+        "png"
+      ],
+      "transparent": false,
+      "src": "/images/frontend-pages/portfolio-controller.jpg",
+      "suggestedPath": "public/images/frontend-pages/portfolio-controller.jpg",
+      "alt": "controller portfolio thumbnail",
+      "module": "frontend-pages",
+      "status": "Sample included"
+    },
+    {
+      "id": "frontend-pages.portfolio.camera",
+      "kind": "thumbnail",
+      "description": "camera portfolio thumbnail",
+      "purpose": "Portfolio gallery image",
+      "usedIn": [
+        "modules/frontend-pages/pages/PortfolioPage.tsx"
+      ],
+      "screenshots": [
+        "154"
+      ],
+      "displaySize": {
+        "width": 375,
+        "height": 225
+      },
+      "recommendedSize": {
+        "width": 750,
+        "height": 450
+      },
+      "aspectRatio": "5:3",
+      "formats": [
+        "webp",
+        "jpg",
+        "png"
+      ],
+      "transparent": false,
+      "src": "/images/frontend-pages/portfolio-camera.jpg",
+      "suggestedPath": "public/images/frontend-pages/portfolio-camera.jpg",
+      "alt": "camera portfolio thumbnail",
+      "module": "frontend-pages",
+      "status": "Needed"
+    },
+    {
+      "id": "frontend-pages.portfolio.watch",
+      "kind": "thumbnail",
+      "description": "watch portfolio thumbnail",
+      "purpose": "Portfolio gallery image",
+      "usedIn": [
+        "modules/frontend-pages/pages/PortfolioPage.tsx"
+      ],
+      "screenshots": [
+        "154"
+      ],
+      "displaySize": {
+        "width": 375,
+        "height": 225
+      },
+      "recommendedSize": {
+        "width": 750,
+        "height": 450
+      },
+      "aspectRatio": "5:3",
+      "formats": [
+        "webp",
+        "jpg",
+        "png"
+      ],
+      "transparent": false,
+      "src": "/images/frontend-pages/portfolio-watch.jpg",
+      "suggestedPath": "public/images/frontend-pages/portfolio-watch.jpg",
+      "alt": "watch portfolio thumbnail",
+      "module": "frontend-pages",
+      "status": "Needed"
+    },
+    {
+      "id": "frontend-pages.portfolio.sneakers",
+      "kind": "thumbnail",
+      "description": "sneakers portfolio thumbnail",
+      "purpose": "Portfolio gallery image",
+      "usedIn": [
+        "modules/frontend-pages/pages/PortfolioPage.tsx"
+      ],
+      "screenshots": [
+        "154"
+      ],
+      "displaySize": {
+        "width": 375,
+        "height": 225
+      },
+      "recommendedSize": {
+        "width": 750,
+        "height": 450
+      },
+      "aspectRatio": "5:3",
+      "formats": [
+        "webp",
+        "jpg",
+        "png"
+      ],
+      "transparent": false,
+      "src": "/images/frontend-pages/portfolio-sneakers.jpg",
+      "suggestedPath": "public/images/frontend-pages/portfolio-sneakers.jpg",
+      "alt": "sneakers portfolio thumbnail",
+      "module": "frontend-pages",
+      "status": "Needed"
+    },
+    {
+      "id": "frontend-pages.portfolio.plant",
+      "kind": "thumbnail",
+      "description": "plant portfolio thumbnail",
+      "purpose": "Portfolio gallery image",
+      "usedIn": [
+        "modules/frontend-pages/pages/PortfolioPage.tsx"
+      ],
+      "screenshots": [
+        "154"
+      ],
+      "displaySize": {
+        "width": 375,
+        "height": 225
+      },
+      "recommendedSize": {
+        "width": 750,
+        "height": 450
+      },
+      "aspectRatio": "5:3",
+      "formats": [
+        "webp",
+        "jpg",
+        "png"
+      ],
+      "transparent": false,
+      "src": "/images/frontend-pages/portfolio-plant.jpg",
+      "suggestedPath": "public/images/frontend-pages/portfolio-plant.jpg",
+      "alt": "plant portfolio thumbnail",
+      "module": "frontend-pages",
+      "status": "Needed"
+    },
+    {
+      "id": "frontend-pages.portfolio.coffee",
+      "kind": "thumbnail",
+      "description": "coffee portfolio thumbnail",
+      "purpose": "Portfolio gallery image",
+      "usedIn": [
+        "modules/frontend-pages/pages/PortfolioPage.tsx"
+      ],
+      "screenshots": [
+        "154"
+      ],
+      "displaySize": {
+        "width": 375,
+        "height": 225
+      },
+      "recommendedSize": {
+        "width": 750,
+        "height": 450
+      },
+      "aspectRatio": "5:3",
+      "formats": [
+        "webp",
+        "jpg",
+        "png"
+      ],
+      "transparent": false,
+      "src": "/images/frontend-pages/portfolio-coffee.jpg",
+      "suggestedPath": "public/images/frontend-pages/portfolio-coffee.jpg",
+      "alt": "coffee portfolio thumbnail",
+      "module": "frontend-pages",
+      "status": "Needed"
+    },
+    {
+      "id": "frontend-pages.portfolio.workspace",
+      "kind": "thumbnail",
+      "description": "workspace portfolio thumbnail",
+      "purpose": "Portfolio gallery image",
+      "usedIn": [
+        "modules/frontend-pages/pages/PortfolioPage.tsx"
+      ],
+      "screenshots": [
+        "154"
+      ],
+      "displaySize": {
+        "width": 375,
+        "height": 225
+      },
+      "recommendedSize": {
+        "width": 750,
+        "height": 450
+      },
+      "aspectRatio": "5:3",
+      "formats": [
+        "webp",
+        "jpg",
+        "png"
+      ],
+      "transparent": false,
+      "src": "/images/frontend-pages/portfolio-workspace.jpg",
+      "suggestedPath": "public/images/frontend-pages/portfolio-workspace.jpg",
+      "alt": "workspace portfolio thumbnail",
+      "module": "frontend-pages",
+      "status": "Needed"
+    },
+    {
+      "id": "frontend-pages.blog.hero",
+      "kind": "banner",
+      "description": "Dark still-life hero image with a white circular sculpture and flowering branch",
+      "purpose": "Blog detail hero media",
+      "usedIn": [
+        "modules/frontend-pages/pages/BlogDetailPage.tsx"
+      ],
+      "screenshots": [
+        "155",
+        "156"
+      ],
+      "displaySize": {
+        "width": 1170,
+        "height": 448
+      },
+      "recommendedSize": {
+        "width": 2340,
+        "height": 896
+      },
+      "aspectRatio": "585:224",
+      "formats": [
+        "jpg"
+      ],
+      "transparent": false,
+      "src": "/images/frontend-pages/blog-hero.jpg",
+      "notes": "Reference crop with the sculpture centered slightly right.",
+      "suggestedPath": "public/images/frontend-pages/blog-hero.jpg",
+      "alt": "Dark still-life blog hero image",
+      "module": "frontend-pages",
+      "status": "Sample included"
+    },
+    {
+      "id": "frontend-pages.blog.author",
+      "kind": "avatar",
+      "description": "Small illustrated article author avatar",
+      "purpose": "Author badge overlapping the blog hero",
+      "usedIn": [
+        "modules/frontend-pages/pages/BlogDetailPage.tsx"
+      ],
+      "screenshots": [
+        "155",
+        "156"
+      ],
+      "displaySize": {
+        "width": 43,
+        "height": 43
+      },
+      "recommendedSize": {
+        "width": 86,
+        "height": 86
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "jpg"
+      ],
+      "transparent": false,
+      "src": "/images/frontend-pages/blog-author.jpg",
+      "notes": "Circular crop with a thin white outline.",
+      "suggestedPath": "public/images/frontend-pages/blog-author.jpg",
+      "alt": "Blog article author",
+      "module": "frontend-pages",
+      "status": "Sample included"
+    }
+  ]
+}

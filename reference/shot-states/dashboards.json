@@ -1,0 +1,13 @@
+{
+  "_comment": "Dashboard-specific capture states. Review shots are dark and scrolled; 001 and 157 use the mini sidebar.",
+  "001": { "sidebar": "mini" },
+  "002": {},
+  "003": { "mode": "dark" },
+  "004": { "mode": "dark", "scroll": "auto" },
+  "005": { "mode": "dark", "scroll": "auto" },
+  "006": { "mode": "dark", "scroll": "auto" },
+  "007": { "mode": "dark", "scroll": "auto" },
+  "008": { "mode": "dark", "scroll": "auto" },
+  "009": { "mode": "dark", "scroll": "auto" },
+  "157": { "sidebar": "mini" }
+}

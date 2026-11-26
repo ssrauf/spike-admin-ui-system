@@ -1,0 +1,277 @@
+{
+  "description": "Module plan: which reference screenshots each src/modules/<id> replicates. Shell screenshots (144-151) belong to src/layouts.",
+  "modules": [
+    {
+      "id": "dashboards",
+      "title": "Dashboards (Dashboard 1 light/dark, Latest reviews, mini sidebar)",
+      "shots": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "005",
+        "006",
+        "007",
+        "008",
+        "009",
+        "157"
+      ]
+    },
+    {
+      "id": "invoice",
+      "title": "Invoice app + Roll Base Access (RBAC)",
+      "shots": [
+        "012",
+        "013",
+        "014",
+        "015",
+        "016",
+        "042",
+        "043",
+        "044",
+        "045"
+      ]
+    },
+    {
+      "id": "account-pricing-faq",
+      "title": "Pricing, Account Settings (Account/Notifications/Bills/Security), FAQ",
+      "shots": [
+        "017",
+        "018",
+        "019",
+        "020",
+        "021",
+        "022",
+        "046",
+        "047"
+      ]
+    },
+    {
+      "id": "user-profile",
+      "title": "Chats + Users (profile v1: profile, followers, friends, gallery)",
+      "shots": [
+        "023",
+        "024",
+        "025",
+        "026",
+        "027",
+        "028",
+        "029",
+        "158"
+      ]
+    },
+    {
+      "id": "user-profile-v2",
+      "title": "Users v2 (profile, teams, projects, connections)",
+      "shots": [
+        "030",
+        "031",
+        "032",
+        "033",
+        "034",
+        "035",
+        "036"
+      ]
+    },
+    {
+      "id": "notes-calendar",
+      "title": "Notes app + Calendar app",
+      "shots": [
+        "037",
+        "038",
+        "039",
+        "040",
+        "041"
+      ]
+    },
+    {
+      "id": "widgets",
+      "title": "Widgets (cards, banners, charts)",
+      "shots": [
+        "048",
+        "049",
+        "050",
+        "051",
+        "052",
+        "053",
+        "054",
+        "055"
+      ]
+    },
+    {
+      "id": "form-elements",
+      "title": "Form elements (autocomplete, button, checkbox, radio, date-time, slider, switch)",
+      "shots": [
+        "056",
+        "057",
+        "058",
+        "059",
+        "060",
+        "061",
+        "062",
+        "063"
+      ]
+    },
+    {
+      "id": "form-layouts",
+      "title": "Form layout, horizontal, vertical, custom, wizard, validation, Tiptap editor",
+      "shots": [
+        "064",
+        "065",
+        "066",
+        "067",
+        "068",
+        "069",
+        "070",
+        "071",
+        "072"
+      ]
+    },
+    {
+      "id": "tables",
+      "title": "MUI tables (basic, collapsible, enhanced, fixed header, pagination, search)",
+      "shots": [
+        "073",
+        "074",
+        "075",
+        "076",
+        "077",
+        "078",
+        "079",
+        "080",
+        "081",
+        "082",
+        "083"
+      ]
+    },
+    {
+      "id": "react-tables",
+      "title": "React (TanStack) tables",
+      "shots": [
+        "084",
+        "085",
+        "086",
+        "087",
+        "088",
+        "089",
+        "090",
+        "091",
+        "092",
+        "093",
+        "094",
+        "095"
+      ]
+    },
+    {
+      "id": "mui-charts",
+      "title": "MUI X charts (bar, line, area, pie, scatter, sparkline, gauge)",
+      "shots": [
+        "010",
+        "011",
+        "096",
+        "097",
+        "098",
+        "099",
+        "100",
+        "101",
+        "102",
+        "103",
+        "104"
+      ]
+    },
+    {
+      "id": "mui-trees",
+      "title": "MUI tree view pages",
+      "shots": [
+        "105",
+        "106",
+        "107",
+        "108",
+        "109",
+        "110"
+      ]
+    },
+    {
+      "id": "ui-components-a",
+      "title": "UI components: alert, accordion, avatar, chip, dialog, list, popover",
+      "shots": [
+        "111",
+        "112",
+        "113",
+        "114",
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120"
+      ]
+    },
+    {
+      "id": "ui-components-b",
+      "title": "UI components: rating, tabs, tooltip, transfer list, typography",
+      "shots": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125",
+        "126",
+        "127",
+        "128"
+      ]
+    },
+    {
+      "id": "apex-charts",
+      "title": "ApexCharts pages (line, gradient, area, candlestick, column, doughnut & pie, radialbar & radar)",
+      "shots": [
+        "129",
+        "130",
+        "131",
+        "132",
+        "133",
+        "134",
+        "135",
+        "152"
+      ]
+    },
+    {
+      "id": "auth",
+      "title": "Auth & utility pages (login, register, forgot password, two steps, error, maintenance)",
+      "shots": [
+        "136",
+        "137",
+        "138",
+        "139",
+        "140",
+        "141",
+        "142",
+        "143"
+      ]
+    },
+    {
+      "id": "frontend-pages",
+      "title": "Frontend (marketing) pages: homepage, portfolio, blog, blog details",
+      "shots": [
+        "153",
+        "154",
+        "155",
+        "156"
+      ]
+    }
+  ],
+  "shell": {
+    "id": "shell",
+    "title": "App shell: Settings gear and drawer, header dropdowns",
+    "shots": [
+      "144",
+      "145",
+      "146",
+      "147",
+      "148",
+      "149",
+      "150",
+      "151"
+    ]
+  }
+}

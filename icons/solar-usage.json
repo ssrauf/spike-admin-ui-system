@@ -1,0 +1,314 @@
+{
+  "solar:airbuds-case-minimalistic-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:align-bottom-linear": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:align-horizontal-spacing-line-duotone": [
+    "src/layouts/full/shared/customizer/Customizer.tsx"
+  ],
+  "solar:align-left-line-duotone": [
+    "src/layouts/full/shared/customizer/Customizer.tsx",
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:align-right-line-duotone": [
+    "src/layouts/full/shared/customizer/Customizer.tsx",
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:align-top-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:align-vertical-spacing-line-duotone": [
+    "src/layouts/full/shared/customizer/Customizer.tsx",
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:alt-arrow-left-line-duotone": [
+    "src/modules/notes-calendar/components/CalendarWorkspace.tsx"
+  ],
+  "solar:alt-arrow-right-line-duotone": [
+    "src/modules/notes-calendar/components/CalendarWorkspace.tsx"
+  ],
+  "solar:archive-check-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:archive-minimalistic-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:asteroid-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:bell-bing-line-duotone": [
+    "src/layouts/full/vertical/header/Notifications.tsx"
+  ],
+  "solar:benzene-ring-linear": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:bug-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:calendar-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts",
+    "src/modules/ui-components-a/pages/ListPage.tsx"
+  ],
+  "solar:card-2-line-duotone": [
+    "src/layouts/full/vertical/header/data.ts"
+  ],
+  "solar:card-search-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:cart-3-line-duotone": [
+    "src/layouts/full/vertical/header/Cart.tsx"
+  ],
+  "solar:chart-2-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:chart-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:chart-linear": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:chart-square-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:chart-square-linear": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:chat-round-unread-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:check-circle-line-duotone": [
+    "src/modules/notes-calendar/components/NotesWorkspace.tsx",
+    "src/modules/ui-components-a/pages/AlertPage.tsx"
+  ],
+  "solar:check-square-line-duotone": [
+    "src/modules/account-pricing-faq/data/account.ts"
+  ],
+  "solar:checklist-minimalistic-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:clock-circle-line-duotone": [
+    "src/modules/account-pricing-faq/data/account.ts"
+  ],
+  "solar:code-scan-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:colour-tuning-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:danger-triangle-line-duotone": [
+    "src/modules/ui-components-a/pages/AlertPage.tsx"
+  ],
+  "solar:delivery-line-duotone": [
+    "src/modules/account-pricing-faq/data/account.ts"
+  ],
+  "solar:document-text-line-duotone": [
+    "src/layouts/full/shared/customizer/Customizer.tsx",
+    "src/modules/account-pricing-faq/data/account.ts",
+    "src/pages/NotCaptured.tsx"
+  ],
+  "solar:documents-minimalistic-line-duotone": [
+    "src/layouts/full/shared/customizer/Customizer.tsx"
+  ],
+  "solar:double-alt-arrow-down-bold-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:feed-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:flip-vertical-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:forbidden-circle-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:forbidden-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:full-screen-line-duotone": [
+    "src/layouts/full/shared/customizer/Customizer.tsx"
+  ],
+  "solar:full-screen-square-line-duotone": [
+    "src/layouts/full/shared/customizer/Customizer.tsx"
+  ],
+  "solar:gallery-edit-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:gallery-line-duotone": [
+    "src/modules/ui-components-a/pages/ListPage.tsx"
+  ],
+  "solar:hamburger-menu-line-duotone": [
+    "src/modules/notes-calendar/components/NotesWorkspace.tsx"
+  ],
+  "solar:heart-line-duotone": [
+    "src/modules/ui-components-b/pages/TabsPage.tsx"
+  ],
+  "solar:info-circle-line-duotone": [
+    "src/modules/ui-components-a/pages/AlertPage.tsx"
+  ],
+  "solar:layers-minimalistic-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:letter-line-duotone": [
+    "src/layouts/full/vertical/header/Profile.tsx",
+    "src/modules/account-pricing-faq/data/account.ts",
+    "src/modules/ui-components-a/pages/ListPage.tsx"
+  ],
+  "solar:link-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:list-check-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:list-line-duotone": [
+    "src/layouts/full/vertical/header/Header.tsx"
+  ],
+  "solar:login-2-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:logout-line-duotone": [
+    "src/layouts/full/vertical/sidebar/SidebarProfile.tsx"
+  ],
+  "solar:magnifer-linear": [
+    "src/modules/notes-calendar/components/NotesWorkspace.tsx"
+  ],
+  "solar:magnifier-linear": [
+    "src/layouts/full/vertical/header/Search.tsx"
+  ],
+  "solar:mailbox-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:menu-dots-circle-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:moon-bold-duotone": [
+    "src/layouts/full/shared/customizer/Customizer.tsx"
+  ],
+  "solar:moon-line-duotone": [
+    "src/layouts/full/vertical/header/Header.tsx"
+  ],
+  "solar:notes-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:notification-unread-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:panel-right-linear": [
+    "src/layouts/full/shared/customizer/Customizer.tsx"
+  ],
+  "solar:panel-text-right-linear": [
+    "src/layouts/full/shared/customizer/Customizer.tsx"
+  ],
+  "solar:phone-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts",
+    "src/modules/ui-components-b/pages/TabsPage.tsx"
+  ],
+  "solar:pie-chart-2-linear": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:pie-chart-3-bold-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:pie-chart-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:pie-chart-linear": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:plain-2-line-duotone": [
+    "src/modules/ui-components-a/pages/ListPage.tsx"
+  ],
+  "solar:posts-carousel-horizontal-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:posts-carousel-vertical-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:question-circle-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:receive-twice-square-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:screencast-2-line-duotone": [
+    "src/icons/solar/SolarIcon.tsx",
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:settings-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:settings-minimalistic-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:shield-minimalistic-line-duotone": [
+    "src/layouts/full/vertical/header/data.ts"
+  ],
+  "solar:shield-warning-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:smart-speaker-minimalistic-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:smile-circle-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts",
+    "src/modules/ui-components-a/pages/AvatarPage.tsx"
+  ],
+  "solar:square-academic-cap-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:star-line-duotone": [
+    "src/modules/ui-components-a/pages/ListPage.tsx"
+  ],
+  "solar:sun-2-bold-duotone": [
+    "src/layouts/full/shared/customizer/Customizer.tsx"
+  ],
+  "solar:sun-2-line-duotone": [
+    "src/layouts/full/vertical/header/Header.tsx"
+  ],
+  "solar:tablet-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:tag-price-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:ticket-sale-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:trash-bin-minimalistic-line-duotone": [
+    "src/modules/notes-calendar/components/NotesWorkspace.tsx",
+    "src/modules/ui-components-b/pages/TooltipPage.tsx"
+  ],
+  "solar:user-line-duotone": [
+    "src/modules/ui-components-b/pages/TabsPage.tsx"
+  ],
+  "solar:user-plus-rounded-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:user-rounded-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:user-speak-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:users-group-rounded-line-duotone": [
+    "src/modules/ui-components-a/pages/ListPage.tsx"
+  ],
+  "solar:users-group-two-rounded-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:wallet-2-line-duotone": [
+    "src/layouts/full/vertical/header/data.ts"
+  ],
+  "solar:widget-3-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:widget-5-line-duotone": [
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ],
+  "solar:widget-add-line-duotone": [
+    "src/icons/index.ts",
+    "src/icons/solar/SolarIcon.tsx",
+    "src/layouts/full/vertical/sidebar/MenuItems.ts"
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "_comment": "Capture state for each reference screenshot, used by scripts/dev/audit.py. Keys: mode, dir, sidebar, layout, boxed, theme, click[], hover[], scroll (px or 'auto'), scrollEl ('css:Y'), wait (ms), path (override route).",
+  "001": {
+    "sidebar": "mini"
+  },
+  "003": {
+    "mode": "dark"
+  },
+  "004": {
+    "mode": "dark",
+    "scroll": "auto"
+  },
+  "005": {
+    "mode": "dark",
+    "scroll": "auto"
+  },
+  "006": {
+    "mode": "dark",
+    "scroll": "auto"
+  },
+  "007": {
+    "mode": "dark",
+    "scroll": "auto"
+  },
+  "008": {
+    "mode": "dark",
+    "scroll": "auto"
+  },
+  "009": {
+    "mode": "dark",
+    "scroll": "auto"
+  },
+  "157": {
+    "sidebar": "mini"
+  },
+  "019": {
+    "click": [
+      "role=tab[name='Notifications']"
+    ],
+    "scroll": "auto"
+  },
+  "020": {
+    "click": [
+      "role=tab[name='Bills']"
+    ],
+    "scroll": "auto"
+  },
+  "021": {
+    "click": [
+      "role=tab[name='Security']"
+    ]
+  },
+  "025": {
+    "scroll": "auto"
+  },
+  "028": {
+    "scroll": "auto"
+  },
+  "031": {
+    "scroll": "auto"
+  },
+  "032": {
+    "scroll": "auto"
+  },
+  "033": {
+    "scroll": "auto"
+  },
+  "039": {
+    "click": [
+      "role=button[name='Week']"
+    ]
+  },
+  "040": {
+    "click": [
+      "role=button[name='Day']"
+    ]
+  },
+  "041": {
+    "click": [
+      "role=button[name='Agenda']"
+    ]
+  },
+  "047": {
+    "scroll": "auto"
+  },
+  "049": {
+    "scroll": "auto"
+  },
+  "050": {
+    "scroll": "auto"
+  },
+  "051": {
+    "scroll": "auto"
+  },
+  "053": {
+    "scroll": "auto"
+  },
+  "055": {
+    "scroll": "auto"
+  },
+  "058": {
+    "scroll": "auto"
+  },
+  "065": {
+    "scroll": "auto"
+  },
+  "066": {
+    "scroll": "auto"
+  },
+  "067": {
+    "scroll": "auto"
+  },
+  "068": {
+    "scroll": "auto"
+  },
+  "074": {
+    "scroll": "auto"
+  },
+  "075": {
+    "scroll": "auto"
+  },
+  "086": {
+    "scroll": "auto"
+  },
+  "098": {
+    "scroll": "auto"
+  },
+  "099": {
+    "scroll": "auto"
+  },
+  "100": {
+    "scroll": "auto"
+  },
+  "101": {
+    "scroll": "auto"
+  },
+  "108": {
+    "scroll": "auto"
+  },
+  "112": {
+    "scroll": "auto"
+  },
+  "113": {
+    "scroll": "auto"
+  },
+  "117": {
+    "scroll": "auto"
+  },
+  "123": {
+    "scroll": "auto"
+  },
+  "127": {
+    "scroll": "auto"
+  },
+  "128": {
+    "scroll": "auto"
+  },
+  "152": {
+    "sidebar": "mini"
+  },
+  "156": {
+    "scroll": "auto"
+  }
+}

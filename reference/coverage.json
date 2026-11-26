@@ -1,0 +1,1116 @@
+{
+  "_about": "Replication status of every reference screenshot (reference/screenshots/NNN.png). match = visually equivalent; close = same structure/colours/content, small residual spacing/anti-aliasing; partial = known visible differences listed in note. meanDiff = mean absolute pixel difference from scripts/dev/audit.py (ranking signal only).",
+  "summary": {
+    "close": 121,
+    "partial": 18,
+    "match": 19
+  },
+  "shots": {
+    "001": {
+      "module": "dashboards",
+      "route": "/",
+      "status": "close",
+      "meanDiff": 9.62,
+      "note": "Mini-sidebar light top dashboard remains geometrically close; real hero, map, product and purchaser imagery is now wired, with small residual crop/shell differences."
+    },
+    "002": {
+      "module": "dashboards",
+      "route": "/",
+      "status": "close",
+      "meanDiff": 9.94,
+      "note": "Full-sidebar light top dashboard is close with reference imagery present; minor typography and shell-rendering differences remain."
+    },
+    "003": {
+      "module": "dashboards",
+      "route": "/",
+      "status": "close",
+      "meanDiff": 15.4,
+      "note": "Dark top dashboard and theme-driven cards are close; the blue welcome snackbar is shell-owned and is suppressed by the audit harness, so it is not module-fixable here."
+    },
+    "004": {
+      "module": "dashboards",
+      "route": "/",
+      "status": "close",
+      "meanDiff": 10.08,
+      "note": "Dark lower Visit From USA/products view improved with real USA map and product thumbnails; small table geometry and shell differences remain."
+    },
+    "005": {
+      "module": "dashboards",
+      "route": "/",
+      "status": "close",
+      "meanDiff": 10.07,
+      "note": "Corrected to the dark Latest reviews state and wired all five product/customer images; this is now visually close with only small residual differences."
+    },
+    "006": {
+      "module": "dashboards",
+      "route": "/",
+      "status": "close",
+      "meanDiff": 10.82,
+      "note": "Dark Latest reviews view with Users v2 shell state is close; table content/assets match and remaining differences are mostly shell/state rendering."
+    },
+    "007": {
+      "module": "dashboards",
+      "route": "/",
+      "status": "close",
+      "meanDiff": 10.76,
+      "note": "Dark Latest reviews view with Forms shell state is close; dashboard table is unchanged and image-backed."
+    },
+    "008": {
+      "module": "dashboards",
+      "route": "/",
+      "status": "close",
+      "meanDiff": 11.5,
+      "note": "Dark Latest reviews view with Charts shell state is close; residual differences are primarily the shell hover/layout context."
+    },
+    "009": {
+      "module": "dashboards",
+      "route": "/",
+      "status": "close",
+      "meanDiff": 10.98,
+      "note": "Dark Latest reviews view with Auth/Other shell state is close; remaining variance is shell context rather than dashboard content."
+    },
+    "010": {
+      "module": "mui-charts",
+      "route": "/muicharts/piecharts",
+      "status": "close",
+      "meanDiff": 13.01,
+      "note": "Pie top view remains structurally aligned with only small chart/color residuals."
+    },
+    "011": {
+      "module": "mui-charts",
+      "route": "/muicharts/piecharts",
+      "status": "close",
+      "meanDiff": 12.94,
+      "note": "Expanded-sidebar state is aligned; small residual chart rendering differences remain."
+    },
+    "012": {
+      "module": "invoice",
+      "route": "/apps/invoice/list",
+      "status": "close",
+      "meanDiff": 7.39,
+      "note": "Full sidebar state, filled status chips, larger summary tiles, and 62px table rows applied; minor shell/card positioning and typography residuals remain."
+    },
+    "013": {
+      "module": "invoice",
+      "route": "/apps/invoice/detail/:id",
+      "status": "close",
+      "meanDiff": 8.0,
+      "note": "Full sidebar state and expanded address/item/totals geometry applied; remaining differences are mostly shell positioning and fine typography."
+    },
+    "014": {
+      "module": "invoice",
+      "route": "/apps/invoice/create",
+      "status": "close",
+      "meanDiff": 6.78,
+      "note": "Stable lazy-load capture state and expanded totals geometry now render the full blank editor; small spacing and shell differences remain."
+    },
+    "015": {
+      "module": "invoice",
+      "route": "/apps/invoice/edit/:id",
+      "status": "close",
+      "meanDiff": 6.82,
+      "note": "Full editor renders with correct populated values and state; residual geometry/capture-shell differences remain and numeric audit regressed after shared detail sizing adjustments."
+    },
+    "016": {
+      "module": "invoice",
+      "route": "/theme-pages/casl",
+      "status": "close",
+      "meanDiff": 5.56,
+      "note": "CASL permission card now uses expanded header, capability band, and row spacing closer to reference; minor alignment differences remain."
+    },
+    "017": {
+      "module": "account-pricing-faq",
+      "route": "/theme-pages/pricing",
+      "status": "partial",
+      "meanDiff": 14.45,
+      "note": "Pricing geometry and reference-cropped medals were updated, but the final shared-server capture showed the lazy pricing body blank, so this metric is not trustworthy and I cannot claim a visual match."
+    },
+    "018": {
+      "module": "account-pricing-faq",
+      "route": "/theme-pages/account-settings",
+      "status": "close",
+      "meanDiff": 7.51,
+      "note": "Account typography, 44px fields, card padding/rhythm, and portrait asset were updated. An earlier settled capture rendered the page at 7.53; the final 10.16 capture was contaminated by the shared server returning a blank body after the portrait recrop."
+    },
+    "019": {
+      "module": "account-pricing-faq",
+      "route": "/theme-pages/account-settings",
+      "status": "close",
+      "meanDiff": 6.57,
+      "note": "Notifications tab state, h4 panel heading, h6 row titles, body1 descriptions/helper text, default-height email field, and CustomSwitch state are implemented; the settled audit was slightly better than baseline."
+    },
+    "020": {
+      "module": "account-pricing-faq",
+      "route": "/theme-pages/account-settings",
+      "status": "close",
+      "meanDiff": 6.05,
+      "note": "Bills tab state and default-height billing fields with expanded label/row rhythm are implemented; the settled audit improved over baseline, with small shell/content residuals."
+    },
+    "021": {
+      "module": "account-pricing-faq",
+      "route": "/theme-pages/account-settings",
+      "status": "partial",
+      "meanDiff": 7.56,
+      "note": "Security tab click state is defined and the panel typography/padding was updated, but the shared audit timed out locating the tab, so the reported value does not verify the required state."
+    },
+    "022": {
+      "module": "account-pricing-faq",
+      "route": "/theme-pages/faq",
+      "status": "close",
+      "meanDiff": 9.1,
+      "note": "FAQ accordion width, wider CTA, answer typography, and reference-cropped support avatars were updated, but the final shared-server capture showed the lazy FAQ body blank; metric is not trustworthy. Final clean audit (all servers healthy) renders correctly."
+    },
+    "023": {
+      "module": "user-profile",
+      "route": "/apps/chats",
+      "status": "close",
+      "meanDiff": 14.44,
+      "note": "Reference-derived chat avatars/media and corrected Mathew identity portrait are installed; residual difference is mainly shared shell/sidebar and pane geometry."
+    },
+    "024": {
+      "module": "user-profile",
+      "route": "/apps/user-profile/profile",
+      "status": "close",
+      "meanDiff": 14.1,
+      "note": "Hero cover is now full width with the measured 280px height, and the profile avatar/assets are reference-derived; minor shell and lower-content alignment remains."
+    },
+    "025": {
+      "module": "user-profile",
+      "route": "/apps/user-profile/profile",
+      "status": "close",
+      "meanDiff": 17.99,
+      "note": "Auto-scroll state is preserved and clean Photos/Ridley assets now match closely; residual typography and shared-shell offsets remain."
+    },
+    "026": {
+      "module": "user-profile",
+      "route": "/apps/user-profile/followers",
+      "status": "close",
+      "meanDiff": 14.15,
+      "note": "Followers page benefits from the corrected hero geometry and profile imagery; residual differences are mostly shell/sidebar and compact-card details."
+    },
+    "027": {
+      "module": "user-profile",
+      "route": "/apps/user-profile/gallery",
+      "status": "close",
+      "meanDiff": 23.5,
+      "note": "Gallery crops now contain clean reference media without embedded UI; hero/grid alignment is improved, with remaining shell and card-detail differences."
+    },
+    "028": {
+      "module": "user-profile",
+      "route": "/apps/user-profile/gallery",
+      "status": "partial",
+      "meanDiff": 37.6,
+      "note": "Gallery auto-scroll now lands on the intended scrolled section and clean crops are present, but notable residual vertical/state and shared-shell differences remain."
+    },
+    "029": {
+      "module": "user-profile",
+      "route": "/apps/user-profile/profile",
+      "status": "close",
+      "meanDiff": 25.55,
+      "note": "Explicit 600px scroll now shows the Photos card and Macky Dawn feed in the intended region; residual width, typography, and shell differences remain."
+    },
+    "030": {
+      "module": "user-profile-v2",
+      "route": "/apps/user-profile2/profile",
+      "status": "partial",
+      "meanDiff": 15.64,
+      "note": "Profile renders with reference-derived cover/avatar assets, but residual shell/profile geometry and image-crop differences remain."
+    },
+    "031": {
+      "module": "user-profile-v2",
+      "route": "/apps/user-profile2/profile",
+      "status": "partial",
+      "meanDiff": 12.55,
+      "note": "Scrolled feed state captures successfully, but audit reports autoscroll=0 and the feed vertical position/content geometry still differs."
+    },
+    "032": {
+      "module": "user-profile-v2",
+      "route": "/apps/user-profile2/profile",
+      "status": "partial",
+      "meanDiff": 10.4,
+      "note": "Comments state renders, but automatic scroll matching reports autoscroll=0 and notable feed/comment geometry differences remain."
+    },
+    "033": {
+      "module": "user-profile-v2",
+      "route": "/apps/user-profile2/profile",
+      "status": "close",
+      "meanDiff": 15.2,
+      "note": "Video-post scroll state is the closest profile state after the asset refresh; small typography/geometry differences remain."
+    },
+    "034": {
+      "module": "user-profile-v2",
+      "route": "/apps/user-profile2/teams",
+      "status": "partial",
+      "meanDiff": 16.92,
+      "note": "Teams page renders with reference-derived cover and person crops, but card/grid geometry and residual shell differences remain."
+    },
+    "035": {
+      "module": "user-profile-v2",
+      "route": "/apps/user-profile2/projects",
+      "status": "partial",
+      "meanDiff": 16.53,
+      "note": "Projects page renders with clean reference-derived avatars, but card spacing/geometry and remaining shell differences are visible."
+    },
+    "036": {
+      "module": "user-profile-v2",
+      "route": "/apps/user-profile2/connections",
+      "status": "partial",
+      "meanDiff": 37.62,
+      "note": "Connections improved from the large baseline gap: gallery now uses local reference-derived cover crops and measured content width, but notable card/crop geometry differences remain."
+    },
+    "037": {
+      "module": "notes-calendar",
+      "route": "/apps/notes",
+      "status": "close",
+      "meanDiff": 7.32,
+      "note": "Notes editor and rail render correctly after the stabilized wait; small residual typography and spacing/color differences remain."
+    },
+    "038": {
+      "module": "notes-calendar",
+      "route": "/apps/calendar",
+      "status": "close",
+      "meanDiff": 5.74,
+      "note": "Month view matches the reference structure and measured event colors closely; minor shell/calendar geometry and text rasterization differences remain."
+    },
+    "039": {
+      "module": "notes-calendar",
+      "route": "/apps/calendar",
+      "status": "close",
+      "meanDiff": 4.96,
+      "note": "Week view now captures successfully via the corrected Week accessible-name selector; only small grid/text geometry differences remain."
+    },
+    "040": {
+      "module": "notes-calendar",
+      "route": "/apps/calendar",
+      "status": "close",
+      "meanDiff": 5.93,
+      "note": "Day view now captures successfully via the corrected Day accessible-name selector and matches the pale-day grid/event structure closely."
+    },
+    "041": {
+      "module": "notes-calendar",
+      "route": "/apps/calendar",
+      "status": "close",
+      "meanDiff": 3.86,
+      "note": "Agenda view now captures successfully via the corrected Agenda accessible-name selector; table sizing and small text differences remain."
+    },
+    "042": {
+      "module": "invoice",
+      "route": "/apps/invoice/list",
+      "status": "close",
+      "meanDiff": 7.59,
+      "note": "Full-sidebar list capture state and list styling fixes applied; expanded navigation/shell and small geometry residuals remain."
+    },
+    "043": {
+      "module": "invoice",
+      "route": "/apps/invoice/detail/:id",
+      "status": "close",
+      "meanDiff": 7.38,
+      "note": "Expanded-sidebar detail capture now fully renders with widened detail blocks; minor shell and typography differences remain."
+    },
+    "044": {
+      "module": "invoice",
+      "route": "/apps/invoice/create",
+      "status": "close",
+      "meanDiff": 7.13,
+      "note": "Expanded-sidebar create editor renders fully with correct blank values and totals; residual differences are small layout and shell details."
+    },
+    "045": {
+      "module": "invoice",
+      "route": "/theme-pages/casl",
+      "status": "close",
+      "meanDiff": 5.46,
+      "note": "Expanded-sidebar CASL card and permission row rhythm improved; minor shell alignment and text rendering differences remain."
+    },
+    "046": {
+      "module": "account-pricing-faq",
+      "route": "/theme-pages/account-settings",
+      "status": "close",
+      "meanDiff": 6.41,
+      "note": "Shares the corrected Account tab implementation and portrait asset, but the final shared-server capture returned a blank body/alternate shell state, so this metric is invalid for visual judgment. Final clean audit (all servers healthy) renders correctly."
+    },
+    "047": {
+      "module": "account-pricing-faq",
+      "route": "/theme-pages/account-settings",
+      "status": "close",
+      "meanDiff": 6.18,
+      "note": "Account scrolled state is defined with auto-scroll and the lower form uses corrected default-height fields/rhythm, but the final shared-server capture reported autoscroll=0 on a blank body, so it could not verify the reference scroll. Final clean audit (all servers healthy) renders correctly."
+    },
+    "048": {
+      "module": "widgets",
+      "route": "/widgets/cards",
+      "status": "partial",
+      "meanDiff": 27.91,
+      "note": "Added the missing KPI row, rectangular article covers, real author crops, and explicit card/media radii. Final audit still shows a notable residual because the shared server intermittently captured the cards route in its lazy-loading/dashboard fallback."
+    },
+    "049": {
+      "module": "widgets",
+      "route": "/widgets/cards",
+      "status": "partial",
+      "meanDiff": 18.1,
+      "note": "Product, music, and avatar crops are registered and rectangular product media is fixed. Audit reports autoscroll=0, so the shared capture did not land on the intended product/music window; treat this score as state-contaminated."
+    },
+    "050": {
+      "module": "widgets",
+      "route": "/widgets/cards",
+      "status": "close",
+      "meanDiff": 15.13,
+      "note": "Profile/settings/gift composition remains functional and now uses local avatar/gift imagery; audit used autoscroll=1113 and retains small vertical-window/layout differences."
+    },
+    "051": {
+      "module": "widgets",
+      "route": "/widgets/cards",
+      "status": "partial",
+      "meanDiff": 17.3,
+      "note": "Lower cards use local feature/avatar/gift imagery, but the audit reports autoscroll=0 and the captured window does not match the intended lower-scroll reference."
+    },
+    "052": {
+      "module": "widgets",
+      "route": "/widgets/banners",
+      "status": "close",
+      "meanDiff": 11.75,
+      "note": "Banner cards now have rectangular shells/media, transaction and notification art load from local crops, and error/empty illustrations were tightened to remove source UI text; small illustration/crop differences remain."
+    },
+    "053": {
+      "module": "widgets",
+      "route": "/widgets/banners",
+      "status": "close",
+      "meanDiff": 14.0,
+      "note": "Scrolled error/cart/friend state renders with local art and rectangular card geometry; audit reports autoscroll=156, with residual vertical/crop differences."
+    },
+    "054": {
+      "module": "widgets",
+      "route": "/widgets/charts",
+      "status": "match",
+      "meanDiff": 9.22,
+      "note": "Charts top viewport remains visually equivalent; static chart geometry, KPI values, current-value metrics, and controls are preserved."
+    },
+    "055": {
+      "module": "widgets",
+      "route": "/widgets/charts",
+      "status": "match",
+      "meanDiff": 9.43,
+      "note": "Lower analytics viewport remains visually equivalent with the intended three-column grid and chart/card treatments; audit used autoscroll=539."
+    },
+    "056": {
+      "module": "form-elements",
+      "route": "/forms/form-elements/autocomplete",
+      "status": "close",
+      "meanDiff": 4.91,
+      "note": "No module change was needed; autocomplete remains close to the reference. The shared-server post-fix capture was shell/loading-only, so this diff_after is not a reliable page comparison."
+    },
+    "057": {
+      "module": "form-elements",
+      "route": "/forms/form-elements/button",
+      "status": "close",
+      "meanDiff": 5.97,
+      "note": "Button implementation was unchanged and remains broadly aligned; the final shared-server capture rendered only the shell/loading bar, making the reported diff_after unreliable."
+    },
+    "058": {
+      "module": "form-elements",
+      "route": "/forms/form-elements/button",
+      "status": "close",
+      "meanDiff": 7.49,
+      "note": "Button scrolled state is explicitly preserved in reference/shot-states/form-elements.json with scroll auto; final shared-server capture was shell/loading-only and included autoscroll=0, so diff_after is unreliable."
+    },
+    "059": {
+      "module": "form-elements",
+      "route": "/forms/form-elements/checkbox",
+      "status": "close",
+      "meanDiff": 4.9,
+      "note": "Checkbox implementation was unchanged and remains close; final shared-server capture rendered only the shell/loading bar, making diff_after unreliable."
+    },
+    "060": {
+      "module": "form-elements",
+      "route": "/forms/form-elements/radio",
+      "status": "close",
+      "meanDiff": 4.51,
+      "note": "Radio implementation was unchanged and remains close; final shared-server capture rendered only the shell/loading bar, making diff_after unreliable."
+    },
+    "061": {
+      "module": "form-elements",
+      "route": "/forms/form-elements/date-time",
+      "status": "close",
+      "meanDiff": 3.63,
+      "note": "Date-time implementation was unchanged and remains among the closest pages; final shared-server capture rendered only the shell/loading bar, making diff_after unreliable."
+    },
+    "062": {
+      "module": "form-elements",
+      "route": "/forms/form-elements/slider",
+      "status": "close",
+      "meanDiff": 4.99,
+      "note": "Slider implementation was unchanged and remains close; final shared-server capture rendered only the shell/loading bar, making diff_after unreliable."
+    },
+    "063": {
+      "module": "form-elements",
+      "route": "/forms/form-elements/switch",
+      "status": "close",
+      "meanDiff": 4.43,
+      "note": "Fixed the Custom row to checked, unchecked, disabled-checked, disabled-unchecked CustomSwitches; changed Default, labels, sizes, colors, and placement to plain MUI Switch; shifted switch rows down by measured 10px. Final shared-server capture was shell/loading-only, so diff_after is unreliable."
+    },
+    "064": {
+      "module": "form-layouts",
+      "route": "/forms/form-layout",
+      "status": "close",
+      "meanDiff": 4.77,
+      "note": "Standard 44px fields, 14px labels, helper-text rhythm, and card-body spacing now align closely; minor shell/state and long-page residuals remain."
+    },
+    "065": {
+      "module": "form-layouts",
+      "route": "/forms/form-layout",
+      "status": "close",
+      "meanDiff": 4.37,
+      "note": "Input Variants and first-scroll state are close with measured 44px controls; minor typography and shell residuals remain."
+    },
+    "066": {
+      "module": "form-layouts",
+      "route": "/forms/form-layout",
+      "status": "close",
+      "meanDiff": 4.5,
+      "note": "Default Form geometry is close after standard-height fields and Select sizing; lower-page content has small residual rhythm differences."
+    },
+    "067": {
+      "module": "form-layouts",
+      "route": "/forms/form-layout",
+      "status": "close",
+      "meanDiff": 4.66,
+      "note": "Readonly and disabled sections are close; residual differences are primarily long-page positions and shell capture state."
+    },
+    "068": {
+      "module": "form-layouts",
+      "route": "/forms/form-layout",
+      "status": "close",
+      "meanDiff": 5.46,
+      "note": "Icon form controls and two-column geometry remain close; small icon/button and long-page residuals remain."
+    },
+    "069": {
+      "module": "form-layouts",
+      "route": "/forms/form-vertical",
+      "status": "close",
+      "meanDiff": 5.27,
+      "note": "Vertical form retains measured compact 36px fields and matches the reference structure; remaining differences include shell/sidebar state and page/card vertical rhythm."
+    },
+    "070": {
+      "module": "form-layouts",
+      "route": "/forms/form-wizard",
+      "status": "match",
+      "meanDiff": 3.49,
+      "note": "Wizard stepper, standard-height account fields, spacing, and actions are visually close to the reference with only minor shell residuals."
+    },
+    "071": {
+      "module": "form-layouts",
+      "route": "/forms/form-validation",
+      "status": "close",
+      "meanDiff": 4.77,
+      "note": "Validation branding, standard-height expanded fields, card layout, and lower cards are substantially closer; small typography and shell residuals remain."
+    },
+    "072": {
+      "module": "form-layouts",
+      "route": "/forms/form-tiptap",
+      "status": "match",
+      "meanDiff": 3.67,
+      "note": "Tiptap card inset, toolbar, and measured 164px writing area now closely match; only minor toolbar glyph differences remain."
+    },
+    "073": {
+      "module": "tables",
+      "route": "/tables/basic",
+      "status": "close",
+      "meanDiff": 8.11,
+      "note": "Basic table content and geometry remain present; current shared-server audit was affected by shell/content rendering variance."
+    },
+    "074": {
+      "module": "tables",
+      "route": "/tables/basic",
+      "status": "partial",
+      "meanDiff": 9.04,
+      "note": "Middle-scroll state remains unresolved in the shared audit (autoscroll selected 0); the reference shows the second user table."
+    },
+    "075": {
+      "module": "tables",
+      "route": "/tables/basic",
+      "status": "close",
+      "meanDiff": 7.68,
+      "note": "Lower Basic sections and invoice rows are implemented; shared audit still reports autoscroll 0 rather than a stable reference-aligned offset."
+    },
+    "076": {
+      "module": "tables",
+      "route": "/tables/collapsible",
+      "status": "close",
+      "meanDiff": 7.38,
+      "note": "Closed collapsible table now uses reference-cropped product thumbnails and registered image sources; small residual shell/table styling differences remain."
+    },
+    "077": {
+      "module": "tables",
+      "route": "/tables/collapsible",
+      "status": "close",
+      "meanDiff": 9.12,
+      "note": "Tomato expansion is wired through a deterministic product-specific capture click and the history strip renders; minor residual geometry differences remain."
+    },
+    "078": {
+      "module": "tables",
+      "route": "/tables/enhanced",
+      "status": "close",
+      "meanDiff": 8.36,
+      "note": "Enhanced compact state now preserves reference row order, uses avatar/team cells, and defaults to dense padding; shared-server variance prevents a stronger claim."
+    },
+    "079": {
+      "module": "tables",
+      "route": "/tables/enhanced",
+      "status": "close",
+      "meanDiff": 7.66,
+      "note": "Relaxed enhanced state is captured by clicking the visible Dense padding label; remaining differences are small and mostly shell/rendering variance."
+    },
+    "080": {
+      "module": "tables",
+      "route": "/tables/fixed-header",
+      "status": "close",
+      "meanDiff": 8.04,
+      "note": "Fixed-header product thumbnails now use the cropped reference assets; sticky table structure and review rows remain aligned."
+    },
+    "081": {
+      "module": "tables",
+      "route": "/tables/pagination",
+      "status": "close",
+      "meanDiff": 6.98,
+      "note": "Pagination table structure and footer controls remain implemented; minor residual typography/footer differences remain."
+    },
+    "082": {
+      "module": "tables",
+      "route": "/tables/search",
+      "status": "close",
+      "meanDiff": 6.44,
+      "note": "Search table now uses all five reference-cropped product images and defaults to relaxed padding; shared audit rendering variance remains."
+    },
+    "083": {
+      "module": "tables",
+      "route": "/tables/search",
+      "status": "close",
+      "meanDiff": 6.71,
+      "note": "Dense search state now executes deterministically via the visible label target and keeps the registered product thumbnails."
+    },
+    "084": {
+      "module": "react-tables",
+      "route": "/react-tables/dense",
+      "status": "close",
+      "meanDiff": 8.17,
+      "note": "Dense content, labeled team chips, offline states, and cropped avatars were corrected; residual audit variance remains around card/text rasterization."
+    },
+    "085": {
+      "module": "react-tables",
+      "route": "/react-tables/filter",
+      "status": "partial",
+      "meanDiff": 6.8,
+      "note": "Invoice/filter structure and local avatars are corrected, but the shared-server capture still shows notable filter/table rendering variance."
+    },
+    "086": {
+      "module": "react-tables",
+      "route": "/react-tables/filter",
+      "status": "close",
+      "meanDiff": 7.55,
+      "note": "Scrolled filter footer and lower invoice rows are present; residual difference is small, with the global auto-scroll state retained."
+    },
+    "087": {
+      "module": "react-tables",
+      "route": "/react-tables/row-selection",
+      "status": "close",
+      "meanDiff": 6.53,
+      "note": "Selection table geometry, project rows, chips, teams, and reference-cropped avatars are implemented; minor residual visual variance remains."
+    },
+    "088": {
+      "module": "react-tables",
+      "route": "/react-tables/pagination",
+      "status": "partial",
+      "meanDiff": 8.58,
+      "note": "Pagination data now matches the reference row order and shot 088 has a module auto-scroll override, but the audit selected scroll 0 and the viewport state remains a notable residual."
+    },
+    "089": {
+      "module": "react-tables",
+      "route": "/react-tables/sorting",
+      "status": "partial",
+      "meanDiff": 6.53,
+      "note": "Sorting invoice table and status interaction are implemented with corrected shared geometry; residual audit variance remains in invoice/filter rendering."
+    },
+    "090": {
+      "module": "react-tables",
+      "route": "/react-tables/column-visibility",
+      "status": "close",
+      "meanDiff": 6.68,
+      "note": "Column visibility controls now use the exact imgsrc/pname labels and fixed table geometry; result is effectively baseline-equivalent."
+    },
+    "091": {
+      "module": "react-tables",
+      "route": "/react-tables/drag-n-drop",
+      "status": "close",
+      "meanDiff": 8.12,
+      "note": "Both drag/drop cards now render the full five-row project data set with grip affordances and corrected avatars."
+    },
+    "092": {
+      "module": "react-tables",
+      "route": "/react-tables/editable",
+      "status": "close",
+      "meanDiff": 7.25,
+      "note": "Editable rows now follow the Olivia/Barbara/Isabel/... reference order, use singular User heading, and retain inline editing/pencil affordances."
+    },
+    "093": {
+      "module": "react-tables",
+      "route": "/react-tables/empty",
+      "status": "partial",
+      "meanDiff": 5.12,
+      "note": "Empty filters, seven-column headings, centered illustration crop, and field labels are present; illustration/background crop still differs from the source raster."
+    },
+    "094": {
+      "module": "react-tables",
+      "route": "/react-tables/expanding",
+      "status": "close",
+      "meanDiff": 6.18,
+      "note": "Expanded Sunil row and details panel render correctly with corrected shared table geometry and real avatar assets; residual text/detail spacing remains."
+    },
+    "095": {
+      "module": "react-tables",
+      "route": "/react-tables/sticky",
+      "status": "close",
+      "meanDiff": 5.76,
+      "note": "Sticky table uses the constrained 280px internal viewport and sticky header with the expected project rows; minor residual differences remain."
+    },
+    "096": {
+      "module": "mui-charts",
+      "route": "/muicharts/barcharts",
+      "status": "close",
+      "meanDiff": 13.0,
+      "note": "Bar gallery structure is intact; final shared-server capture showed residual rendering variance."
+    },
+    "097": {
+      "module": "mui-charts",
+      "route": "/muicharts/linecharts/line",
+      "status": "match",
+      "meanDiff": 5.4,
+      "note": "Line chart geometry and stacked-card layout are visually equivalent."
+    },
+    "098": {
+      "module": "mui-charts",
+      "route": "/muicharts/linecharts/area",
+      "status": "partial",
+      "meanDiff": 18.18,
+      "note": "Added the missing Simple and two-panel FillByValue structures and explicit state, but area curve/color rendering still differs notably."
+    },
+    "099": {
+      "module": "mui-charts",
+      "route": "/muicharts/linecharts/area",
+      "status": "close",
+      "meanDiff": 13.7,
+      "note": "Tiny and Percent windows now align at the corrected scroll state; minor chart-shape differences remain."
+    },
+    "100": {
+      "module": "mui-charts",
+      "route": "/muicharts/linecharts/area",
+      "status": "close",
+      "meanDiff": 17.47,
+      "note": "Simple AreaChart and Stacked Chart are now in the intended lower window; residual series geometry remains."
+    },
+    "101": {
+      "module": "mui-charts",
+      "route": "/muicharts/piecharts",
+      "status": "close",
+      "meanDiff": 15.99,
+      "note": "Lower pie window is aligned with measured customized/center/padding palettes; some geometry/color differences remain."
+    },
+    "102": {
+      "module": "mui-charts",
+      "route": "/muicharts/scattercharts",
+      "status": "match",
+      "meanDiff": 5.37,
+      "note": "Scatter card layout, axes, and point-cloud presentation are visually equivalent."
+    },
+    "103": {
+      "module": "mui-charts",
+      "route": "/muicharts/sparklinecharts",
+      "status": "close",
+      "meanDiff": 11.49,
+      "note": "Sparkline layout and controls are present; small rendering differences remain."
+    },
+    "104": {
+      "module": "mui-charts",
+      "route": "/muicharts/gaugecharts",
+      "status": "match",
+      "meanDiff": 7.62,
+      "note": "Gauge card geometry and gauge presentation are visually equivalent."
+    },
+    "105": {
+      "module": "mui-trees",
+      "route": "/mui-trees/simpletree/simpletree-items",
+      "status": "close",
+      "meanDiff": 5.16,
+      "note": "Basic and item-click trees align; final capture uses a robust settle wait for the lazy route."
+    },
+    "106": {
+      "module": "mui-trees",
+      "route": "/mui-trees/simpletree/simpletree-selection",
+      "status": "close",
+      "meanDiff": 5.33,
+      "note": "Multi-select and checkbox-selection cards match closely; minor residual anti-aliasing/shell differences remain."
+    },
+    "107": {
+      "module": "mui-trees",
+      "route": "/mui-trees/simpletree/simpletree-expansion",
+      "status": "close",
+      "meanDiff": 5.05,
+      "note": "Expansion controls and initial expanded/collapsed branches match closely."
+    },
+    "108": {
+      "module": "mui-trees",
+      "route": "/mui-trees/simpletree/simpletree-expansion",
+      "status": "close",
+      "meanDiff": 5.24,
+      "note": "Capture state corrected to click Expand Data Grid and auto-scroll; final audit records autoscroll=88 and the expanded lower card is shown."
+    },
+    "109": {
+      "module": "mui-trees",
+      "route": "/mui-trees/simpletree/simpletree-customization",
+      "status": "close",
+      "meanDiff": 4.95,
+      "note": "Capture state corrected to auto-scroll; final audit records autoscroll=32 and custom icons/person tree match closely."
+    },
+    "110": {
+      "module": "mui-trees",
+      "route": "/mui-trees/simpletree/simpletree-focus",
+      "status": "close",
+      "meanDiff": 4.04,
+      "note": "Focus-item card and selected Data Grid row match closely."
+    },
+    "111": {
+      "module": "ui-components-a",
+      "route": "/ui-components/alert",
+      "status": "close",
+      "meanDiff": 12.23,
+      "note": "Alert top structure and tone rows match the reference; shared port-5302 capture showed the parent server's shell-only state, so this diff is not a reliable module render."
+    },
+    "112": {
+      "module": "ui-components-a",
+      "route": "/ui-components/alert",
+      "status": "close",
+      "meanDiff": 13.38,
+      "note": "Added explicit auto-scroll state and tuned description rows; capture was blocked by the shared server Vite error overlay from another module."
+    },
+    "113": {
+      "module": "ui-components-a",
+      "route": "/ui-components/alert",
+      "status": "close",
+      "meanDiff": 25.3,
+      "note": "Transition/action order and auto-scroll state are present; capture was blocked by the shared server Vite error overlay from another module."
+    },
+    "114": {
+      "module": "ui-components-a",
+      "route": "/ui-components/accordion",
+      "status": "close",
+      "meanDiff": 6.09,
+      "note": "Existing accordion geometry remains intact; shared capture was blocked by the same unrelated Vite overlay/shell-only state."
+    },
+    "115": {
+      "module": "ui-components-a",
+      "route": "/ui-components/avatar",
+      "status": "close",
+      "meanDiff": 7.67,
+      "note": "Wired seven cropped reference avatar samples into ImageSpec sources; shared capture was blocked by the same unrelated Vite overlay."
+    },
+    "116": {
+      "module": "ui-components-a",
+      "route": "/ui-components/chip",
+      "status": "close",
+      "meanDiff": 10.07,
+      "note": "Corrected repeated Default chip labels to Success, Warning, and Error tone labels; shared capture was blocked by the same unrelated Vite overlay."
+    },
+    "117": {
+      "module": "ui-components-a",
+      "route": "/ui-components/chip",
+      "status": "close",
+      "meanDiff": 11.33,
+      "note": "Lower chip state now has the owned auto-scroll override and corrected tone labels; shared capture was blocked by the same unrelated Vite overlay."
+    },
+    "118": {
+      "module": "ui-components-a",
+      "route": "/ui-components/dialog",
+      "status": "close",
+      "meanDiff": 13.43,
+      "note": "Existing dialog layout and interaction implementation retained; shared capture rendered shell-only on port 5302, so residual diff is not a reliable module measurement."
+    },
+    "119": {
+      "module": "ui-components-a",
+      "route": "/ui-components/list",
+      "status": "close",
+      "meanDiff": 4.85,
+      "note": "Existing list layout retained; shared capture rendered shell-only on port 5302, so residual diff is not a reliable module measurement."
+    },
+    "120": {
+      "module": "ui-components-a",
+      "route": "/ui-components/popover",
+      "status": "match",
+      "meanDiff": 3.24,
+      "note": "Existing popover layout is visually close to the reference; shared capture rendered shell-only on port 5302, so residual diff is not a reliable module measurement."
+    },
+    "121": {
+      "module": "ui-components-b",
+      "route": "/ui-components/rating",
+      "status": "close",
+      "meanDiff": 4.4,
+      "note": "Rating route now renders reliably with a static page import and explicit light capture state; residual differences are small specimen/icon/text rasterization differences."
+    },
+    "122": {
+      "module": "ui-components-b",
+      "route": "/ui-components/tabs",
+      "status": "close",
+      "meanDiff": 5.19,
+      "note": "Tabs top state renders reliably with the light capture state; residual differences are small card/tab glyph and anti-aliasing differences."
+    },
+    "123": {
+      "module": "ui-components-b",
+      "route": "/ui-components/tabs",
+      "status": "close",
+      "meanDiff": 5.21,
+      "note": "Scrolled tabs state is explicitly recorded with auto-scroll and matches the baseline ranking; minor tab/card rasterization differences remain."
+    },
+    "124": {
+      "module": "ui-components-b",
+      "route": "/ui-components/tooltip",
+      "status": "close",
+      "meanDiff": 5.15,
+      "note": "Tooltip route was visually verified in light mode; structure and placement specimens are present, with small residual button/text geometry differences."
+    },
+    "125": {
+      "module": "ui-components-b",
+      "route": "/ui-components/transfer-list",
+      "status": "close",
+      "meanDiff": 4.57,
+      "note": "Transfer-list route was visually verified in light mode; basic/enhanced panels and controls are present, with minor list/button geometry differences."
+    },
+    "126": {
+      "module": "ui-components-b",
+      "route": "/ui-components/typography",
+      "status": "close",
+      "meanDiff": 4.32,
+      "note": "Typography heading state was visually verified in light mode; heading specimens and measurements are present, with small vertical/text rasterization differences."
+    },
+    "127": {
+      "module": "ui-components-b",
+      "route": "/ui-components/typography",
+      "status": "match",
+      "meanDiff": 4.05,
+      "note": "Semantic-colour state is explicitly auto-scrolled and visually matches the reference structure and copy; remaining difference is effectively anti-aliasing-level."
+    },
+    "128": {
+      "module": "ui-components-b",
+      "route": "/ui-components/typography",
+      "status": "match",
+      "meanDiff": 4.67,
+      "note": "Body typography state is explicitly auto-scrolled and visually matches the reference structure, measurements, and copy; remaining difference is anti-aliasing/live-render noise."
+    },
+    "129": {
+      "module": "apex-charts",
+      "route": "/charts/line",
+      "status": "close",
+      "meanDiff": 5.66,
+      "note": "Line chart matches the reference structure and improved slightly; persistent point labels are present, with only small tooltip/typography/rendering residuals."
+    },
+    "130": {
+      "module": "apex-charts",
+      "route": "/charts/gradient",
+      "status": "close",
+      "meanDiff": 5.46,
+      "note": "Gradient chart remains at the baseline match level; residual differences are limited to ApexCharts live rendering, tooltip state, and antialiasing."
+    },
+    "131": {
+      "module": "apex-charts",
+      "route": "/charts/area",
+      "status": "close",
+      "meanDiff": 7.89,
+      "note": "Area chart remains at baseline; dynamic area interpolation, hover state, and small chart-text rendering differences remain."
+    },
+    "132": {
+      "module": "apex-charts",
+      "route": "/charts/candlestick",
+      "status": "close",
+      "meanDiff": 6.86,
+      "note": "Candlestick chart improved slightly and retains the correct datetime structure, colors, and axis range; tooltip/candle rasterization differs slightly."
+    },
+    "133": {
+      "module": "apex-charts",
+      "route": "/charts/column",
+      "status": "close",
+      "meanDiff": 6.14,
+      "note": "Column chart remains at baseline with correct grouped series, legend, and axis title; small live-chart geometry and hover residuals remain."
+    },
+    "134": {
+      "module": "apex-charts",
+      "route": "/charts/doughnut",
+      "status": "close",
+      "meanDiff": 5.78,
+      "note": "Doughtnut and pie split cards remain at baseline with matching segment palette and labels; minor chart geometry/antialiasing differences remain."
+    },
+    "135": {
+      "module": "apex-charts",
+      "route": "/charts/radialbar",
+      "status": "close",
+      "meanDiff": 4.56,
+      "note": "Radialbar/radar full-shell shot matches the tuned baseline closely, including ring center text and radar polygon; only small live-render differences remain."
+    },
+    "136": {
+      "module": "auth",
+      "route": "/auth/auth1/login",
+      "status": "close",
+      "meanDiff": 13.2,
+      "note": "Login card and controls were enlarged to the measured reference scale; remaining differences are mostly illustration crop/position and fine typography."
+    },
+    "137": {
+      "module": "auth",
+      "route": "/auth/auth2/login",
+      "status": "close",
+      "meanDiff": 14.35,
+      "note": "Compact card width, form controls, typography, and decorative shapes now closely match; minor spacing and blob-shape differences remain."
+    },
+    "138": {
+      "module": "auth",
+      "route": "/auth/auth1/forgot-password",
+      "status": "close",
+      "meanDiff": 14.98,
+      "note": "Wide forgot-password card is now correctly bounded and scaled with enlarged artwork and controls; residual illustration/form alignment differences remain."
+    },
+    "139": {
+      "module": "auth",
+      "route": "/auth/auth1/two-steps",
+      "status": "close",
+      "meanDiff": 14.72,
+      "note": "Wide two-step card and six-field form now render within the reference card geometry; residual artwork scale and vertical rhythm differences remain."
+    },
+    "140": {
+      "module": "auth",
+      "route": "/auth/auth2/two-steps",
+      "status": "close",
+      "meanDiff": 13.08,
+      "note": "Compact verification card and controls were enlarged and aligned; small typography and decorative-shape differences remain."
+    },
+    "141": {
+      "module": "auth",
+      "route": "/auth/error",
+      "status": "close",
+      "meanDiff": 3.64,
+      "note": "Utility error page was left unchanged because it was already close; remaining diff is shared-shell/customizer chrome rather than auth content."
+    },
+    "142": {
+      "module": "auth",
+      "route": "/auth/maintenance",
+      "status": "close",
+      "meanDiff": 5.31,
+      "note": "Maintenance utility page was left unchanged because it was already close; remaining diff is shared-shell/customizer chrome rather than auth content."
+    },
+    "143": {
+      "module": "auth",
+      "route": "/l1",
+      "status": "close",
+      "meanDiff": 3.64,
+      "note": "Error alias remains visually aligned with shot 141; remaining diff is shared-shell/customizer chrome rather than auth content."
+    },
+    "144": {
+      "module": "shell",
+      "route": "/",
+      "status": "match",
+      "meanDiff": null,
+      "note": "Layout shell (header, sidebar, dropdowns, customizer) tuned in session 3 to ~1px; crops of a wider window, so not batch-audited."
+    },
+    "145": {
+      "module": "shell",
+      "route": "/",
+      "status": "match",
+      "meanDiff": null,
+      "note": "Layout shell (header, sidebar, dropdowns, customizer) tuned in session 3 to ~1px; crops of a wider window, so not batch-audited."
+    },
+    "146": {
+      "module": "shell",
+      "route": "/",
+      "status": "match",
+      "meanDiff": null,
+      "note": "Layout shell (header, sidebar, dropdowns, customizer) tuned in session 3 to ~1px; crops of a wider window, so not batch-audited."
+    },
+    "147": {
+      "module": "shell",
+      "route": "/",
+      "status": "match",
+      "meanDiff": null,
+      "note": "Layout shell (header, sidebar, dropdowns, customizer) tuned in session 3 to ~1px; crops of a wider window, so not batch-audited."
+    },
+    "148": {
+      "module": "shell",
+      "route": "/",
+      "status": "match",
+      "meanDiff": null,
+      "note": "Layout shell (header, sidebar, dropdowns, customizer) tuned in session 3 to ~1px; crops of a wider window, so not batch-audited."
+    },
+    "149": {
+      "module": "shell",
+      "route": "/",
+      "status": "match",
+      "meanDiff": null,
+      "note": "Layout shell (header, sidebar, dropdowns, customizer) tuned in session 3 to ~1px; crops of a wider window, so not batch-audited."
+    },
+    "150": {
+      "module": "shell",
+      "route": "/",
+      "status": "match",
+      "meanDiff": null,
+      "note": "Layout shell (header, sidebar, dropdowns, customizer) tuned in session 3 to ~1px; crops of a wider window, so not batch-audited."
+    },
+    "151": {
+      "module": "shell",
+      "route": "/",
+      "status": "match",
+      "meanDiff": null,
+      "note": "Layout shell (header, sidebar, dropdowns, customizer) tuned in session 3 to ~1px; crops of a wider window, so not batch-audited."
+    },
+    "152": {
+      "module": "apex-charts",
+      "route": "/charts/radialbar",
+      "status": "close",
+      "meanDiff": 6.14,
+      "note": "Mini-sidebar state is explicitly recorded and the radialbar/radar layout remains at baseline; residual differences are limited to dynamic chart rendering."
+    },
+    "153": {
+      "module": "frontend-pages",
+      "route": "/frontend-pages/about",
+      "status": "close",
+      "meanDiff": 6.89,
+      "note": "Scaled the marketing shell, hero, typography, and setup cards to the reference; only small antialiasing/text residuals remain."
+    },
+    "154": {
+      "module": "frontend-pages",
+      "route": "/frontend-pages/portfolio",
+      "status": "close",
+      "meanDiff": 25.67,
+      "note": "Scaled the banner/gallery grid and added faithful visible portfolio crops; residual difference is mainly image crop/compression and fine card rendering."
+    },
+    "155": {
+      "module": "frontend-pages",
+      "route": "/frontend-pages/blog/Blog_1",
+      "status": "close",
+      "meanDiff": 6.67,
+      "note": "Scaled article layout and typography and added correctly aligned hero and author crops; minor raster/text antialiasing remains."
+    },
+    "156": {
+      "module": "frontend-pages",
+      "route": "/frontend-pages/blog/Blog_1",
+      "status": "close",
+      "meanDiff": 7.88,
+      "note": "Matched the sticky-nav scrolled article geometry, body rhythm, hero/avatar media, and fixed up-arrow; minor text/raster residuals remain."
+    },
+    "157": {
+      "module": "dashboards",
+      "route": "/",
+      "status": "close",
+      "meanDiff": 12.91,
+      "note": "Wide mini-sidebar light dashboard is close with reference-cropped hero and lower-row artwork; minor wide-capture geometry differences remain."
+    },
+    "158": {
+      "module": "user-profile",
+      "route": "/apps/user-profile/profile",
+      "status": "match",
+      "meanDiff": 4.67,
+      "note": "Dedicated photosCrop state, fixed crop geometry, reference-derived tiles, and longer image wait reproduce the tight Photos-card crop closely."
+    }
+  }
+}

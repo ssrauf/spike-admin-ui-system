@@ -1,0 +1,11 @@
+{
+  "077": {
+    "click": ["button[aria-label=\"Expand Supreme fresh tomato available\"]"]
+  },
+  "079": {
+    "click": ["[data-dense-label]"]
+  },
+  "083": {
+    "click": ["[data-dense-label]"]
+  }
+}

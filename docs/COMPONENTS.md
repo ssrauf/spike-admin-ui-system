@@ -1,0 +1,181 @@
+# Components Guide
+
+How to build screens with this system. Every page in `src/modules/` is assembled from the same small set of
+**shared building blocks**, plus module-specific components that follow the same patterns. For a list of every
+component file with its purpose, see [COMPONENT_INDEX.md](./COMPONENT_INDEX.md) (generated).
+
+| Import from | What |
+|---|---|
+| `@/components/shared` | `PageContainer`, `Breadcrumb`, `DashboardCard`, `ParentCard`, `ChildCard`, `BlankCard` |
+| `@/components/shared/ImageSlot` | `ImageSlot`: every image (avatar, banner, illustration, product photo) |
+| `@/components/shared/Scrollbar` | `Scrollbar`: thin overlay scrollbar (SimpleBar) |
+| `@/components/forms/theme-elements` | `CustomFormLabel`, `CustomTextField`, `CustomSelect`, `CustomCheckbox`, `CustomRadio`, `CustomSwitch` |
+| `@/icons` | `SolarIcon`, every Tabler `Icon*`, `SpikeLogoMark` (see [../icons/README.md](../icons/README.md)) |
+| `@mui/material` | Everything else; already themed globally by `createAppTheme.ts` |
+
+---
+
+## 1. Page skeleton
+
+Every admin page follows the same structure: `PageContainer` → `Breadcrumb` → a `Grid` of cards.
+
+```tsx
+import { Grid } from '@mui/material';
+import { PageContainer, Breadcrumb, ParentCard } from '@/components/shared';
+
+const BasicTablePage = () => (
+  <PageContainer title="Basic Table" description="Basic table examples">
+    <Breadcrumb title="Basic Table" items={[{ title: 'Home', to: '/' }, { title: 'Basic Table' }]} />
+    <Grid container spacing={3}>
+      <Grid size={12}>
+        <ParentCard title="Basic Table">{/* … */}</ParentCard>
+      </Grid>
+    </Grid>
+  </PageContainer>
+);
+export default BasicTablePage;
+```
+
+Card grids use `spacing={3}` (24 px gutters), as in the reference.
+
+## 2. Shared building blocks
+
+### `PageContainer`
+
+| Prop | Type | Notes |
+|---|---|---|
+| `title` | `string` | Sets `document.title` to "*title* \| Spike Admin UI System" |
+| `description` | `string` | Sets `<meta name="description">` |
+| `children` | `ReactNode` | Page content |
+
+### `Breadcrumb` (screenshot 152)
+
+White card at the top of most pages: about 84 px tall, page title (20 px / 600) on the left, "Home • Page" trail
+on the right, 30 px bottom margin.
+
+| Prop | Type | Notes |
+|---|---|---|
+| `title` | `string` | Left-hand title |
+| `items` | `{ title: string; to?: string }[]` | Trail; items with `to` are links. Separator is a 4 px dot |
+| `children` | `ReactNode` | Optional element at the far right (illustration, buttons) |
+
+### `DashboardCard`
+
+KPI and dashboard card: 30 px padding, `h5` title, muted `subtitle2` subtitle, optional top-right action.
+
+| Prop | Type | Notes |
+|---|---|---|
+| `title`, `subtitle` | `ReactNode` | Header |
+| `action` | `ReactNode` | Top-right (value, chip, select, dots menu) |
+| `middleContent` | `ReactNode` | Between header and body (for example tabs) |
+| `footer` | `ReactNode` | Below the content, outside the padding |
+| `sx`, `contentSx` | `SxProps` | Card and content overrides |
+
+```tsx
+<DashboardCard title="Revenue Forecast" subtitle="Overview of Profit" action={<Select size="small" … />}>
+  <Chart options={…} series={…} type="bar" height={300} />
+</DashboardCard>
+```
+
+### `ParentCard` (screenshot 152)
+
+Demo/section card used by the UI, form, table and chart pages: header row (18 px / 600 title, 16 × 24 px
+padding, at least 56 px tall), a divider, and a 24 px content area.
+
+| Prop | Type | Notes |
+|---|---|---|
+| `title` | `ReactNode` | Header title |
+| `action` | `ReactNode` | Right side of the header |
+| `footer` | `ReactNode` | Optional footer with its own divider |
+| `children` | `ReactNode` | Content |
+| `sx`, `contentSx` | `SxProps` | Overrides |
+
+### `ChildCard` and `BlankCard`
+
+`ChildCard` is a bordered inner card for grids inside a `ParentCard` (optional `title` and `action`).
+`BlankCard` is a card without padding, for tables, media and galleries.
+
+### `ImageSlot`
+
+Every image goes through `ImageSlot` so that each one has a documented specification
+([IMAGE_SPECIFICATIONS.md](./IMAGE_SPECIFICATIONS.md)).
+
+```tsx
+<ImageSlot id="dashboards.welcome.character" />
+<ImageSlot id="shell.user.avatar" width={40} height={40} shape="circle" compact />
+```
+
+| Prop | Type | Default | Notes |
+|---|---|---|---|
+| `id` | `string` | — | Spec id from the registry (`<module>.<area>.<name>`) |
+| `width`, `height` | `number \| string` | spec `displaySize` | Override the display size |
+| `shape` | `'rect' \| 'rounded' \| 'circle'` | `'rounded'` | Crop |
+| `src` | `string` | spec `src` | Override the URL (for example API data) |
+| `fit` | `object-fit` | `'cover'` | |
+| `alt` | `string` | spec `alt` | |
+| `compact` | `boolean` | `false` | Hide the placeholder label in tiny slots |
+
+Without a file, `ImageSlot` draws a themed placeholder at the exact display size. When Settings → Image Specs is
+on, the placeholder prints the slot id and export size, and hovering shows the full specification. A broken
+URL falls back to the placeholder.
+
+**Add a new image slot:** declare an `ImageSpec` in `src/modules/<module>/images.ts` (see the type in
+`src/assets/imageSpec.types.ts`), render `<ImageSlot id="…" />`, then run `npm run docs:images`.
+
+### `Scrollbar`
+
+`<Scrollbar sx={{ height: 400 }}>…</Scrollbar>` gives a thin overlay scrollbar (SimpleBar) that appears on hover,
+as in the sidebar, dropdown lists and chat panes. On touch devices it falls back to native scrolling.
+
+### Form theme elements
+
+| Component | Look |
+|---|---|
+| `CustomFormLabel` | 14 px / 600 label placed **above** the field (20 px top, 6 px bottom margin) |
+| `CustomTextField` | Outlined `TextField` with muted placeholder and themed border |
+| `CustomSelect` | Outlined `Select` matching the text fields |
+| `CustomCheckbox`, `CustomRadio` | Ripple-free, primary by default, accept `color` |
+| `CustomSwitch` | Ripple-free iOS-style switch |
+
+```tsx
+<CustomFormLabel htmlFor="email">Email</CustomFormLabel>
+<CustomTextField id="email" placeholder="john.deo@gmail.com" fullWidth />
+```
+
+## 3. Recurring patterns
+
+These patterns appear on many screens. Copy them rather than inventing new styles.
+
+| Pattern | Recipe |
+|---|---|
+| **Tinted icon box** | 45–48 px square, radius 8–12 px, `bgcolor: '<color>.light'`, `color: '<color>.main'`, Solar `*-line-duotone` icon at 24 px |
+| **Status chip** | `<Chip size="small" label="Paid" sx={{ bgcolor: 'success.light', color: 'success.main' }} />` (also warning, error, info, primary) |
+| **Trend badge** | Small round tinted icon (`IconArrowUpRight` / `IconArrowDownRight`) plus "+9%" in `success.main` or `error.main` |
+| **Avatar stack** | `AvatarGroup` with 30–40 px avatars from `ImageSlot`, `max={4}` |
+| **Dots menu** | `IconButton` with `IconDotsVertical` (18 px) opening a `Menu` |
+| **Card header with select** | `DashboardCard` with `action={<Select size="small" value="March 2025" />}` |
+| **Data table** | `Table` inside `BlankCard` or `ParentCard`; header 15 px / 600, rows 14 px, `divider` row borders, avatar plus two-line cell for people |
+| **Progress row** | Label and value above a 5 px `LinearProgress` in a status colour |
+
+Colours always come from theme keys (`'primary.main'`, `'success.light'`, `'text.secondary'`, `'divider'`), never
+hex values, so every pattern follows the active preset, dark mode and RTL.
+
+## 4. Charts, tables and other libraries
+
+| Need | Library | Notes |
+|---|---|---|
+| Dashboard and Apex chart pages | `react-apexcharts` | Read colours from `useTheme()` (`theme.palette.primary.main`); set `chart.fontFamily: 'inherit'`, `toolbar.show: false` |
+| MUI chart pages | `@mui/x-charts` | Themed automatically |
+| Tree views | `@mui/x-tree-view` | |
+| Date and time pickers | `@mui/x-date-pickers` (Day.js adapter) | |
+| React tables (sorting, filtering, pagination, drag and drop) | `@tanstack/react-table`, `@dnd-kit/*` | |
+| Calendar | `react-big-calendar` | |
+| Rich text | `@tiptap/react` + `@tiptap/starter-kit` | |
+| World maps | `jsvectormap` | |
+| Form validation | `formik` + `yup` | |
+
+## 5. Module components
+
+Each module keeps its own components under `src/modules/<module>/components/`, its demo data in `data/`, its
+image specs in `images.ts` and its page files in `pages/`. The module's `README.md` lists every component with
+the screenshot it reproduces. The full folder contract is in [CONVENTIONS.md](./CONVENTIONS.md).

@@ -1,0 +1,16 @@
+{
+  "019": {
+    "click": ["role=tab[name='Notifications']"],
+    "scroll": "auto"
+  },
+  "020": {
+    "click": ["role=tab[name='Bills']"],
+    "scroll": "auto"
+  },
+  "021": {
+    "click": ["role=tab[name='Security']"]
+  },
+  "047": {
+    "scroll": "auto"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "025": { "scroll": "auto" },
+  "028": { "scroll": "auto" },
+  "029": { "scroll": 600 },
+  "158": {
+    "path": "/apps/user-profile/profile?photosCrop=1",
+    "wait": 2000
+  }
+}

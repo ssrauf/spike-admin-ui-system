@@ -1,0 +1,18 @@
+/**
+ * SocialPost — share composer and two visible profile feed posts.
+ * -----------------------------------------------------------------------------
+ * Reference: 024, 025, 029. [measured] composer 198px tall; feed media has
+ * 28px corners. Customise: change copy/counts here or move the data to a file.
+ */
+import { useState } from 'react';
+import { Box, Button, Card, Divider, Stack, TextField, Typography } from '@mui/material';
+import { IconArticle, IconMessageCircle, IconPhoto, IconShare3, IconThumbUp } from '@/icons';
+import ImageSlot from '@/components/shared/ImageSlot';
+
+export const ShareComposer = () => { const [text, setText] = useState(''); return <Card sx={{ mb: 2.5 }}><Box sx={{ p: 3 }}><TextField fullWidth multiline minRows={3} value={text} onChange={(event) => setText(event.target.value)} placeholder="Share your thoughts" sx={{ '& .MuiOutlinedInput-root': { borderRadius: 2 }, '& textarea': { fontSize: '0.8125rem' } }} /><Stack direction="row" alignItems="center" justifyContent="space-between" sx={{ mt: 1.25 }}><Stack direction="row" spacing={3}><Stack direction="row" alignItems="center" spacing={1}><Box sx={{ width: 24, height: 24, borderRadius: '50%', bgcolor: 'primary.main', color: 'common.white', display: 'grid', placeItems: 'center' }}><IconPhoto size={14} /></Box><Typography variant="body2">Photo / Video</Typography></Stack><Stack direction="row" alignItems="center" spacing={1}><Box sx={{ width: 24, height: 24, borderRadius: '50%', bgcolor: 'grey.400', color: 'common.white', display: 'grid', placeItems: 'center' }}><IconArticle size={14} /></Box><Typography variant="body2">Article</Typography></Stack></Stack><Button variant="contained" size="small" sx={{ borderRadius: 5, minWidth: 52 }}>Post</Button></Stack></Box></Card>; };
+
+const SocialPost = ({ second = false }: { second?: boolean }) => <Card sx={{ mb: 2.5 }}><Box sx={{ p: 2.5 }}><Stack direction="row" alignItems="center" spacing={1.25}><ImageSlot id={second ? 'user-profile.photo-3' : 'user-profile.photo-1'} width={32} height={32} shape="circle" compact /><Typography sx={{ fontSize: '0.875rem', fontWeight: 600 }}>{second ? 'Deran Mac' : 'Macky Dawn'}</Typography><Typography variant="caption" color="text.secondary">· {second ? '8 min ago' : '15 min ago'}</Typography></Stack><Typography sx={{ mt: 1.75, fontSize: '0.8125rem', lineHeight: 1.5 }}>{second ? 'Kangim fum liht gu bicuwin laisdu zinartut dofusadi igupilo har seduk afehij ronku joc tuakevi ojwu. Woepu ci utivurnu la vige nomp l ababa pucave ruwuwur hofapja hev ov sice.' : 'Owit zdeb tih gakin litwa te keb bitku uho ib jifemap imuhucur le wek fuh ku cumsej aho. Rabmaz ce pifdogot juwtoduw omcauza zohbrivev keso kowa ogrot fomedcag serieri letojd palwom merjebusa ahna.'}</Typography>{!second && <ImageSlot id="user-profile.post-media" width="100%" height={293} shape="rounded" sx={{ mt: 1.5, borderRadius: 3 }} />}{second && <Divider sx={{ mt: 1.75, mb: 1.25 }} />}<Stack direction="row" spacing={1.5} alignItems="center" sx={{ mt: second ? 0 : 1.25 }}><Action icon={<IconThumbUp size={15} />} label={second ? '55' : '67'} color="primary.main" /><Action icon={<IconMessageCircle size={15} />} label={second ? '0' : '2'} color={second ? 'info.main' : 'grey.500'} /><Box sx={{ flex: 1 }} /><IconShare3 size={16} color="currentColor" /></Stack></Box></Card>;
+
+const Action = ({ icon, label, color }: { icon: React.ReactNode; label: string; color: string }) => <Stack direction="row" alignItems="center" spacing={0.75}><Box sx={{ width: 24, height: 24, borderRadius: '50%', bgcolor: color, color: 'common.white', display: 'grid', placeItems: 'center' }}>{icon}</Box><Typography variant="caption">{label}</Typography></Stack>;
+
+export default SocialPost;

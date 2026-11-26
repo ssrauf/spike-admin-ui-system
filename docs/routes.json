@@ -1,0 +1,1149 @@
+{
+  "generatedBy": "scripts/generate-index-docs.mjs",
+  "routes": [
+    {
+      "path": "/",
+      "title": "Dashboard",
+      "layout": "full",
+      "module": "dashboards",
+      "page": "src/modules/dashboards/pages/DashboardPage.tsx",
+      "sidebar": "Home › Dashboard 1",
+      "screenshots": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "005",
+        "006",
+        "007",
+        "008",
+        "009",
+        "157"
+      ]
+    },
+    {
+      "path": "/apps/invoice/list",
+      "title": "Invoice List",
+      "layout": "full",
+      "module": "invoice",
+      "page": "src/modules/invoice/pages/InvoiceListPage.tsx",
+      "sidebar": "Apps › Invoice › List",
+      "screenshots": [
+        "012",
+        "042"
+      ]
+    },
+    {
+      "path": "/apps/invoice/detail/:id",
+      "title": "Invoice Detail",
+      "layout": "full",
+      "module": "invoice",
+      "page": "src/modules/invoice/pages/InvoiceDetailPage.tsx",
+      "sidebar": "Apps › Invoice › Details",
+      "screenshots": [
+        "013",
+        "043"
+      ]
+    },
+    {
+      "path": "/apps/invoice/create",
+      "title": "Create Invoice",
+      "layout": "full",
+      "module": "invoice",
+      "page": "src/modules/invoice/pages/InvoiceCreatePage.tsx",
+      "sidebar": "Apps › Invoice › Create",
+      "screenshots": [
+        "014",
+        "044"
+      ]
+    },
+    {
+      "path": "/apps/invoice/edit/:id",
+      "title": "Edit Invoice",
+      "layout": "full",
+      "module": "invoice",
+      "page": "src/modules/invoice/pages/InvoiceEditPage.tsx",
+      "sidebar": "Apps › Invoice › Edit",
+      "screenshots": [
+        "015"
+      ]
+    },
+    {
+      "path": "/theme-pages/casl",
+      "title": "Rollbase Access",
+      "layout": "full",
+      "module": "invoice",
+      "page": "src/modules/invoice/pages/RollbaseAccessPage.tsx",
+      "sidebar": "Pages › Roll Base Access",
+      "screenshots": [
+        "016",
+        "045"
+      ]
+    },
+    {
+      "path": "/theme-pages/pricing",
+      "title": "Pricing",
+      "layout": "full",
+      "module": "account-pricing-faq",
+      "page": "src/modules/account-pricing-faq/pages/PricingPage.tsx",
+      "sidebar": "Pages › Pricing",
+      "screenshots": [
+        "017"
+      ]
+    },
+    {
+      "path": "/theme-pages/account-settings",
+      "title": "Account Setting",
+      "layout": "full",
+      "module": "account-pricing-faq",
+      "page": "src/modules/account-pricing-faq/pages/AccountSettingsPage.tsx",
+      "sidebar": "Pages › Account Setting",
+      "screenshots": [
+        "018",
+        "019",
+        "020",
+        "021",
+        "046",
+        "047"
+      ]
+    },
+    {
+      "path": "/theme-pages/faq",
+      "title": "FAQ",
+      "layout": "full",
+      "module": "account-pricing-faq",
+      "page": "src/modules/account-pricing-faq/pages/FaqPage.tsx",
+      "sidebar": "Pages › FAQ",
+      "screenshots": [
+        "022"
+      ]
+    },
+    {
+      "path": "/apps/chats",
+      "title": "Chats",
+      "layout": "full",
+      "module": "user-profile",
+      "page": "src/modules/user-profile/pages/ChatsPage.tsx",
+      "sidebar": "Apps › Chats",
+      "screenshots": [
+        "023"
+      ]
+    },
+    {
+      "path": "/apps/user-profile/profile",
+      "title": "Profile",
+      "layout": "full",
+      "module": "user-profile",
+      "page": "src/modules/user-profile/pages/ProfilePage.tsx",
+      "sidebar": "Apps › Users › Profile",
+      "screenshots": [
+        "024",
+        "025",
+        "029",
+        "158"
+      ]
+    },
+    {
+      "path": "/apps/user-profile/followers",
+      "title": "Followers",
+      "layout": "full",
+      "module": "user-profile",
+      "page": "src/modules/user-profile/pages/FollowersPage.tsx",
+      "sidebar": "Apps › Users › Followers",
+      "screenshots": [
+        "026"
+      ]
+    },
+    {
+      "path": "/apps/user-profile/friends",
+      "title": "Friends",
+      "layout": "full",
+      "module": "user-profile",
+      "page": "src/modules/user-profile/pages/FriendsPage.tsx",
+      "sidebar": "Apps › Users › Friends",
+      "screenshots": []
+    },
+    {
+      "path": "/apps/user-profile/gallery",
+      "title": "Gallery",
+      "layout": "full",
+      "module": "user-profile",
+      "page": "src/modules/user-profile/pages/GalleryPage.tsx",
+      "sidebar": "Apps › Users › Gallery",
+      "screenshots": [
+        "027",
+        "028"
+      ]
+    },
+    {
+      "path": "/apps/user-profile2/profile",
+      "title": "Profile",
+      "layout": "full",
+      "module": "user-profile-v2",
+      "page": "src/modules/user-profile-v2/pages/ProfilePage.tsx",
+      "sidebar": "",
+      "screenshots": [
+        "030",
+        "031",
+        "032",
+        "033"
+      ]
+    },
+    {
+      "path": "/apps/user-profile2/teams",
+      "title": "Teams",
+      "layout": "full",
+      "module": "user-profile-v2",
+      "page": "src/modules/user-profile-v2/pages/TeamsPage.tsx",
+      "sidebar": "",
+      "screenshots": [
+        "034"
+      ]
+    },
+    {
+      "path": "/apps/user-profile2/projects",
+      "title": "Projects",
+      "layout": "full",
+      "module": "user-profile-v2",
+      "page": "src/modules/user-profile-v2/pages/ProjectsPage.tsx",
+      "sidebar": "",
+      "screenshots": [
+        "035"
+      ]
+    },
+    {
+      "path": "/apps/user-profile2/connections",
+      "title": "Connections",
+      "layout": "full",
+      "module": "user-profile-v2",
+      "page": "src/modules/user-profile-v2/pages/ConnectionsPage.tsx",
+      "sidebar": "",
+      "screenshots": [
+        "036"
+      ]
+    },
+    {
+      "path": "/apps/notes",
+      "title": "Note app",
+      "layout": "full",
+      "module": "notes-calendar",
+      "page": "src/modules/notes-calendar/pages/NotesPage.tsx",
+      "sidebar": "Apps › Notes",
+      "screenshots": [
+        "037"
+      ]
+    },
+    {
+      "path": "/apps/calendar",
+      "title": "Calendar",
+      "layout": "full",
+      "module": "notes-calendar",
+      "page": "src/modules/notes-calendar/pages/CalendarPage.tsx",
+      "sidebar": "Apps › Calendar",
+      "screenshots": [
+        "038",
+        "039",
+        "040",
+        "041"
+      ]
+    },
+    {
+      "path": "/widgets/cards",
+      "title": "Cards",
+      "layout": "full",
+      "module": "widgets",
+      "page": "src/modules/widgets/pages/CardsPage.tsx",
+      "sidebar": "Pages › Widgets › Cards",
+      "screenshots": [
+        "048",
+        "049",
+        "050",
+        "051"
+      ]
+    },
+    {
+      "path": "/widgets/banners",
+      "title": "Banner",
+      "layout": "full",
+      "module": "widgets",
+      "page": "src/modules/widgets/pages/BannersPage.tsx",
+      "sidebar": "Pages › Widgets › Banners",
+      "screenshots": [
+        "052",
+        "053"
+      ]
+    },
+    {
+      "path": "/widgets/charts",
+      "title": "Charts",
+      "layout": "full",
+      "module": "widgets",
+      "page": "src/modules/widgets/pages/ChartsPage.tsx",
+      "sidebar": "Pages › Widgets › Charts",
+      "screenshots": [
+        "054",
+        "055"
+      ]
+    },
+    {
+      "path": "/forms/form-elements/autocomplete",
+      "title": "AutoComplete",
+      "layout": "full",
+      "module": "form-elements",
+      "page": "src/modules/form-elements/pages/AutocompletePage.tsx",
+      "sidebar": "Forms › Form Elements › Autocomplete",
+      "screenshots": [
+        "056"
+      ]
+    },
+    {
+      "path": "/forms/form-elements/button",
+      "title": "Button",
+      "layout": "full",
+      "module": "form-elements",
+      "page": "src/modules/form-elements/pages/ButtonPage.tsx",
+      "sidebar": "Forms › Form Elements › Button",
+      "screenshots": [
+        "057",
+        "058"
+      ]
+    },
+    {
+      "path": "/forms/form-elements/checkbox",
+      "title": "Checkbox",
+      "layout": "full",
+      "module": "form-elements",
+      "page": "src/modules/form-elements/pages/CheckboxPage.tsx",
+      "sidebar": "Forms › Form Elements › Checkbox",
+      "screenshots": [
+        "059"
+      ]
+    },
+    {
+      "path": "/forms/form-elements/radio",
+      "title": "Radio",
+      "layout": "full",
+      "module": "form-elements",
+      "page": "src/modules/form-elements/pages/RadioPage.tsx",
+      "sidebar": "Forms › Form Elements › Radio",
+      "screenshots": [
+        "060"
+      ]
+    },
+    {
+      "path": "/forms/form-elements/date-time",
+      "title": "Date Time",
+      "layout": "full",
+      "module": "form-elements",
+      "page": "src/modules/form-elements/pages/DateTimePage.tsx",
+      "sidebar": "Forms › Form Elements › Date Time",
+      "screenshots": [
+        "061"
+      ]
+    },
+    {
+      "path": "/forms/form-elements/slider",
+      "title": "Slider",
+      "layout": "full",
+      "module": "form-elements",
+      "page": "src/modules/form-elements/pages/SliderPage.tsx",
+      "sidebar": "Forms › Form Elements › Slider",
+      "screenshots": [
+        "062"
+      ]
+    },
+    {
+      "path": "/forms/form-elements/switch",
+      "title": "Switch",
+      "layout": "full",
+      "module": "form-elements",
+      "page": "src/modules/form-elements/pages/SwitchPage.tsx",
+      "sidebar": "Forms › Form Elements › Switch",
+      "screenshots": [
+        "063"
+      ]
+    },
+    {
+      "path": "/forms/form-layout",
+      "title": "Form Layout",
+      "layout": "full",
+      "module": "form-layouts",
+      "page": "src/modules/form-layouts/pages/FormLayoutPage.tsx",
+      "sidebar": "Forms › Form Layout",
+      "screenshots": [
+        "064",
+        "065",
+        "066",
+        "067",
+        "068"
+      ]
+    },
+    {
+      "path": "/forms/form-vertical",
+      "title": "Vertical Form",
+      "layout": "full",
+      "module": "form-layouts",
+      "page": "src/modules/form-layouts/pages/FormVerticalPage.tsx",
+      "sidebar": "Forms › Form Vertical",
+      "screenshots": [
+        "069"
+      ]
+    },
+    {
+      "path": "/forms/form-wizard",
+      "title": "Form Wizard",
+      "layout": "full",
+      "module": "form-layouts",
+      "page": "src/modules/form-layouts/pages/FormWizardPage.tsx",
+      "sidebar": "Forms › Form Wizard",
+      "screenshots": [
+        "070"
+      ]
+    },
+    {
+      "path": "/forms/form-validation",
+      "title": "Form Validation",
+      "layout": "full",
+      "module": "form-layouts",
+      "page": "src/modules/form-layouts/pages/FormValidationPage.tsx",
+      "sidebar": "Forms › Form Validation",
+      "screenshots": [
+        "071"
+      ]
+    },
+    {
+      "path": "/forms/form-tiptap",
+      "title": "Tiptap Editor",
+      "layout": "full",
+      "module": "form-layouts",
+      "page": "src/modules/form-layouts/pages/TiptapEditorPage.tsx",
+      "sidebar": "Forms › Tiptap Editor",
+      "screenshots": [
+        "072"
+      ]
+    },
+    {
+      "path": "/tables/basic",
+      "title": "Basic Table",
+      "layout": "full",
+      "module": "tables",
+      "page": "src/modules/tables/pages/BasicPage.tsx",
+      "sidebar": "Tables › Basic",
+      "screenshots": [
+        "073",
+        "074",
+        "075"
+      ]
+    },
+    {
+      "path": "/tables/collapsible",
+      "title": "Collapsible Table",
+      "layout": "full",
+      "module": "tables",
+      "page": "src/modules/tables/pages/CollapsiblePage.tsx",
+      "sidebar": "Tables › Collapsible",
+      "screenshots": [
+        "076",
+        "077"
+      ]
+    },
+    {
+      "path": "/tables/enhanced",
+      "title": "Enhanced Table",
+      "layout": "full",
+      "module": "tables",
+      "page": "src/modules/tables/pages/EnhancedPage.tsx",
+      "sidebar": "Tables › Enhanced",
+      "screenshots": [
+        "078",
+        "079"
+      ]
+    },
+    {
+      "path": "/tables/fixed-header",
+      "title": "Fixed Header Table",
+      "layout": "full",
+      "module": "tables",
+      "page": "src/modules/tables/pages/FixedHeaderPage.tsx",
+      "sidebar": "Tables › Fixed Header",
+      "screenshots": [
+        "080"
+      ]
+    },
+    {
+      "path": "/tables/pagination",
+      "title": "Pagination Table",
+      "layout": "full",
+      "module": "tables",
+      "page": "src/modules/tables/pages/PaginationPage.tsx",
+      "sidebar": "Tables › Pagination",
+      "screenshots": [
+        "081"
+      ]
+    },
+    {
+      "path": "/tables/search",
+      "title": "Search Table",
+      "layout": "full",
+      "module": "tables",
+      "page": "src/modules/tables/pages/SearchPage.tsx",
+      "sidebar": "Tables › Search",
+      "screenshots": [
+        "082",
+        "083"
+      ]
+    },
+    {
+      "path": "/react-tables/dense",
+      "title": "Dense Table",
+      "layout": "full",
+      "module": "react-tables",
+      "page": "src/modules/react-tables/pages/DensePage.tsx",
+      "sidebar": "Tables › React Table › Dense",
+      "screenshots": [
+        "084"
+      ]
+    },
+    {
+      "path": "/react-tables/filter",
+      "title": "Filter Table",
+      "layout": "full",
+      "module": "react-tables",
+      "page": "src/modules/react-tables/pages/FilterPage.tsx",
+      "sidebar": "Tables › React Table › Filter",
+      "screenshots": [
+        "085",
+        "086"
+      ]
+    },
+    {
+      "path": "/react-tables/row-selection",
+      "title": "Row Selection Table",
+      "layout": "full",
+      "module": "react-tables",
+      "page": "src/modules/react-tables/pages/RowSelectionPage.tsx",
+      "sidebar": "Tables › React Table › Row Selection",
+      "screenshots": [
+        "087"
+      ]
+    },
+    {
+      "path": "/react-tables/pagination",
+      "title": "Pagination Table",
+      "layout": "full",
+      "module": "react-tables",
+      "page": "src/modules/react-tables/pages/PaginationPage.tsx",
+      "sidebar": "Tables › React Table › Pagination",
+      "screenshots": [
+        "088"
+      ]
+    },
+    {
+      "path": "/react-tables/sorting",
+      "title": "Sorting Table",
+      "layout": "full",
+      "module": "react-tables",
+      "page": "src/modules/react-tables/pages/SortingPage.tsx",
+      "sidebar": "Tables › React Table › Sorting",
+      "screenshots": [
+        "089"
+      ]
+    },
+    {
+      "path": "/react-tables/column-visibility",
+      "title": "Column Visibility Table",
+      "layout": "full",
+      "module": "react-tables",
+      "page": "src/modules/react-tables/pages/ColumnVisibilityPage.tsx",
+      "sidebar": "Tables › React Table › Column Visibility",
+      "screenshots": [
+        "090"
+      ]
+    },
+    {
+      "path": "/react-tables/drag-n-drop",
+      "title": "Drag & Drop Table",
+      "layout": "full",
+      "module": "react-tables",
+      "page": "src/modules/react-tables/pages/DragDropPage.tsx",
+      "sidebar": "",
+      "screenshots": [
+        "091"
+      ]
+    },
+    {
+      "path": "/react-tables/editable",
+      "title": "Editable Table",
+      "layout": "full",
+      "module": "react-tables",
+      "page": "src/modules/react-tables/pages/EditablePage.tsx",
+      "sidebar": "Tables › React Table › Editable",
+      "screenshots": [
+        "092"
+      ]
+    },
+    {
+      "path": "/react-tables/empty",
+      "title": "Empty Table",
+      "layout": "full",
+      "module": "react-tables",
+      "page": "src/modules/react-tables/pages/EmptyPage.tsx",
+      "sidebar": "Tables › React Table › Empty",
+      "screenshots": [
+        "093"
+      ]
+    },
+    {
+      "path": "/react-tables/expanding",
+      "title": "Expanding Table",
+      "layout": "full",
+      "module": "react-tables",
+      "page": "src/modules/react-tables/pages/ExpandingPage.tsx",
+      "sidebar": "Tables › React Table › Expanding",
+      "screenshots": [
+        "094"
+      ]
+    },
+    {
+      "path": "/react-tables/sticky",
+      "title": "Sticky Table",
+      "layout": "full",
+      "module": "react-tables",
+      "page": "src/modules/react-tables/pages/StickyPage.tsx",
+      "sidebar": "Tables › React Table › Sticky",
+      "screenshots": [
+        "095"
+      ]
+    },
+    {
+      "path": "/muicharts/piecharts",
+      "title": "PieCharts",
+      "layout": "full",
+      "module": "mui-charts",
+      "page": "src/modules/mui-charts/pages/PieChartsPage.tsx",
+      "sidebar": "Mui Charts › Pie Charts",
+      "screenshots": [
+        "010",
+        "011",
+        "101"
+      ]
+    },
+    {
+      "path": "/muicharts/barcharts",
+      "title": "Bar Chart",
+      "layout": "full",
+      "module": "mui-charts",
+      "page": "src/modules/mui-charts/pages/BarChartsPage.tsx",
+      "sidebar": "Mui Charts › Bar Charts",
+      "screenshots": [
+        "096"
+      ]
+    },
+    {
+      "path": "/muicharts/linecharts/line",
+      "title": "Mui Line Chart",
+      "layout": "full",
+      "module": "mui-charts",
+      "page": "src/modules/mui-charts/pages/LineChartsPage.tsx",
+      "sidebar": "Mui Charts › Line Charts › Lines",
+      "screenshots": [
+        "097"
+      ]
+    },
+    {
+      "path": "/muicharts/linecharts/area",
+      "title": "Mui Area Chart",
+      "layout": "full",
+      "module": "mui-charts",
+      "page": "src/modules/mui-charts/pages/AreaChartsPage.tsx",
+      "sidebar": "Mui Charts › Line Charts › Area",
+      "screenshots": [
+        "098",
+        "099",
+        "100"
+      ]
+    },
+    {
+      "path": "/muicharts/scattercharts",
+      "title": "ScatterCharts",
+      "layout": "full",
+      "module": "mui-charts",
+      "page": "src/modules/mui-charts/pages/ScatterChartsPage.tsx",
+      "sidebar": "Mui Charts › Scatter Charts",
+      "screenshots": [
+        "102"
+      ]
+    },
+    {
+      "path": "/muicharts/sparklinecharts",
+      "title": "SparkLineCharts",
+      "layout": "full",
+      "module": "mui-charts",
+      "page": "src/modules/mui-charts/pages/SparklineChartsPage.tsx",
+      "sidebar": "Mui Charts › Sparkline Charts",
+      "screenshots": [
+        "103"
+      ]
+    },
+    {
+      "path": "/muicharts/gaugecharts",
+      "title": "GaugeCharts",
+      "layout": "full",
+      "module": "mui-charts",
+      "page": "src/modules/mui-charts/pages/GaugeChartsPage.tsx",
+      "sidebar": "Mui Charts › Gauge Charts",
+      "screenshots": [
+        "104"
+      ]
+    },
+    {
+      "path": "/mui-trees/simpletree/simpletree-items",
+      "title": "SimpleTreeView",
+      "layout": "full",
+      "module": "mui-trees",
+      "page": "src/modules/mui-trees/pages/SimpleTreeItemsPage.tsx",
+      "sidebar": "Mui Trees › TreeView › Items",
+      "screenshots": [
+        "105"
+      ]
+    },
+    {
+      "path": "/mui-trees/simpletree/simpletree-selection",
+      "title": "SimpleTreeView",
+      "layout": "full",
+      "module": "mui-trees",
+      "page": "src/modules/mui-trees/pages/SimpleTreeSelectionPage.tsx",
+      "sidebar": "Mui Trees › TreeView › Selection",
+      "screenshots": [
+        "106"
+      ]
+    },
+    {
+      "path": "/mui-trees/simpletree/simpletree-expansion",
+      "title": "SimpleTreeView",
+      "layout": "full",
+      "module": "mui-trees",
+      "page": "src/modules/mui-trees/pages/SimpleTreeExpansionPage.tsx",
+      "sidebar": "Mui Trees › TreeView › Expansion",
+      "screenshots": [
+        "107",
+        "108"
+      ]
+    },
+    {
+      "path": "/mui-trees/simpletree/simpletree-customization",
+      "title": "SimpleTreeView",
+      "layout": "full",
+      "module": "mui-trees",
+      "page": "src/modules/mui-trees/pages/SimpleTreeCustomizationPage.tsx",
+      "sidebar": "Mui Trees › TreeView › Customization",
+      "screenshots": [
+        "109"
+      ]
+    },
+    {
+      "path": "/mui-trees/simpletree/simpletree-focus",
+      "title": "SimpleTreeView",
+      "layout": "full",
+      "module": "mui-trees",
+      "page": "src/modules/mui-trees/pages/SimpleTreeFocusPage.tsx",
+      "sidebar": "Mui Trees › TreeView › Focus",
+      "screenshots": [
+        "110"
+      ]
+    },
+    {
+      "path": "/ui-components/alert",
+      "title": "Alert",
+      "layout": "full",
+      "module": "ui-components-a",
+      "page": "src/modules/ui-components-a/pages/AlertPage.tsx",
+      "sidebar": "Ui › Ui Components › Alert",
+      "screenshots": [
+        "111",
+        "112",
+        "113"
+      ]
+    },
+    {
+      "path": "/ui-components/accordion",
+      "title": "Accordion",
+      "layout": "full",
+      "module": "ui-components-a",
+      "page": "src/modules/ui-components-a/pages/AccordionPage.tsx",
+      "sidebar": "Ui › Ui Components › Accordion",
+      "screenshots": [
+        "114"
+      ]
+    },
+    {
+      "path": "/ui-components/avatar",
+      "title": "Avatar",
+      "layout": "full",
+      "module": "ui-components-a",
+      "page": "src/modules/ui-components-a/pages/AvatarPage.tsx",
+      "sidebar": "Ui › Ui Components › Avatar",
+      "screenshots": [
+        "115"
+      ]
+    },
+    {
+      "path": "/ui-components/chip",
+      "title": "Chip",
+      "layout": "full",
+      "module": "ui-components-a",
+      "page": "src/modules/ui-components-a/pages/ChipPage.tsx",
+      "sidebar": "Ui › Ui Components › Chip",
+      "screenshots": [
+        "116",
+        "117"
+      ]
+    },
+    {
+      "path": "/ui-components/dialog",
+      "title": "Dialog",
+      "layout": "full",
+      "module": "ui-components-a",
+      "page": "src/modules/ui-components-a/pages/DialogPage.tsx",
+      "sidebar": "Ui › Ui Components › Dialog",
+      "screenshots": [
+        "118"
+      ]
+    },
+    {
+      "path": "/ui-components/list",
+      "title": "List",
+      "layout": "full",
+      "module": "ui-components-a",
+      "page": "src/modules/ui-components-a/pages/ListPage.tsx",
+      "sidebar": "Ui › Ui Components › List",
+      "screenshots": [
+        "119"
+      ]
+    },
+    {
+      "path": "/ui-components/popover",
+      "title": "Popover",
+      "layout": "full",
+      "module": "ui-components-a",
+      "page": "src/modules/ui-components-a/pages/PopoverPage.tsx",
+      "sidebar": "Ui › Ui Components › Popover",
+      "screenshots": [
+        "120"
+      ]
+    },
+    {
+      "path": "/ui-components/rating",
+      "title": "Rating",
+      "layout": "full",
+      "module": "ui-components-b",
+      "page": "src/modules/ui-components-b/pages/RatingPage.tsx",
+      "sidebar": "Ui › Ui Components › Rating",
+      "screenshots": [
+        "121"
+      ]
+    },
+    {
+      "path": "/ui-components/tabs",
+      "title": "Tabs",
+      "layout": "full",
+      "module": "ui-components-b",
+      "page": "src/modules/ui-components-b/pages/TabsPage.tsx",
+      "sidebar": "Ui › Ui Components › Tabs",
+      "screenshots": [
+        "122",
+        "123"
+      ]
+    },
+    {
+      "path": "/ui-components/tooltip",
+      "title": "Tooltip",
+      "layout": "full",
+      "module": "ui-components-b",
+      "page": "src/modules/ui-components-b/pages/TooltipPage.tsx",
+      "sidebar": "Ui › Ui Components › Tooltip",
+      "screenshots": [
+        "124"
+      ]
+    },
+    {
+      "path": "/ui-components/transfer-list",
+      "title": "Transfer List",
+      "layout": "full",
+      "module": "ui-components-b",
+      "page": "src/modules/ui-components-b/pages/TransferListPage.tsx",
+      "sidebar": "Ui › Ui Components › Transfer List",
+      "screenshots": [
+        "125"
+      ]
+    },
+    {
+      "path": "/ui-components/typography",
+      "title": "Typography",
+      "layout": "full",
+      "module": "ui-components-b",
+      "page": "src/modules/ui-components-b/pages/TypographyPage.tsx",
+      "sidebar": "Ui › Ui Components › Typography",
+      "screenshots": [
+        "126",
+        "127",
+        "128"
+      ]
+    },
+    {
+      "path": "/charts/line",
+      "title": "Line Chart",
+      "layout": "full",
+      "module": "apex-charts",
+      "page": "src/modules/apex-charts/pages/ApexChartsPage.tsx",
+      "sidebar": "Charts › Line",
+      "screenshots": [
+        "129"
+      ]
+    },
+    {
+      "path": "/charts/gradient",
+      "title": "Gradient Chart",
+      "layout": "full",
+      "module": "apex-charts",
+      "page": "src/modules/apex-charts/pages/ApexChartsPage.tsx",
+      "sidebar": "Charts › Gradient",
+      "screenshots": [
+        "130"
+      ]
+    },
+    {
+      "path": "/charts/area",
+      "title": "Area Chart",
+      "layout": "full",
+      "module": "apex-charts",
+      "page": "src/modules/apex-charts/pages/ApexChartsPage.tsx",
+      "sidebar": "Charts › Area",
+      "screenshots": [
+        "131"
+      ]
+    },
+    {
+      "path": "/charts/candlestick",
+      "title": "Candlestick Chart",
+      "layout": "full",
+      "module": "apex-charts",
+      "page": "src/modules/apex-charts/pages/ApexChartsPage.tsx",
+      "sidebar": "Charts › Candlestick",
+      "screenshots": [
+        "132"
+      ]
+    },
+    {
+      "path": "/charts/column",
+      "title": "Column Chart",
+      "layout": "full",
+      "module": "apex-charts",
+      "page": "src/modules/apex-charts/pages/ApexChartsPage.tsx",
+      "sidebar": "Charts › Column",
+      "screenshots": [
+        "133"
+      ]
+    },
+    {
+      "path": "/charts/doughnut",
+      "title": "Doughtnut Chart",
+      "layout": "full",
+      "module": "apex-charts",
+      "page": "src/modules/apex-charts/pages/ApexChartsPage.tsx",
+      "sidebar": "Charts › Doughtnut & Pie",
+      "screenshots": [
+        "134"
+      ]
+    },
+    {
+      "path": "/charts/radialbar",
+      "title": "Radialbar Chart",
+      "layout": "full",
+      "module": "apex-charts",
+      "page": "src/modules/apex-charts/pages/ApexChartsPage.tsx",
+      "sidebar": "Charts › RadialBar & Radar",
+      "screenshots": [
+        "135",
+        "152"
+      ]
+    },
+    {
+      "path": "/auth/auth1/login",
+      "title": "Login Page",
+      "layout": "blank",
+      "module": "auth",
+      "page": "src/modules/auth/pages/LoginAuth1Page.tsx",
+      "sidebar": "Auth › Login › Side Login",
+      "screenshots": [
+        "136"
+      ]
+    },
+    {
+      "path": "/auth/auth2/login",
+      "title": "Login Page",
+      "layout": "blank",
+      "module": "auth",
+      "page": "src/modules/auth/pages/LoginAuth2Page.tsx",
+      "sidebar": "Auth › Login › Boxed Login",
+      "screenshots": [
+        "137"
+      ]
+    },
+    {
+      "path": "/auth/auth1/forgot-password",
+      "title": "Forgot Password Page",
+      "layout": "blank",
+      "module": "auth",
+      "page": "src/modules/auth/pages/ForgotPasswordPage.tsx",
+      "sidebar": "Auth › Forgot Password › Side Forgot Password",
+      "screenshots": [
+        "138"
+      ]
+    },
+    {
+      "path": "/auth/auth1/two-steps",
+      "title": "Two Steps Page",
+      "layout": "blank",
+      "module": "auth",
+      "page": "src/modules/auth/pages/TwoStepsAuth1Page.tsx",
+      "sidebar": "Auth › Two Steps › Side Two Steps",
+      "screenshots": [
+        "139"
+      ]
+    },
+    {
+      "path": "/auth/auth2/two-steps",
+      "title": "Two Steps Page",
+      "layout": "blank",
+      "module": "auth",
+      "page": "src/modules/auth/pages/TwoStepsAuth2Page.tsx",
+      "sidebar": "Auth › Two Steps › Boxed Two Steps",
+      "screenshots": [
+        "140"
+      ]
+    },
+    {
+      "path": "/auth/error",
+      "title": "Spike Main Demo",
+      "layout": "blank",
+      "module": "auth",
+      "page": "src/modules/auth/pages/ErrorPage.tsx",
+      "sidebar": "Auth › Error",
+      "screenshots": [
+        "141"
+      ]
+    },
+    {
+      "path": "/auth/maintenance",
+      "title": "Spike Main Demo",
+      "layout": "blank",
+      "module": "auth",
+      "page": "src/modules/auth/pages/MaintenancePage.tsx",
+      "sidebar": "Auth › Maintenance",
+      "screenshots": [
+        "142"
+      ]
+    },
+    {
+      "path": "/l1",
+      "title": "Spike Main Demo",
+      "layout": "blank",
+      "module": "auth",
+      "page": "src/modules/auth/pages/ErrorPage.tsx",
+      "sidebar": "",
+      "screenshots": [
+        "143"
+      ]
+    },
+    {
+      "path": "/frontend-pages/homepage",
+      "title": "Homepage",
+      "layout": "none",
+      "module": "frontend-pages",
+      "page": "src/modules/frontend-pages/pages/AboutPage.tsx",
+      "sidebar": "Home › Frontend Pages › Homepage",
+      "screenshots": []
+    },
+    {
+      "path": "/frontend-pages/about",
+      "title": "About",
+      "layout": "none",
+      "module": "frontend-pages",
+      "page": "src/modules/frontend-pages/pages/AboutPage.tsx",
+      "sidebar": "Home › Frontend Pages › About Us",
+      "screenshots": [
+        "153"
+      ]
+    },
+    {
+      "path": "/frontend-pages/portfolio",
+      "title": "Portfolio",
+      "layout": "none",
+      "module": "frontend-pages",
+      "page": "src/modules/frontend-pages/pages/PortfolioPage.tsx",
+      "sidebar": "Home › Frontend Pages › Portfolio",
+      "screenshots": [
+        "154"
+      ]
+    },
+    {
+      "path": "/frontend-pages/blog",
+      "title": "Blog",
+      "layout": "none",
+      "module": "frontend-pages",
+      "page": "src/modules/frontend-pages/pages/BlogPage.tsx",
+      "sidebar": "Home › Frontend Pages › Blog",
+      "screenshots": []
+    },
+    {
+      "path": "/frontend-pages/blog/Blog_1",
+      "title": "Blog Detail",
+      "layout": "none",
+      "module": "frontend-pages",
+      "page": "src/modules/frontend-pages/pages/BlogDetailPage.tsx",
+      "sidebar": "Home › Frontend Pages › Blog Details",
+      "screenshots": [
+        "155",
+        "156"
+      ]
+    }
+  ],
+  "uncaptured": [
+    "/dashboards/dashboard2",
+    "/frontend-pages/contact",
+    "/frontend-pages/pricing",
+    "/apps/contacts",
+    "/apps/blog/post",
+    "/apps/blog/detail/streaming-video-way-before-it-was-cool-go-dark-tomorrow",
+    "/apps/ecommerce/shop",
+    "/apps/ecommerce/detail/1",
+    "/apps/ecommerce/list",
+    "/apps/ecommerce/checkout",
+    "/apps/ecommerce/add-product",
+    "/apps/ecommerce/edit-product",
+    "/apps/user-profile-v2/profile",
+    "/apps/user-profile-v2/teams",
+    "/apps/user-profile-v2/projects",
+    "/apps/user-profile-v2/connections",
+    "/apps/email",
+    "/apps/tickets",
+    "/apps/kanban",
+    "/landingpage",
+    "/forms/form-horizontal",
+    "/forms/form-custom",
+    "/react-tables/basic",
+    "/react-tables/drag-drop",
+    "/auth/auth1/register",
+    "/auth/auth2/register",
+    "/auth/auth2/forgot-password",
+    "/menulevel/1",
+    "/menulevel/2",
+    "/menulevel/3",
+    "/menulevel/3.1",
+    "/disabled",
+    "/subcaption",
+    "/chip",
+    "/outlined"
+  ]
+}

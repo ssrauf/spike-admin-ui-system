@@ -1,0 +1,17 @@
+{
+  "037": {
+    "wait": 5000
+  },
+  "038": {
+    "wait": 5000
+  },
+  "039": {
+    "click": ["[aria-label='Week']"]
+  },
+  "040": {
+    "click": ["[aria-label='Day']"]
+  },
+  "041": {
+    "click": ["[aria-label='Agenda']"]
+  }
+}
