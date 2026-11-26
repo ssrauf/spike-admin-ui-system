@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/generate-image-specs.mjs",
-  "count": 139,
+  "count": 154,
   "images": [
     {
       "id": "shell.user.avatar",
@@ -4657,6 +4657,442 @@
       "suggestedPath": "public/images/frontend-pages/blog-author.jpg",
       "alt": "Blog article author",
       "module": "frontend-pages",
+      "status": "Sample included"
+    },
+    {
+      "id": "materialm.profile.user1",
+      "kind": "avatar",
+      "description": "Square portrait of a person",
+      "purpose": "Header profile avatar and author of the first blog card",
+      "usedIn": [
+        "src/modules/materialm/layout/Header.tsx",
+        "src/modules/materialm/data/dashboardData.ts"
+      ],
+      "screenshots": [],
+      "displaySize": {
+        "width": 40,
+        "height": 40
+      },
+      "recommendedSize": {
+        "width": 450,
+        "height": 450
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/materialm/profile/user-1.jpg",
+      "src": "/images/materialm/profile/user-1.jpg",
+      "alt": "User avatar 1",
+      "module": "materialm",
+      "status": "Sample included"
+    },
+    {
+      "id": "materialm.profile.user2",
+      "kind": "avatar",
+      "description": "Square portrait of a person",
+      "purpose": "Author avatar on the second blog card",
+      "usedIn": [
+        "src/modules/materialm/data/dashboardData.ts"
+      ],
+      "screenshots": [],
+      "displaySize": {
+        "width": 40,
+        "height": 40
+      },
+      "recommendedSize": {
+        "width": 450,
+        "height": 450
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/materialm/profile/user-2.jpg",
+      "src": "/images/materialm/profile/user-2.jpg",
+      "alt": "User avatar 2",
+      "module": "materialm",
+      "status": "Sample included"
+    },
+    {
+      "id": "materialm.profile.user3",
+      "kind": "avatar",
+      "description": "Square portrait of a person",
+      "purpose": "Author avatar on the third blog card",
+      "usedIn": [
+        "src/modules/materialm/data/dashboardData.ts"
+      ],
+      "screenshots": [],
+      "displaySize": {
+        "width": 40,
+        "height": 40
+      },
+      "recommendedSize": {
+        "width": 450,
+        "height": 450
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/materialm/profile/user-3.jpg",
+      "src": "/images/materialm/profile/user-3.jpg",
+      "alt": "User avatar 3",
+      "module": "materialm",
+      "status": "Sample included"
+    },
+    {
+      "id": "materialm.blog.cover1",
+      "kind": "banner",
+      "description": "Landscape editorial photo (smartphones / technology news)",
+      "purpose": "Cover image of blog card 1 (cropped to 250px high, scales 1.09 on hover)",
+      "usedIn": [
+        "src/modules/materialm/data/dashboardData.ts"
+      ],
+      "screenshots": [],
+      "displaySize": {
+        "width": 380,
+        "height": 250
+      },
+      "recommendedSize": {
+        "width": 1080,
+        "height": 721
+      },
+      "aspectRatio": "3:2",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/materialm/blog/blog-img1.jpg",
+      "src": "/images/materialm/blog/blog-img1.jpg",
+      "alt": "Blog cover 1",
+      "module": "materialm",
+      "status": "Sample included"
+    },
+    {
+      "id": "materialm.blog.cover2",
+      "kind": "banner",
+      "description": "Landscape editorial photo (chip / hardware news)",
+      "purpose": "Cover image of blog card 2",
+      "usedIn": [
+        "src/modules/materialm/data/dashboardData.ts"
+      ],
+      "screenshots": [],
+      "displaySize": {
+        "width": 380,
+        "height": 250
+      },
+      "recommendedSize": {
+        "width": 1080,
+        "height": 721
+      },
+      "aspectRatio": "3:2",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/materialm/blog/blog-img2.jpg",
+      "src": "/images/materialm/blog/blog-img2.jpg",
+      "alt": "Blog cover 2",
+      "module": "materialm",
+      "status": "Sample included"
+    },
+    {
+      "id": "materialm.blog.cover3",
+      "kind": "banner",
+      "description": "Landscape editorial photo (health / world news)",
+      "purpose": "Cover image of blog card 3",
+      "usedIn": [
+        "src/modules/materialm/data/dashboardData.ts"
+      ],
+      "screenshots": [],
+      "displaySize": {
+        "width": 380,
+        "height": 250
+      },
+      "recommendedSize": {
+        "width": 1080,
+        "height": 721
+      },
+      "aspectRatio": "3:2",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/materialm/blog/blog-img3.jpg",
+      "src": "/images/materialm/blog/blog-img3.jpg",
+      "alt": "Blog cover 3",
+      "module": "materialm",
+      "status": "Sample included"
+    },
+    {
+      "id": "materialm.product.s1",
+      "kind": "product",
+      "description": "Square product photo on light background (phone)",
+      "purpose": "Thumbnail in the Popular Products table, row 1",
+      "usedIn": [
+        "src/modules/materialm/data/dashboardData.ts"
+      ],
+      "screenshots": [],
+      "displaySize": {
+        "width": 60,
+        "height": 60
+      },
+      "recommendedSize": {
+        "width": 1280,
+        "height": 1280
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/materialm/products/s1.jpg",
+      "src": "/images/materialm/products/s1.jpg",
+      "alt": "Product 1",
+      "module": "materialm",
+      "status": "Sample included"
+    },
+    {
+      "id": "materialm.product.s2",
+      "kind": "product",
+      "description": "Square product photo on light background (laptop)",
+      "purpose": "Thumbnail in the Popular Products table, row 2",
+      "usedIn": [
+        "src/modules/materialm/data/dashboardData.ts"
+      ],
+      "screenshots": [],
+      "displaySize": {
+        "width": 60,
+        "height": 60
+      },
+      "recommendedSize": {
+        "width": 1280,
+        "height": 1280
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/materialm/products/s2.jpg",
+      "src": "/images/materialm/products/s2.jpg",
+      "alt": "Product 2",
+      "module": "materialm",
+      "status": "Sample included"
+    },
+    {
+      "id": "materialm.product.s3",
+      "kind": "product",
+      "description": "Square product photo on light background (game controller)",
+      "purpose": "Thumbnail in the Popular Products table, row 3",
+      "usedIn": [
+        "src/modules/materialm/data/dashboardData.ts"
+      ],
+      "screenshots": [],
+      "displaySize": {
+        "width": 60,
+        "height": 60
+      },
+      "recommendedSize": {
+        "width": 1280,
+        "height": 1280
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/materialm/products/s3.jpg",
+      "src": "/images/materialm/products/s3.jpg",
+      "alt": "Product 3",
+      "module": "materialm",
+      "status": "Sample included"
+    },
+    {
+      "id": "materialm.product.s4",
+      "kind": "product",
+      "description": "Square product photo on light background (television)",
+      "purpose": "Thumbnail in the Popular Products table, row 5",
+      "usedIn": [
+        "src/modules/materialm/data/dashboardData.ts"
+      ],
+      "screenshots": [],
+      "displaySize": {
+        "width": 60,
+        "height": 60
+      },
+      "recommendedSize": {
+        "width": 1280,
+        "height": 1280
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/materialm/products/s4.jpg",
+      "src": "/images/materialm/products/s4.jpg",
+      "alt": "Product 4",
+      "module": "materialm",
+      "status": "Sample included"
+    },
+    {
+      "id": "materialm.product.s5",
+      "kind": "product",
+      "description": "Square product photo on light background (office chair)",
+      "purpose": "Thumbnail in the Popular Products table, row 4",
+      "usedIn": [
+        "src/modules/materialm/data/dashboardData.ts"
+      ],
+      "screenshots": [],
+      "displaySize": {
+        "width": 60,
+        "height": 60
+      },
+      "recommendedSize": {
+        "width": 1280,
+        "height": 1280
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "jpg",
+        "webp"
+      ],
+      "transparent": false,
+      "suggestedPath": "public/images/materialm/products/s5.jpg",
+      "src": "/images/materialm/products/s5.jpg",
+      "alt": "Product 5",
+      "module": "materialm",
+      "status": "Sample included"
+    },
+    {
+      "id": "materialm.logo",
+      "kind": "logo",
+      "description": "MaterialM wordmark with the blue \"M\" mark",
+      "purpose": "Sidebar header and the login / register cards",
+      "usedIn": [
+        "src/modules/materialm/layout/Logo.tsx"
+      ],
+      "screenshots": [],
+      "displaySize": {
+        "width": 152,
+        "height": 29
+      },
+      "recommendedSize": {
+        "width": 456,
+        "height": 87
+      },
+      "aspectRatio": "152:29",
+      "formats": [
+        "svg",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "SVG preferred. If you supply a PNG keep a transparent background and export at 3x.",
+      "suggestedPath": "public/images/materialm/logos/logo.svg",
+      "src": "/images/materialm/logos/logo.svg",
+      "alt": "MaterialM logo",
+      "module": "materialm",
+      "status": "Sample included"
+    },
+    {
+      "id": "materialm.upgrade",
+      "kind": "illustration",
+      "description": "Small rocket / upgrade illustration with soft blue shapes",
+      "purpose": "Right side of the \"Check Pro Version\" box at the bottom of the sidebar",
+      "usedIn": [
+        "src/modules/materialm/layout/Sidebar.tsx"
+      ],
+      "screenshots": [],
+      "displaySize": {
+        "width": 100,
+        "height": 100
+      },
+      "recommendedSize": {
+        "width": 300,
+        "height": 300
+      },
+      "aspectRatio": "1:1",
+      "formats": [
+        "svg",
+        "png"
+      ],
+      "transparent": true,
+      "notes": "Sits on the light-blue (#e5f5ff) promo box, so keep the background transparent.",
+      "suggestedPath": "public/images/materialm/backgrounds/upgrade.svg",
+      "src": "/images/materialm/backgrounds/upgrade.svg",
+      "alt": "Upgrade to Pro",
+      "module": "materialm",
+      "status": "Sample included"
+    },
+    {
+      "id": "materialm.logo.wrappixel",
+      "kind": "logo",
+      "description": "WrapPixel company logo (white, for dark backgrounds)",
+      "purpose": "Promo top bar only (hidden by default — SHOW_PROMO_TOPBAR in config.ts)",
+      "usedIn": [
+        "src/modules/materialm/layout/PromoTopbar.tsx"
+      ],
+      "screenshots": [],
+      "displaySize": {
+        "width": 148,
+        "height": 30
+      },
+      "recommendedSize": {
+        "width": 444,
+        "height": 90
+      },
+      "aspectRatio": "148:30",
+      "formats": [
+        "svg"
+      ],
+      "transparent": true,
+      "notes": "Vendor trademark: used only to reproduce the original; remove with the promo bar if you do not want it.",
+      "suggestedPath": "public/images/materialm/logos/logo-wrappixel.svg",
+      "src": "/images/materialm/logos/logo-wrappixel.svg",
+      "alt": "WrapPixel",
+      "module": "materialm",
+      "status": "Sample included"
+    },
+    {
+      "id": "materialm.error",
+      "kind": "illustration",
+      "description": "Illustrated 404 / error artwork from the template",
+      "purpose": "Not used by a current page; kept for a future 404 route",
+      "usedIn": [],
+      "screenshots": [],
+      "displaySize": {
+        "width": 450,
+        "height": 300
+      },
+      "recommendedSize": {
+        "width": 900,
+        "height": 600
+      },
+      "aspectRatio": "3:2",
+      "formats": [
+        "svg",
+        "png"
+      ],
+      "transparent": true,
+      "suggestedPath": "public/images/materialm/backgrounds/errorimg.svg",
+      "src": "/images/materialm/backgrounds/errorimg.svg",
+      "alt": "Error illustration",
+      "module": "materialm",
       "status": "Sample included"
     }
   ]

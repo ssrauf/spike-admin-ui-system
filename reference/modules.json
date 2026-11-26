@@ -263,6 +263,11 @@
       "id": "extras",
       "title": "Extra components not in the reference screenshots (animated light/dark toggle)",
       "shots": []
+    },
+    {
+      "id": "materialm",
+      "title": "Materialm (open-source Nuxt/Vuetify template, hand-ported to React + MUI) \u2014 dashboard, alerts, buttons, cards, tables, icons, sample page, shadow, typography, login, register. Reference: reference/materialm/*.png",
+      "shots": []
     }
   ],
   "shell": {

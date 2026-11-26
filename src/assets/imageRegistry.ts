@@ -26,6 +26,7 @@ import uiComponentsBImages from '@/modules/ui-components-b/images';
 import apexChartsImages from '@/modules/apex-charts/images';
 import authImages from '@/modules/auth/images';
 import frontendPagesImages from '@/modules/frontend-pages/images';
+import materialmImages from '@/modules/materialm/images';
 
 export const ALL_IMAGE_SPECS: ImageSpec[] = [
   ...shellImages,
@@ -47,6 +48,7 @@ export const ALL_IMAGE_SPECS: ImageSpec[] = [
   ...apexChartsImages,
   ...authImages,
   ...frontendPagesImages,
+  ...materialmImages,
 ];
 
 export const IMAGE_REGISTRY: Record<string, ImageSpec> = Object.fromEntries(

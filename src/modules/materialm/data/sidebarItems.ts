@@ -1,0 +1,163 @@
+/**
+ * Materialm sidebar menu — data only.
+ * ----------------------------------------------------------------------------
+ * Source of truth for the left navigation of the Materialm layout. Ported 1:1 from
+ * vendor/materialm-nuxtjs-free/components/Layout/Full/vertical-sidebar/sidebarItem.ts
+ * (62 top-level entries; "Pro" entries link to the vendor's paid demo and open in a new tab).
+ *
+ * Shape
+ *   { header }                           → small section caption ("Home", "apps", …)
+ *   { title, icon, to }                  → single link (internal `to` starts with /materialm)
+ *   { title, icon, children: [...] }     → collapsible group (children render with a dot instead of an icon)
+ *   chip: 'Pro'                          → light-blue "Pro" pill on the right
+ *   external: true                       → opens `to` in a new tab
+ *
+ * Icons are Iconify "solar:*" names written as FULL string literals on purpose: the offline icon
+ * subset builder (scripts/build-solar-subset.mjs) scans src/ for them. To change an icon, edit the
+ * string here (browse https://icon-sets.iconify.design/solar/).
+ * To add a page to the menu: add `{ title, icon, to: '/materialm/<route>' }` and register the route
+ * in ../routes.tsx.
+ */
+export interface MaterialmMenuItem {
+  /** Section caption (renders as a header, no link). */
+  header?: string;
+  title?: string;
+  /** Full Iconify name, e.g. 'solar:chart-line-duotone'. */
+  icon?: `solar:${string}`;
+  /** Internal route (/materialm/...) or absolute external URL. */
+  to?: string;
+  chip?: string;
+  external?: boolean;
+  disabled?: boolean;
+  children?: MaterialmMenuItem[];
+}
+
+export const MATERIALM_MENU: MaterialmMenuItem[] = [
+  { header: "Home" },
+  { title: "Dashboard", icon: 'solar:adhesive-plaster-outline', to: "/materialm/dashboard" },
+  { title: "eCommerce", icon: 'solar:widget-add-line-duotone', to: "https://materialm-nuxt-main.netlify.app/dashboards/ecommerce", chip: "Pro", external: true },
+  { title: "Analytics", icon: 'solar:chart-line-duotone', to: "https://materialm-nuxt-main.netlify.app/dashboards/analytics", chip: "Pro", external: true },
+  { title: "CRM", icon: 'solar:layers-line-duotone', to: "https://materialm-nuxt-main.netlify.app/dashboards/crm", chip: "Pro", external: true },
+  { title: "Front Pages", icon: 'solar:home-angle-linear', children: [
+    { title: "Homepage", to: "https://materialm-nuxt-main.netlify.app/front-pages/homepage", chip: "Pro", external: true },
+    { title: "About Us", to: "https://materialm-nuxt-main.netlify.app/front-pages/about-us", chip: "Pro", external: true },
+    { title: "Blog", to: "https://materialm-nuxt-main.netlify.app/front-pages/blog/posts", chip: "Pro", external: true },
+    { title: "Blog Details", to: "https://materialm-nuxt-main.netlify.app/front-pages/blog/early-black-friday-amazon-deals-cheap-tvs-headphones", chip: "Pro", external: true },
+    { title: "Contact Us", to: "https://materialm-nuxt-main.netlify.app/front-pages/contact-us", chip: "Pro", external: true },
+    { title: "Portfolio", to: "https://materialm-nuxt-main.netlify.app/front-pages/portfolio", chip: "Pro", external: true },
+    { title: "Pricing", to: "https://materialm-nuxt-main.netlify.app/front-pages/pricing", chip: "Pro", external: true },
+  ] },
+  { header: "apps" },
+  { title: "eCommerce", icon: 'solar:cart-3-line-duotone', children: [
+    { title: "Shop", to: "https://materialm-nuxt-main.netlify.app/apps/ecommerce/products", chip: "Pro", external: true },
+    { title: "Detail", to: "https://materialm-nuxt-main.netlify.app/apps/ecommerce/product/detail/1", chip: "Pro", external: true },
+    { title: "List", to: "https://materialm-nuxt-main.netlify.app/apps/ecommerce/productlist", chip: "Pro", external: true },
+    { title: "Checkout", to: "https://materialm-nuxt-main.netlify.app/apps/ecommerce/checkout", chip: "Pro", external: true },
+    { title: "Add Product", to: "https://materialm-nuxt-main.netlify.app/apps/ecommerce/add-product", chip: "Pro", external: true },
+    { title: "Edit Product", to: "https://materialm-nuxt-main.netlify.app/apps/ecommerce/edit-product", chip: "Pro", external: true },
+  ] },
+  { title: "Blog", icon: 'solar:widget-4-line-duotone', children: [
+    { title: "Blog Posts", to: "https://materialm-nuxt-main.netlify.app/apps/blog/posts", chip: "Pro", external: true },
+    { title: "Blog Details", to: "https://materialm-nuxt-main.netlify.app/apps/blog/early-black-friday-amazon-deals-cheap-tvs-headphones", chip: "Pro", external: true },
+  ] },
+  { title: "User Profile", icon: 'solar:shield-user-line-duotone', children: [
+    { title: "Profile", to: "https://materialm-nuxt-main.netlify.app/apps/user/profile", chip: "Pro", external: true },
+    { title: "Followers", to: "https://materialm-nuxt-main.netlify.app/apps/user/profile/followers", chip: "Pro", external: true },
+    { title: "Friends", to: "https://materialm-nuxt-main.netlify.app/apps/user/profile/friends", chip: "Pro", external: true },
+    { title: "Gallery", to: "https://materialm-nuxt-main.netlify.app/apps/user/profile/gallery", chip: "Pro", external: true },
+  ] },
+  { title: "Invoice", icon: 'solar:bill-check-outline', children: [
+    { title: "List", to: "https://materialm-nuxt-main.netlify.app/apps/invoice", chip: "Pro", external: true },
+    { title: "Details", to: "https://materialm-nuxt-main.netlify.app/apps/invoice/details/102", chip: "Pro", external: true },
+    { title: "Create", to: "https://materialm-nuxt-main.netlify.app/apps/invoice/create", chip: "Pro", external: true },
+    { title: "Edit", to: "https://materialm-nuxt-main.netlify.app/apps/invoice/edit/102", chip: "Pro", external: true },
+  ] },
+  { title: "Calendar", icon: 'solar:calendar-mark-line-duotone', to: "https://materialm-nuxt-main.netlify.app/apps/calendar", chip: "Pro", external: true },
+  { title: "Email", icon: 'solar:letter-linear', to: "https://materialm-nuxt-main.netlify.app/apps/email", chip: "Pro", external: true },
+  { title: "Kanban", icon: 'solar:airbuds-case-minimalistic-line-duotone', to: "https://materialm-nuxt-main.netlify.app/apps/kanban", chip: "Pro", external: true },
+  { title: "Chats", icon: 'solar:chat-round-line-line-duotone', to: "https://materialm-nuxt-main.netlify.app/apps/chats", chip: "Pro", external: true },
+  { title: "Notes", icon: 'solar:document-text-line-duotone', to: "https://materialm-nuxt-main.netlify.app/apps/notes", chip: "Pro", external: true },
+  { title: "Contact", icon: 'solar:iphone-line-duotone', to: "https://materialm-nuxt-main.netlify.app/apps/contacts", chip: "Pro", external: true },
+  { title: "Tickets", icon: 'solar:ticker-star-outline', to: "https://materialm-nuxt-main.netlify.app/apps/tickets", chip: "Pro", external: true },
+  { header: "Utils" },
+  { title: "Typography", icon: 'solar:text-circle-outline', to: "/materialm/utilities/typography" },
+  { title: "Shadow", icon: 'solar:watch-square-minimalistic-charge-line-duotone', to: "/materialm/utilities/shadow" },
+  { header: "Pages" },
+  { title: "Sample Page", icon: 'solar:planet-3-line-duotone', to: "/materialm/pages/sample-page" },
+  { title: "Pricing", icon: 'solar:dollar-line-duotone', to: "https://materialm-nuxt-main.netlify.app/theme-pages/pricing", chip: "Pro", external: true },
+  { title: "Account Setting", icon: 'solar:settings-minimalistic-line-duotone', to: "https://materialm-nuxt-main.netlify.app/theme-pages/account-settings", chip: "Pro", external: true },
+  { title: "Banners Widgets", icon: 'solar:align-vertical-spacing-line-duotone', to: "https://materialm-nuxt-main.netlify.app/widgets/banners", chip: "Pro", external: true },
+  { title: "Cards Widgets", icon: 'solar:cardholder-line-duotone', to: "https://materialm-nuxt-main.netlify.app/widgets/cards", chip: "Pro", external: true },
+  { title: "Charts Widgets", icon: 'solar:chart-square-line-duotone', to: "https://materialm-nuxt-main.netlify.app/widgets/charts", chip: "Pro", external: true },
+  { title: "FAQ", icon: 'solar:question-circle-line-duotone', to: "https://materialm-nuxt-main.netlify.app/theme-pages/faq", chip: "Pro", external: true },
+  { title: "Landing Page", icon: 'solar:passport-line-duotone', to: "https://materialm-nuxt-main.netlify.app/", chip: "Pro", external: true },
+  { title: "Search Results", icon: 'solar:card-search-line-duotone', to: "https://materialm-nuxt-main.netlify.app/theme-pages/search-results", chip: "Pro", external: true },
+  { title: "Social Contacts", icon: 'solar:chat-round-like-linear', to: "https://materialm-nuxt-main.netlify.app/theme-pages/social-media", chip: "Pro", external: true },
+  { title: "Treeview", icon: 'solar:transmission-line-duotone', to: "https://materialm-nuxt-main.netlify.app/theme-pages/treeview", chip: "Pro", external: true },
+  { header: "ui" },
+  { title: "Alert", icon: 'solar:volume-small-broken', to: "/materialm/ui/alerts" },
+  { title: "Button", icon: 'solar:tag-horizontal-outline', to: "/materialm/ui/buttons" },
+  { title: "Cards", icon: 'solar:cardholder-linear', to: "/materialm/ui/cards" },
+  { title: "Tables", icon: 'solar:suspension-outline', to: "/materialm/ui/tables" },
+  { title: "Ui Elements", icon: 'solar:code-scan-line-duotone', children: [
+    { title: "Alert", to: "https://materialm-nuxt-main.netlify.app/ui-components/alert", chip: "Pro", external: true },
+    { title: "Accordion", to: "https://materialm-nuxt-main.netlify.app/ui-components/accordion", chip: "Pro", external: true },
+    { title: "Avatar", to: "https://materialm-nuxt-main.netlify.app/ui-components/avatar", chip: "Pro", external: true },
+    { title: "Chip", to: "https://materialm-nuxt-main.netlify.app/ui-components/chip", chip: "Pro", external: true },
+    { title: "Dialog", to: "https://materialm-nuxt-main.netlify.app/ui-components/dialogs", chip: "Pro", external: true },
+    { title: "List", to: "https://materialm-nuxt-main.netlify.app/ui-components/list", chip: "Pro", external: true },
+    { title: "Menus", to: "https://materialm-nuxt-main.netlify.app/ui-components/menus", chip: "Pro", external: true },
+    { title: "Rating", to: "https://materialm-nuxt-main.netlify.app/ui-components/rating", chip: "Pro", external: true },
+    { title: "Tabs", to: "https://materialm-nuxt-main.netlify.app/ui-components/tabs", chip: "Pro", external: true },
+    { title: "Tooltip", to: "https://materialm-nuxt-main.netlify.app/ui-components/tooltip", chip: "Pro", external: true },
+    { title: "Typography", to: "https://materialm-nuxt-main.netlify.app/ui-components/typography", chip: "Pro", external: true },
+  ] },
+  { header: "Charts" },
+  { title: "Line", icon: 'solar:chat-square-2-outline', to: "https://materialm-nuxt-main.netlify.app/charts/line-chart", chip: "Pro", external: true },
+  { title: "Gredient", icon: 'solar:round-graph-linear', to: "https://materialm-nuxt-main.netlify.app/charts/gredient-chart", chip: "Pro", external: true },
+  { title: "Area", icon: 'solar:graph-up-linear', to: "https://materialm-nuxt-main.netlify.app/charts/area-chart", chip: "Pro", external: true },
+  { title: "Candlestick", icon: 'solar:chandelier-broken', to: "https://materialm-nuxt-main.netlify.app/charts/candlestick-chart", chip: "Pro", external: true },
+  { title: "Column", icon: 'solar:colour-tuneing-broken', to: "https://materialm-nuxt-main.netlify.app/charts/column-chart", chip: "Pro", external: true },
+  { title: "Doughnut & Pie", icon: 'solar:pie-chart-2-linear', to: "https://materialm-nuxt-main.netlify.app/charts/doughnut-pie-chart", chip: "Pro", external: true },
+  { title: "Radialbar & Radar", icon: 'solar:radar-2-outline', to: "https://materialm-nuxt-main.netlify.app/charts/radialbar-chart", chip: "Pro", external: true },
+  { header: "Forms" },
+  { title: "Form Elements", icon: 'solar:text-selection-line-duotone', children: [
+    { title: "Autocomplete", to: "https://materialm-nuxt-main.netlify.app/forms/form-elements/autocomplete", chip: "Pro", external: true },
+    { title: "Combobox", to: "https://materialm-nuxt-main.netlify.app/forms/form-elements/combobox", chip: "Pro", external: true },
+    { title: "Button", to: "https://materialm-nuxt-main.netlify.app/forms/form-elements/button", chip: "Pro", external: true },
+    { title: "Checkbox", to: "https://materialm-nuxt-main.netlify.app/forms/form-elements/checkbox", chip: "Pro", external: true },
+    { title: "Custom Inputs", to: "https://materialm-nuxt-main.netlify.app/forms/form-elements/custominputs", chip: "Pro", external: true },
+    { title: "File Inputs", to: "https://materialm-nuxt-main.netlify.app/forms/form-elements/fileinputs", chip: "Pro", external: true },
+    { title: "Radio", to: "https://materialm-nuxt-main.netlify.app/forms/form-elements/radio", chip: "Pro", external: true },
+    { title: "Date Time", to: "https://materialm-nuxt-main.netlify.app/forms/form-elements/date-time", chip: "Pro", external: true },
+    { title: "Select", to: "https://materialm-nuxt-main.netlify.app/forms/form-elements/select", chip: "Pro", external: true },
+    { title: "Slider", to: "https://materialm-nuxt-main.netlify.app/forms/form-elements/slider", chip: "Pro", external: true },
+    { title: "Switch", to: "https://materialm-nuxt-main.netlify.app/forms/form-elements/switch", chip: "Pro", external: true },
+    { title: "Time Picker", to: "https://materialm-nuxt-main.netlify.app/forms/form-elements/time-picker", chip: "Pro", external: true },
+    { title: "Stepper", to: "https://materialm-nuxt-main.netlify.app/forms/form-elements/stepper", chip: "Pro", external: true },
+  ] },
+  { title: "Form Layout", icon: 'solar:layers-minimalistic-outline', to: "https://materialm-nuxt-main.netlify.app/forms/form-layouts", chip: "Pro", external: true },
+  { title: "Form Horizontal", icon: 'solar:password-minimalistic-input-line-duotone', to: "https://materialm-nuxt-main.netlify.app/forms/form-horizontal", chip: "Pro", external: true },
+  { title: "Form Vertical", icon: 'solar:slider-vertical-line-duotone', to: "https://materialm-nuxt-main.netlify.app/forms/form-vertical", chip: "Pro", external: true },
+  { title: "Form Custom", icon: 'solar:clapperboard-play-outline', to: "https://materialm-nuxt-main.netlify.app/forms/form-custom", chip: "Pro", external: true },
+  { title: "Form Validation", icon: 'solar:soundwave-square-line-duotone', to: "https://materialm-nuxt-main.netlify.app/forms/form-validation", chip: "Pro", external: true },
+  { title: "Editor", icon: 'solar:clapperboard-edit-line-duotone', to: "https://materialm-nuxt-main.netlify.app/forms/editor", chip: "Pro", external: true },
+  { header: "Icons" },
+  { title: "Solar Icons", icon: 'solar:sticker-smile-circle-2-line-duotone', to: "https://materialm-nuxt-main.netlify.app/icons/solar", chip: "Pro", external: true },
+  { title: "Tabler Icons", icon: 'solar:sticker-smile-circle-2-line-duotone', to: "/materialm/pages/icons" },
+  { header: "auth" },
+  { title: "Login", icon: 'solar:login-3-line-duotone', to: "/materialm/auth/login" },
+  { title: "Register", icon: 'solar:user-plus-rounded-line-duotone', to: "/materialm/auth/register" },
+  { title: "Auth Pages", icon: 'solar:shield-user-broken', children: [
+    { title: "Error", icon: 'solar:bug-minimalistic-line-duotone', to: "https://materialm-nuxt-main.netlify.app/auth/404", chip: "Pro", external: true },
+    { title: "Side Login", icon: 'solar:login-3-line-duotone', to: "https://materialm-nuxt-main.netlify.app/auth/login", chip: "Pro", external: true },
+    { title: "Boxed Login", icon: 'solar:login-3-line-duotone', to: "https://materialm-nuxt-main.netlify.app/auth/login2", chip: "Pro", external: true },
+    { title: "Side Register", icon: 'solar:user-plus-rounded-line-duotone', to: "https://materialm-nuxt-main.netlify.app/auth/register", chip: "Pro", external: true },
+    { title: "Boxed Register", icon: 'solar:user-plus-rounded-line-duotone', to: "https://materialm-nuxt-main.netlify.app/auth/register2", chip: "Pro", external: true },
+    { title: "Side Forgot Pwd", icon: 'solar:password-outline', to: "https://materialm-nuxt-main.netlify.app/auth/forgot-password", chip: "Pro", external: true },
+    { title: "Boxed Forgot Pwd", icon: 'solar:password-outline', to: "https://materialm-nuxt-main.netlify.app/auth/forgot-password2", chip: "Pro", external: true },
+    { title: "Side Two Steps", icon: 'solar:siderbar-line-duotone', to: "https://materialm-nuxt-main.netlify.app/auth/two-step", chip: "Pro", external: true },
+    { title: "Boxed Two Steps", icon: 'solar:siderbar-line-duotone', to: "https://materialm-nuxt-main.netlify.app/auth/two-step2", chip: "Pro", external: true },
+    { title: "Maintenance", icon: 'solar:settings-line-duotone', to: "https://materialm-nuxt-main.netlify.app/auth/maintenance", chip: "Pro", external: true },
+  ] },
+];

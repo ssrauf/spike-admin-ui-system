@@ -1116,6 +1116,105 @@
       "page": "src/modules/extras/pages/ThemeRevealTogglePage.tsx",
       "sidebar": "",
       "screenshots": []
+    },
+    {
+      "path": "/materialm/dashboard",
+      "title": "Materialm — Dashboard",
+      "layout": "none",
+      "module": "materialm",
+      "page": "src/modules/materialm/pages/Dashboard.tsx",
+      "sidebar": "",
+      "screenshots": []
+    },
+    {
+      "path": "/materialm/ui/alerts",
+      "title": "Materialm — Alerts",
+      "layout": "none",
+      "module": "materialm",
+      "page": "src/modules/materialm/pages/Alerts.tsx",
+      "sidebar": "",
+      "screenshots": []
+    },
+    {
+      "path": "/materialm/ui/buttons",
+      "title": "Materialm — Buttons",
+      "layout": "none",
+      "module": "materialm",
+      "page": "src/modules/materialm/pages/Buttons.tsx",
+      "sidebar": "",
+      "screenshots": []
+    },
+    {
+      "path": "/materialm/ui/cards",
+      "title": "Materialm — Cards",
+      "layout": "none",
+      "module": "materialm",
+      "page": "src/modules/materialm/pages/Cards.tsx",
+      "sidebar": "",
+      "screenshots": []
+    },
+    {
+      "path": "/materialm/ui/tables",
+      "title": "Materialm — Tables",
+      "layout": "none",
+      "module": "materialm",
+      "page": "src/modules/materialm/pages/Tables.tsx",
+      "sidebar": "",
+      "screenshots": []
+    },
+    {
+      "path": "/materialm/pages/icons",
+      "title": "Materialm — Icons",
+      "layout": "none",
+      "module": "materialm",
+      "page": "src/modules/materialm/pages/Icons.tsx",
+      "sidebar": "",
+      "screenshots": []
+    },
+    {
+      "path": "/materialm/pages/sample-page",
+      "title": "Materialm — Sample Page",
+      "layout": "none",
+      "module": "materialm",
+      "page": "src/modules/materialm/pages/SamplePage.tsx",
+      "sidebar": "",
+      "screenshots": []
+    },
+    {
+      "path": "/materialm/utilities/shadow",
+      "title": "Materialm — Shadow",
+      "layout": "none",
+      "module": "materialm",
+      "page": "src/modules/materialm/pages/Shadow.tsx",
+      "sidebar": "",
+      "screenshots": []
+    },
+    {
+      "path": "/materialm/utilities/typography",
+      "title": "Materialm — Typography",
+      "layout": "none",
+      "module": "materialm",
+      "page": "src/modules/materialm/pages/Typography.tsx",
+      "sidebar": "",
+      "screenshots": []
+    },
+    {
+      "path": "/materialm/auth/login",
+      "title": "Materialm — Login",
+      "layout": "none",
+      "module": "materialm",
+      "page": "src/modules/materialm/pages/Login.tsx",
+      "sidebar": "",
+      "screenshots": []
+    },
+    {
+      "path": "/materialm/auth/register",
+      "title": "Materialm — Register",
+      "layout": "none",
+      "module": "materialm",
+      "page": "src/modules/materialm/pages/Register.tsx",
+      "sidebar": "",
+      "screenshots": []
     }
   ],
   "uncaptured": [

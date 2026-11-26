@@ -22,6 +22,7 @@ import apexChartsRoutes from '@/modules/apex-charts/routes';
 import authRoutes from '@/modules/auth/routes';
 import frontendPagesRoutes from '@/modules/frontend-pages/routes';
 import extrasRoutes from '@/modules/extras/routes';
+import materialmRoutes from '@/modules/materialm/routes';
 
 export const moduleRoutes: AppRoute[] = [
   ...dashboardsRoutes,
@@ -43,4 +44,5 @@ export const moduleRoutes: AppRoute[] = [
   ...authRoutes,
   ...frontendPagesRoutes,
   ...extrasRoutes,
+  ...materialmRoutes,
 ];

@@ -127,3 +127,14 @@ ink width of a known string.
 
 `reference/coverage.json` records the replication status of every screenshot (`match`, `close` or `partial`, plus a
 note on what remains different).
+
+
+## Materialm module (second design system)
+
+`src/modules/materialm/` is a separate, self-contained React + MUI port of the open-source Materialm template. Use it when the target
+app should look like Materialm (Inter font, 24px cards, pill buttons, light-blue active menu) rather than Spike. Rules:
+
+* Every route lives under `/materialm/*` with layout `none`; pages are wrapped in `MaterialmLayout` or `AuthLayout` in `routes.tsx`.
+* Style tokens: `theme/tokens.ts` only (do not hard-code colours). Primitives: `components/shared/` (`MButton`, `MChip`, `MAlert`, `VTable`, `UiCards`).
+* Original Vue source is read-only in `vendor/materialm-nuxtjs-free/`; never import it. Licence/attribution: its `ATTRIBUTION.md`.
+* The original's dev build ignores some utility classes (`font-weight-semibold`, `textSecondary`, `text-12`, `text-muted`), so its Dashboard/Cards screenshots look plainer than the markup intends; the port applies the intended styles (documented in the module README).
