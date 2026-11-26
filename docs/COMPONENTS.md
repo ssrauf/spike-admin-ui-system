@@ -179,3 +179,18 @@ hex values, so every pattern follows the active preset, dark mode and RTL.
 Each module keeps its own components under `src/modules/<module>/components/`, its demo data in `data/`, its
 image specs in `images.ts` and its page files in `pages/`. The module's `README.md` lists every component with
 the screenshot it reproduces. The full folder contract is in [CONVENTIONS.md](./CONVENTIONS.md).
+
+---
+
+## Extra components (not in the reference screenshots)
+
+Reusable components added by this repository. Each has a name, its own README in its folder and a live demo page
+in the `extras` module (`src/modules/extras/`).
+
+| Component | Import | What it does | Docs / demo |
+|---|---|---|---|
+| **ThemeRevealToggle**: animated **light / dark mode** switch | `import { ThemeRevealToggle } from '@/components/animated'` | A switch button whose icon morphs sun ⇄ moon, and which reveals the new theme over the page as a soft, blob-shaped wipe starting from a different screen position each time (View Transitions API; instant switch when unsupported or "reduce motion" is on). Keeps the customizer's `mode` and `<html data-mode>` in sync. | [`src/components/animated/theme-reveal-toggle/README.md`](../src/components/animated/theme-reveal-toggle/README.md) · route `/extras/theme-reveal-toggle` |
+
+Rule for every new extra component: give it a clear name, put it in its own folder with a README (purpose, effect,
+customising table), export it from the group's `index.ts`, add a demo page under `src/modules/extras/`, list it here,
+then run `npm run docs`.

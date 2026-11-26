@@ -4,13 +4,15 @@
 
 Every React file in `src/`, grouped by area. The purpose column is the first line of the file's header
 comment; open the file for its full documentation (props, measurements, customisation notes).
-**159 component files.**
+**163 component files.**
 
 
 ## Shared building blocks
 
 | File | Purpose |
 |---|---|
+| [`components/animated/theme-reveal-toggle/ThemeRevealToggle.tsx`](../src/components/animated/theme-reveal-toggle/ThemeRevealToggle.tsx) | ThemeRevealToggle — animated LIGHT / DARK MODE switch (component name: "Theme Reveal Toggle") WHAT IT IS A button that switches the whole app between light mode and dark mode. It has two animated parts: 1. ICON MORPH… |
+| [`components/animated/theme-reveal-toggle/vendor/cojeev-theme-toggle.tsx`](../src/components/animated/theme-reveal-toggle/vendor/cojeev-theme-toggle.tsx) | VENDORED THIRD-PARTY SOURCE — do not edit by hand.: Original : "Theme toggle" from 000h by Cojeev (MIT licence) https://cojeev.com/ui/docs/theme-toggle/ Added by : this repository, unchanged apart from the two `void`… |
 | [`components/forms/theme-elements/index.tsx`](../src/components/forms/theme-elements/index.tsx) | THEME FORM ELEMENTS — consistent inputs used across all modules: CustomFormLabel – 14px / 600 label placed ABOVE fields (subtitle1, line-height 1.75 ⇒ 24.5px box, mt 25px, mb 5px). |
 | [`components/shared/ImageSlot.tsx`](../src/components/shared/ImageSlot.tsx) | &lt;ImageSlot /&gt; — every image in the system goes through this component |
 | [`components/shared/Scrollbar.tsx`](../src/components/shared/Scrollbar.tsx) | Scrollbar — thin overlay scrollbar (SimpleBar) used by the sidebar, dropdown lists and chat panes. Falls back to native scrolling on touch devices where overlay scrollbars feel unnatural. |
@@ -270,3 +272,10 @@ comment; open the file for its full documentation (props, measurements, customis
 | [`modules/frontend-pages/pages/BlogPage.tsx`](../src/modules/frontend-pages/pages/BlogPage.tsx) | BlogPage — frontend menu entry for the article listing. Reference: 155, 156 (the supplied captures are the Blog_1 detail state). [measured] Reuses the same 936px marketing article column until a listing capture is… |
 | [`modules/frontend-pages/pages/PortfolioPage.tsx`](../src/modules/frontend-pages/pages/PortfolioPage.tsx) | PortfolioPage — gallery grid with search and image cards. Reference: 154 [measured] banner after the 100px nav is 190px; gallery column 1170px; three 375px cards, 22px horizontal gap, 22px vertical gap; media area… |
 | [`modules/frontend-pages/routes.tsx`](../src/modules/frontend-pages/routes.tsx) | Routes — module: frontend-pages. Reference: 153, 154, 155, 156. These are standalone marketing routes, so `layout: 'none'` intentionally bypasses the admin sidebar and header. Customise: add any new frontend path… |
+
+## Module: extras
+
+| File | Purpose |
+|---|---|
+| [`modules/extras/pages/ThemeRevealTogglePage.tsx`](../src/modules/extras/pages/ThemeRevealTogglePage.tsx) | ThemeRevealTogglePage — live demo of the animated light / dark mode switch. Reference: none (extra component added by this repo, not in the Spike screenshots). Component : &lt;ThemeRevealToggle/&gt; →… |
+| [`modules/extras/routes.tsx`](../src/modules/extras/routes.tsx) | Routes — module: extras. Components that are NOT part of the Spike reference screenshots: extra, reusable building blocks added by this repository (so `screenshots` is empty and there is no sidebar menu entry; open… |

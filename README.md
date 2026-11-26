@@ -22,9 +22,10 @@ It is a guide and a code base to copy from, not a hosted product.
 | | |
 |---|---|
 | **Reference** | 158 screenshots in [`reference/screenshots/`](reference/screenshots) (lossless WebP), each mapped to the code that rebuilds it in [`docs/SCREENSHOT_INDEX.md`](docs/SCREENSHOT_INDEX.md) |
-| **Pages** | 96 routes in 18 feature modules: [`docs/ROUTES.md`](docs/ROUTES.md) |
-| **Components** | 159 commented component files: [`docs/COMPONENT_INDEX.md`](docs/COMPONENT_INDEX.md) |
+| **Pages** | 97 routes in 19 feature modules: [`docs/ROUTES.md`](docs/ROUTES.md) |
+| **Components** | 163 commented component files: [`docs/COMPONENT_INDEX.md`](docs/COMPONENT_INDEX.md) |
 | **Theme** | Measured colour, type, radius, shadow and layout tokens: [`docs/THEME_TOKENS.md`](docs/THEME_TOKENS.md) |
+| **Extra components** | Components added beyond the screenshots, each named and documented: **ThemeRevealToggle** (animated light/dark mode switch with a blob page reveal), see [`docs/COMPONENTS.md`](docs/COMPONENTS.md#extra-components-not-in-the-reference-screenshots) |
 | **Customizer** | Every Settings option and how to add more: [`docs/CUSTOMIZER.md`](docs/CUSTOMIZER.md) |
 | **Icons** | 178 (99 Solar + 79 Tabler) icons used, with copyable names, previews and full Solar and Tabler name lists: [`icons/`](icons) |
 | **Images** | 139 image slots, each with placement, purpose, type, size and format: [`docs/IMAGE_SPECIFICATIONS.md`](docs/IMAGE_SPECIFICATIONS.md); plain-language shopping list with AI prompts: [`docs/IMAGES_TO_CREATE.md`](docs/IMAGES_TO_CREATE.md) |

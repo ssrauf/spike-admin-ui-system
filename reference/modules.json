@@ -258,6 +258,11 @@
         "155",
         "156"
       ]
+    },
+    {
+      "id": "extras",
+      "title": "Extra components not in the reference screenshots (animated light/dark toggle)",
+      "shots": []
     }
   ],
   "shell": {

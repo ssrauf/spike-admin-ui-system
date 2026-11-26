@@ -21,6 +21,7 @@ import uiComponentsBRoutes from '@/modules/ui-components-b/routes';
 import apexChartsRoutes from '@/modules/apex-charts/routes';
 import authRoutes from '@/modules/auth/routes';
 import frontendPagesRoutes from '@/modules/frontend-pages/routes';
+import extrasRoutes from '@/modules/extras/routes';
 
 export const moduleRoutes: AppRoute[] = [
   ...dashboardsRoutes,
@@ -41,4 +42,5 @@ export const moduleRoutes: AppRoute[] = [
   ...apexChartsRoutes,
   ...authRoutes,
   ...frontendPagesRoutes,
+  ...extrasRoutes,
 ];

@@ -85,6 +85,13 @@ target project, provide an MUI theme with the same palette keys (copy `src/theme
 with your own. Replace `ImageSlot` with `<img>` and `SolarIcon` with `@iconify/react`'s `Icon` if you do not take
 the image registry or the icon subset along.
 
+### Add an extra component (not in the screenshots)
+
+Give it a clear name; put it in `src/components/<group>/<kebab-name>/` with a `README.md` (purpose, effect,
+customising table); export it from the group's `index.ts`; add a demo page and route in `src/modules/extras/`;
+list it in `docs/COMPONENTS.md` ("Extra components"); run `npm run docs`. Example: `ThemeRevealToggle` (animated
+light/dark mode switch) in `src/components/animated/theme-reveal-toggle/`.
+
 ### Verify visually against a reference screenshot
 
 ```bash

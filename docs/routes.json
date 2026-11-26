@@ -1107,6 +1107,15 @@
         "155",
         "156"
       ]
+    },
+    {
+      "path": "/extras/theme-reveal-toggle",
+      "title": "Theme Reveal Toggle",
+      "layout": "full",
+      "module": "extras",
+      "page": "src/modules/extras/pages/ThemeRevealTogglePage.tsx",
+      "sidebar": "",
+      "screenshots": []
     }
   ],
   "uncaptured": [

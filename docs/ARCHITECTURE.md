@@ -96,6 +96,7 @@ spike-admin-ui-system/
 | `apex-charts` | ApexCharts: line, gradient, area, candlestick, column, doughnut, radialbar (`/charts/*`) | 129–135, 152 |
 | `auth` | Login (side and boxed), forgot password, two steps (side and boxed), error, maintenance, `/l1` (`/auth/*`, blank layout) | 136–143 |
 | `frontend-pages` | Marketing pages without the admin shell: homepage, about, portfolio, blog, blog detail (`/frontend-pages/*`) | 153–156 |
+| `extras` | Extra components that are not in the screenshots, with demo pages: animated light/dark switch (`/extras/theme-reveal-toggle`) | none |
 | *shell* | Settings gear and drawer, header dropdowns (profile, notifications, cart, language, search) (`src/layouts/`) | 144–151 |
 
 Exact routes and screenshots per module: [ROUTES.md](./ROUTES.md) and [SCREENSHOT_INDEX.md](./SCREENSHOT_INDEX.md).
