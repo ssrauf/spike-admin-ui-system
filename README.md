@@ -47,6 +47,10 @@ Treat it as MIT-advertised, keep the attribution, credit WrapPixel, and confirm 
 
 The guide-listed **26 Hugeicons Animated** icons have been pulled from the public shadcn registry and preserved as individual source files in five category folders: [`src/modules/hugeicons-animated/`](src/modules/hugeicons-animated/README.md). The project does not re-create their SVGs. To repeat the exact install, use [`scripts/install-hugeicons-animated.sh`](scripts/install-hugeicons-animated.sh); source and MIT attribution are recorded in [`vendor/hugeicons-animated/ATTRIBUTION.md`](vendor/hugeicons-animated/ATTRIBUTION.md).
 
+## Other source-pulled components
+
+The mindmapcn registry component is preserved in its own module at [`src/modules/mindmapcn/`](src/modules/mindmapcn/README.md). It is upstream's single-file package, not rewritten or split. Its MIT attribution, registry snapshot and compatibility note are in [`vendor/mindmapcn/`](vendor/mindmapcn/ATTRIBUTION.md).
+
 ## Quick start
 
 ```bash
