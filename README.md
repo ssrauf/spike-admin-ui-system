@@ -55,6 +55,8 @@ The full TailwindAdmin React free dashboard source is preserved separately under
 
 The single-file Liquid Glass WebGL2 component is retained from its shadcn registry in [`src/modules/liquid-glass/`](src/modules/liquid-glass/README.md), with its registry snapshot and MIT notice.
 
+The Svelte-only `@sveltecraft/annotate@0.0.2` package is preserved separately from the React app at [`vendor/sveltecraft-annotate/`](vendor/sveltecraft-annotate/ATTRIBUTION.md), including upstream source and npm release files.
+
 ## Quick start
 
 ```bash
