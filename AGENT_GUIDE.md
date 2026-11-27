@@ -33,6 +33,7 @@ Use it to:
 | Images | [docs/IMAGE_SPECIFICATIONS.md](docs/IMAGE_SPECIFICATIONS.md), `docs/image-specs.json` |
 | Folder map and data flow | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) |
 | Per-screen analysis | `src/modules/<module>/README.md` |
+| Find a source-pulled library | `vendor/<name>/CATALOG.md` and `ATTRIBUTION.md`; review `DEPENDENCIES.md` and `USE_CASES.md` when present |
 
 Machine-readable indexes for tools: `docs/routes.json`, `docs/image-specs.json`, `icons/icon-names.json`,
 `reference/modules.json`.
@@ -95,6 +96,8 @@ light/dark mode switch) in `src/components/animated/theme-reveal-toggle/`.
 ### Pull supplied components from their source (do not recreate)
 
 When the user provides a component repository or registry, first retrieve the exact source components. Do not recreate them from screenshots, rewrite them, or combine them into a replacement component. Keep every component as a separate file and preserve its original groups/categories. Use the repository's documented installation method (for example, the shadcn CLI); verify resulting source against upstream if the installer transforms it. Add attribution/licence notes and a directory README with component names and import paths. If the repository is private and cannot be accessed, skip it and tell the user rather than approximating it. Example: `src/modules/hugeicons-animated/`.
+
+For preserved third-party libraries, use the matching `vendor/<name>/CATALOG.md` to locate exact files and their categories, then check its attribution and dependency notes. Do not assume vendor code is compatible with the host MUI stack; keep framework-specific sources isolated unless the user separately requests integration.
 
 ### Verify visually against a reference screenshot
 

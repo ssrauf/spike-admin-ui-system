@@ -23,7 +23,7 @@ It is a guide and a code base to copy from, not a hosted product.
 |---|---|
 | **Reference** | 158 screenshots in [`reference/screenshots/`](reference/screenshots) (lossless WebP), each mapped to the code that rebuilds it in [`docs/SCREENSHOT_INDEX.md`](docs/SCREENSHOT_INDEX.md) |
 | **Pages** | 108 routes in 20 feature modules: [`docs/ROUTES.md`](docs/ROUTES.md) |
-| **Components** | 214 Spike/Materialm UI component files: [`docs/COMPONENT_INDEX.md`](docs/COMPONENT_INDEX.md), plus 26 Hugeicons Animated icons, 14 `shadcn-animated` registry components, and 49 Kumo npm component entrypoints |
+| **Components** | 214 Spike/Materialm UI component files: [`docs/COMPONENT_INDEX.md`](docs/COMPONENT_INDEX.md), plus 26 Hugeicons Animated icons, 14 `shadcn-animated` registry components, 49 Kumo npm entrypoints, and 44 current SmoothUI components with 28 blocks ([catalog](vendor/smoothui/CATALOG.md)) |
 | **Theme** | Measured colour, type, radius, shadow and layout tokens: [`docs/THEME_TOKENS.md`](docs/THEME_TOKENS.md) |
 | **Extra components** | Components added beyond the screenshots, each named and documented: **ThemeRevealToggle** (animated light/dark mode switch with a blob page reveal), see [`docs/COMPONENTS.md`](docs/COMPONENTS.md#extra-components-not-in-the-reference-screenshots) |
 | **Customizer** | Every Settings option and how to add more: [`docs/CUSTOMIZER.md`](docs/CUSTOMIZER.md) |
@@ -64,6 +64,8 @@ The Solid Glass stylesheet, 12 agent components, workspace block, and separate B
 The **shadcn-animated** npm source is preserved as 14 separate registry components plus two support primitives, the upstream registry and shared utility, under [`vendor/shadcn-animated/`](vendor/shadcn-animated/CATALOG.md). Its individual files remain unchanged and MIT attribution is recorded. Tailwind/shadcn dependencies are not installed into the host MUI app; see the [module guide](src/modules/shadcn-animated/README.md).
 
 The official **Cloudflare Kumo** v2.19.1 source package and published npm archive are preserved separately under [`vendor/cloudflare-kumo/`](vendor/cloudflare-kumo/CATALOG.md). Its 49 granular component entrypoints, generated Base UI re-exports, and three CLI blocks are kept as distinct source categories. The [use-case guide](vendor/cloudflare-kumo/USE_CASES.md) gives ecommerce and portfolio scenarios for every entrypoint; the group remains isolated from the host MUI app.
+
+The official MIT-licensed **SmoothUI** package and exact registry responses are preserved separately under [`vendor/smoothui/`](vendor/smoothui/CATALOG.md): the pinned upstream package source, 44 current components, 28 requested block variants, a deprecated AI-input alias, and their registry dependency closure. The catalog records renamed entries and unavailable Matrix Card; [use cases](vendor/smoothui/USE_CASES.md) describe where each current component and block fits. SmoothUI remains source-only and is not wired into the host MUI app.
 
 ## Quick start
 
@@ -110,6 +112,7 @@ Requires Node 20 or newer. Everything (fonts, icons, flags) is bundled, so it al
 ├── reference/screenshots/    the 158 reference screenshots
 ├── public/images/            sample and brand images (see IMAGE_SPECIFICATIONS)
 ├── scripts/                  doc generators and dev/verification tools
+├── vendor/                   pinned third-party source and registry snapshots with catalogs and attribution
 └── src/
     ├── config/theme.config.ts   defaults of every setting, layout constants, brand
     ├── theme/                   tokens (palette, presets, typography) and the MUI theme factory

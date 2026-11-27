@@ -40,6 +40,7 @@ spike-admin-ui-system/
 │   ├── generate-image-specs.mjs  → docs/IMAGE_SPECIFICATIONS.md, image-specs.json/.csv
 │   ├── generate-index-docs.mjs   → docs/ROUTES.md, SCREENSHOT_INDEX.md, COMPONENT_INDEX.md
 │   └── dev/                      verification tools (snap.py, icon_match.py, solar.cjs, shot-geometry.json)
+├── vendor/                       pinned third-party source/registry snapshots, catalogs and attribution
 └── src/
     ├── main.tsx                  entry: providers (Customizer → Theme → i18n → Router)
     ├── App.tsx

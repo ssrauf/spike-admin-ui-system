@@ -1,0 +1,2511 @@
+{
+  "upstream_revision": "e43e6efe86d70cf4f4639264ba1861aabc2ea572",
+  "fetched_on": "2026-11-27",
+  "items": [
+    {
+      "type": "component",
+      "category": "basic-ui",
+      "label": "Basic Accordion",
+      "slug": "basic-accordion",
+      "registry_name": "accordion",
+      "registry_title": "Accordion",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/basic-accordion.json",
+      "registry_json": "vendor/smoothui/registry/component/basic-ui/basic-accordion/registry.json",
+      "sha256": "73be08f9995a80324baafda2aa9bfdf8abff46b2b64c3846b62e07b8106c965f",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react",
+        "motion"
+      ],
+      "registry_dependencies": [],
+      "files": [
+        {
+          "target": "components/smoothui/accordion/index.tsx",
+          "path": "vendor/smoothui/registry/component/basic-ui/basic-accordion/files/components/smoothui/accordion/index.tsx",
+          "sha256": "4bb101d8aeef3a518c856cbe61da867e8efe9619ab817a1ea0c371a8be5e8e7f",
+          "bytes": 4619
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "basic-ui",
+      "label": "Animated Input",
+      "slug": "animated-input",
+      "registry_name": "float-input",
+      "registry_title": "Float Input",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/animated-input.json",
+      "registry_json": "vendor/smoothui/registry/component/basic-ui/animated-input/registry.json",
+      "sha256": "4c6cee1df44c01ce7c9c03745d5b221d7178d84ffb5a184a1ce02b0a3f9b0386",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/float-input/index.tsx",
+          "path": "vendor/smoothui/registry/component/basic-ui/animated-input/files/components/smoothui/float-input/index.tsx",
+          "sha256": "e8ff7e85146f6a10611ce2f884035e155549e708c957c93069c69c2ea3387d3c",
+          "bytes": 3648
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "basic-ui",
+      "label": "Animated Progress Bar",
+      "slug": "animated-progress-bar",
+      "registry_name": "progress",
+      "registry_title": "Progress",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/animated-progress-bar.json",
+      "registry_json": "vendor/smoothui/registry/component/basic-ui/animated-progress-bar/registry.json",
+      "sha256": "b519d81b982214b8ab9b427eee1c49967c5bc02e8bae84bba6f6ed9eb793232d",
+      "dependencies": [
+        "@base-ui/react",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/lib.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/progress/index.tsx",
+          "path": "vendor/smoothui/registry/component/basic-ui/animated-progress-bar/files/components/smoothui/progress/index.tsx",
+          "sha256": "21ffa3933d57dbf928f300d2b22e0e0be9cb48e51d4b625fdb8f2553ce3fcf58",
+          "bytes": 7138
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "basic-ui",
+      "label": "Basic Dropdown",
+      "slug": "basic-dropdown",
+      "registry_name": "dropdown-menu",
+      "registry_title": "Dropdown Menu",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/basic-dropdown.json",
+      "registry_json": "vendor/smoothui/registry/component/basic-ui/basic-dropdown/registry.json",
+      "sha256": "c3a91629d3a9c10c18941291fbef7e9edbfbaa2156c0b5a42100ca025532a4b6",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/lib.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/dropdown-menu/index.tsx",
+          "path": "vendor/smoothui/registry/component/basic-ui/basic-dropdown/files/components/smoothui/dropdown-menu/index.tsx",
+          "sha256": "fd48d53abcce5b4320c681339e56a1a6503485cb8eabedaed61c97c902305ebb",
+          "bytes": 7528
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "basic-ui",
+      "label": "Searchable Dropdown",
+      "slug": "searchable-dropdown",
+      "registry_name": "combobox",
+      "registry_title": "Combobox",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/searchable-dropdown.json",
+      "registry_json": "vendor/smoothui/registry/component/basic-ui/searchable-dropdown/registry.json",
+      "sha256": "1d5785e5c2705296b612db1930af6bc6862b1166ad045f5783bd0d9744627961",
+      "dependencies": [
+        "cmdk",
+        "motion",
+        "lucide-react",
+        "radix-ui"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/combobox/index.tsx",
+          "path": "vendor/smoothui/registry/component/basic-ui/searchable-dropdown/files/components/smoothui/combobox/index.tsx",
+          "sha256": "5332294caf8932df0f838469d53cf299e24f571ad00f7d6b3f7868f4068cc047",
+          "bytes": 11811
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "basic-ui",
+      "label": "Basic Modal",
+      "slug": "basic-modal",
+      "registry_name": "dialog",
+      "registry_title": "Dialog",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/basic-modal.json",
+      "registry_json": "vendor/smoothui/registry/component/basic-ui/basic-modal/registry.json",
+      "sha256": "0bbe70d4c60c5ffba1a123e853fa10aa1b207f36c5558608c05458c369d9fd75",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/lib.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/dialog/index.tsx",
+          "path": "vendor/smoothui/registry/component/basic-ui/basic-modal/files/components/smoothui/dialog/index.tsx",
+          "sha256": "8c3f826a7c66e33e4a7db9ed36a890d2e7188cf898e8504578d384e630530403",
+          "bytes": 17072
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "basic-ui",
+      "label": "Basic Toast",
+      "slug": "basic-toast",
+      "registry_name": "toast",
+      "registry_title": "Toast",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/basic-toast.json",
+      "registry_json": "vendor/smoothui/registry/component/basic-ui/basic-toast/registry.json",
+      "sha256": "ecfcf6d7dbcf42afcb188d3c7470ad13403d11a9e8c6bbcb86260dc5483cdb13",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/lib.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/toast/index.tsx",
+          "path": "vendor/smoothui/registry/component/basic-ui/basic-toast/files/components/smoothui/toast/index.tsx",
+          "sha256": "8d8d7de5f894860234fe23d2e78a33d6e7f42cd16f9d270366e3f7c249eec924",
+          "bytes": 9507
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "basic-ui",
+      "label": "Button",
+      "slug": "smooth-button",
+      "registry_name": "smooth-button",
+      "registry_title": "Smooth Button",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/smooth-button.json",
+      "registry_json": "vendor/smoothui/registry/component/basic-ui/smooth-button/registry.json",
+      "sha256": "7632bc3d76520a8dfab630244e82cea5a6dab17643fbb1979d73abbed21c54e8",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/smooth-button/index.tsx",
+          "path": "vendor/smoothui/registry/component/basic-ui/smooth-button/files/components/smoothui/smooth-button/index.tsx",
+          "sha256": "3833d814f074d23fc91b380c1582c8cc38e32eb667524b23841368d0cdb31742",
+          "bytes": 11242
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "buttons",
+      "label": "Button Copy",
+      "slug": "button-copy",
+      "registry_name": "button-copy",
+      "registry_title": "Button Copy",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/button-copy.json",
+      "registry_json": "vendor/smoothui/registry/component/buttons/button-copy/registry.json",
+      "sha256": "9009fc867a5f8bf3698691df6c1fef6d9c9c51a3d1bc69d727531d091eca076c",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/button-copy/index.tsx",
+          "path": "vendor/smoothui/registry/component/buttons/button-copy/files/components/smoothui/button-copy/index.tsx",
+          "sha256": "990dc251154d8e02f74c3a9545033d6ff580f44e201f82f355801915b9df2f6c",
+          "bytes": 3781
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "buttons",
+      "label": "Clip Corners Button",
+      "slug": "clip-corners-button",
+      "registry_name": "clip-corners-button",
+      "registry_title": "Clip Corners Button",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/clip-corners-button.json",
+      "registry_json": "vendor/smoothui/registry/component/buttons/clip-corners-button/registry.json",
+      "sha256": "c090e45f1b574f8f890547f903effb299a2b35716498354fe31015eb56ec8bb3",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/clip-corners-button/index.tsx",
+          "path": "vendor/smoothui/registry/component/buttons/clip-corners-button/files/components/smoothui/clip-corners-button/index.tsx",
+          "sha256": "9bc2e434d6024e73ba3c302c94611d9b553928e1f70f219d8bb572cdfe6df790",
+          "bytes": 5377
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "buttons",
+      "label": "Dot Morph Button",
+      "slug": "dot-morph-button",
+      "registry_name": "dot-morph-button",
+      "registry_title": "Dot Morph Button",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/dot-morph-button.json",
+      "registry_json": "vendor/smoothui/registry/component/buttons/dot-morph-button/registry.json",
+      "sha256": "ba77e494551e3afb321ac705529cd1c22ef86fd8f5b3b3da7959e47fe0f2e793",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/dot-morph-button/index.tsx",
+          "path": "vendor/smoothui/registry/component/buttons/dot-morph-button/files/components/smoothui/dot-morph-button/index.tsx",
+          "sha256": "da50ccc7ddadcefe330abc181524a5301638510c784955587794af419e5b5702",
+          "bytes": 2277
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "text",
+      "label": "Wave Text",
+      "slug": "wave-text",
+      "registry_name": "wave-text",
+      "registry_title": "Wave Text",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/wave-text.json",
+      "registry_json": "vendor/smoothui/registry/component/text/wave-text/registry.json",
+      "sha256": "980a834a421ea5eb6d836e38773354b70e689762f844b0315d8391215fb72022",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [],
+      "files": [
+        {
+          "target": "components/smoothui/wave-text/index.tsx",
+          "path": "vendor/smoothui/registry/component/text/wave-text/files/components/smoothui/wave-text/index.tsx",
+          "sha256": "b019b27cd687e0c819c6abb79f651ec94b2f51b28f7f9fe19b424d1bc8290c60",
+          "bytes": 1384
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "text",
+      "label": "Reveal Text",
+      "slug": "reveal-text",
+      "registry_name": "reveal-text",
+      "registry_title": "Reveal Text",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/reveal-text.json",
+      "registry_json": "vendor/smoothui/registry/component/text/reveal-text/registry.json",
+      "sha256": "5eba03ba3430ca4bb0899a4a5a4069f4413f480e26326f4babe6e49947def883",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [],
+      "files": [
+        {
+          "target": "components/smoothui/reveal-text/index.tsx",
+          "path": "vendor/smoothui/registry/component/text/reveal-text/files/components/smoothui/reveal-text/index.tsx",
+          "sha256": "052a78c1a84797d7f71cca20073d291ac3f7100170756eb0f540f427c9800542",
+          "bytes": 1508
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "text",
+      "label": "Typewriter Text",
+      "slug": "typewriter-text",
+      "registry_name": "typewriter-text",
+      "registry_title": "Typewriter Text",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/typewriter-text.json",
+      "registry_json": "vendor/smoothui/registry/component/text/typewriter-text/registry.json",
+      "sha256": "df0576d304086945bb050c324936a0cb3ba79d4cdd0cf91ec9a495a7eb26515b",
+      "dependencies": [],
+      "registry_dependencies": [],
+      "files": [
+        {
+          "target": "components/smoothui/typewriter-text/index.tsx",
+          "path": "vendor/smoothui/registry/component/text/typewriter-text/files/components/smoothui/typewriter-text/index.tsx",
+          "sha256": "a2ef64cf088a63b19e4f94ab2b5d36ff3d0844de08b6cb6ca1b0d4a0461f20f8",
+          "bytes": 1944
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "text",
+      "label": "Scramble Hover",
+      "slug": "scramble-hover",
+      "registry_name": "scramble-hover",
+      "registry_title": "Scramble Hover",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/scramble-hover.json",
+      "registry_json": "vendor/smoothui/registry/component/text/scramble-hover/registry.json",
+      "sha256": "8803822d91c97c7b1f20964f3e14105b0c93be0806d4ba4d67c6b8c6ccba6995",
+      "dependencies": [],
+      "registry_dependencies": [],
+      "files": [
+        {
+          "target": "components/smoothui/scramble-hover/index.tsx",
+          "path": "vendor/smoothui/registry/component/text/scramble-hover/files/components/smoothui/scramble-hover/index.tsx",
+          "sha256": "db53bd60abab3317e036bd2ccf3a38c00695de69011cb17ee13d0600bb4f3e88",
+          "bytes": 3194
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "text",
+      "label": "Scroll Reveal Paragraph",
+      "slug": "scroll-reveal-paragraph",
+      "registry_name": "scroll-reveal-paragraph",
+      "registry_title": "Scroll Reveal Paragraph",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/scroll-reveal-paragraph.json",
+      "registry_json": "vendor/smoothui/registry/component/text/scroll-reveal-paragraph/registry.json",
+      "sha256": "c203b1ebde56d24439a3c61c82d49e41c39dd25c09d6d419d2b6bf8fcec2b7aa",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [],
+      "files": [
+        {
+          "target": "components/smoothui/scroll-reveal-paragraph/index.tsx",
+          "path": "vendor/smoothui/registry/component/text/scroll-reveal-paragraph/files/components/smoothui/scroll-reveal-paragraph/index.tsx",
+          "sha256": "00ff8054ad5abe66fea1ef6aaa0be8714400d744c25ca23e035af78e932d0ec0",
+          "bytes": 1756
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "ai",
+      "label": "AI Branch",
+      "slug": "ai-branch",
+      "registry_name": "ai-branch",
+      "registry_title": "Ai Branch",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/ai-branch.json",
+      "registry_json": "vendor/smoothui/registry/component/ai/ai-branch/registry.json",
+      "sha256": "716f474333befbc109b4de6c1b0855caca43dc0ce3a3ea8ef6113dec533ca948",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registry_dependencies": [],
+      "files": [
+        {
+          "target": "components/smoothui/ai-branch/index.tsx",
+          "path": "vendor/smoothui/registry/component/ai/ai-branch/files/components/smoothui/ai-branch/index.tsx",
+          "sha256": "8949b7d3c0a5be7ebfa659d7a5918bd63aa5b2507c92721cb685897412c91239",
+          "bytes": 13225
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "ai",
+      "label": "AI Input (deprecated alias to Morph Surface; not an AI input component)",
+      "slug": "ai-input",
+      "registry_name": "ai-input",
+      "registry_title": "Ai Input",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/ai-input.json",
+      "registry_json": "vendor/smoothui/registry/component/ai/ai-input/registry.json",
+      "sha256": "0d99ae4c2bf33e88606d4fdb15800b21a5c71bd0a9385c5fd5dcb92b33d91dcd",
+      "dependencies": [],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/morph-surface.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/ai-input/index.tsx",
+          "path": "vendor/smoothui/registry/component/ai/ai-input/files/components/smoothui/ai-input/index.tsx",
+          "sha256": "080bc1210e92ea002661c12204306345382829c4dc45dffad1d28c4280011970",
+          "bytes": 582
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "ai",
+      "label": "AI Prompt Input (current AI input component)",
+      "slug": "ai-prompt-input",
+      "registry_name": "ai-prompt-input",
+      "registry_title": "Ai Prompt Input",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/ai-prompt-input.json",
+      "registry_json": "vendor/smoothui/registry/component/ai/ai-prompt-input/registry.json",
+      "sha256": "cbd10470461819be9b38cb1ee39ce4fe9f542fc7459fed0f30af50faf257af41",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/ai-core.json",
+        "https://smoothui.dev/r/smooth-button.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/ai-prompt-input/index.tsx",
+          "path": "vendor/smoothui/registry/component/ai/ai-prompt-input/files/components/smoothui/ai-prompt-input/index.tsx",
+          "sha256": "d576a16c6d80dc174963d873c643759531bbcce844f1f966eeb22fc7d0c00601",
+          "bytes": 13233
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Animated OTP Input",
+      "slug": "animated-otp-input",
+      "registry_name": "otp-slots",
+      "registry_title": "Otp Slots",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/animated-otp-input.json",
+      "registry_json": "vendor/smoothui/registry/component/other/animated-otp-input/registry.json",
+      "sha256": "6d05b0974df12f3601e450196848616d292c389640b41833c5e9ce2c05f2af86",
+      "dependencies": [
+        "motion",
+        "lucide-react",
+        "input-otp"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/otp-slots/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/animated-otp-input/files/components/smoothui/otp-slots/index.tsx",
+          "sha256": "53b0acf82a6b509735cdab46c99195708c68624753a53a51df4ab219ba99875e",
+          "bytes": 8355
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Animated Tags",
+      "slug": "animated-tags",
+      "registry_name": "animated-tags",
+      "registry_title": "Animated Tags",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/animated-tags.json",
+      "registry_json": "vendor/smoothui/registry/component/other/animated-tags/registry.json",
+      "sha256": "653007c9a466c37877ada9ddc9afd6ad01287a99f9c6ae2ed880d3383681f403",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/animated-tags/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/animated-tags/files/components/smoothui/animated-tags/index.tsx",
+          "sha256": "f09fb7effa5eaea1c7d2c0b4c6509fe896a3de885dfef571a7cef9a87106e2bf",
+          "bytes": 4587
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "App Download Stack",
+      "slug": "app-download-stack",
+      "registry_name": "app-download-stack",
+      "registry_title": "App Download Stack",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/app-download-stack.json",
+      "registry_json": "vendor/smoothui/registry/component/other/app-download-stack/registry.json",
+      "sha256": "7ba3227204e70cd3c54c90b3cbe4f51fad014a2f955660c4cd0f60b1464d1bff",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json",
+        "https://smoothui.dev/r/lib.json",
+        "https://smoothui.dev/r/data.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/app-download-stack/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/app-download-stack/files/components/smoothui/app-download-stack/index.tsx",
+          "sha256": "ff18c5ddcd860ddb4f0108dc723631b0dbb184120e39543a490d23b89aa391c4",
+          "bytes": 15082
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Apple Invites",
+      "slug": "apple-invites",
+      "registry_name": "apple-invites",
+      "registry_title": "Apple Invites",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/apple-invites.json",
+      "registry_json": "vendor/smoothui/registry/component/other/apple-invites/registry.json",
+      "sha256": "f343723e21bf2f3cf87253275a304e2ca8ea8f99c94171c0d89d75b5cbe13314",
+      "dependencies": [
+        "motion",
+        "lucide-react",
+        "popmotion"
+      ],
+      "registry_dependencies": [],
+      "files": [
+        {
+          "target": "components/smoothui/apple-invites/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/apple-invites/files/components/smoothui/apple-invites/index.tsx",
+          "sha256": "07772109a647c310b69ee826624cae4a42191a799fe9d1f95a8d8e92665e8186",
+          "bytes": 15322
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Contribution Graph",
+      "slug": "contribution-graph",
+      "registry_name": "contribution-graph",
+      "registry_title": "Contribution Graph",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/contribution-graph.json",
+      "registry_json": "vendor/smoothui/registry/component/other/contribution-graph/registry.json",
+      "sha256": "40d6c8f8c1ff9360342345a11e3363ab3d1e735e7c4dad16f9557ca5a476ceef",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/contribution-graph/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/contribution-graph/files/components/smoothui/contribution-graph/index.tsx",
+          "sha256": "5b25c5d86a2772f10e6e39588fd5bb91010d2c10f68a573ad04b074af4fade5f",
+          "bytes": 11532
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Cursor Follow",
+      "slug": "cursor-follow",
+      "registry_name": "cursor-follow",
+      "registry_title": "Cursor Follow",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/cursor-follow.json",
+      "registry_json": "vendor/smoothui/registry/component/other/cursor-follow/registry.json",
+      "sha256": "a9db906cd4c66e483559d22640b22781e4cddf41ca6f0b3ff9bde7fa01f1897f",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/cursor-follow/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/cursor-follow/files/components/smoothui/cursor-follow/index.tsx",
+          "sha256": "c0329d8e8d65e30b1615d2f4efc0395c60b4287420dbbb7a45b4e8380e0a3423",
+          "bytes": 6629
+        },
+        {
+          "target": "components/smoothui/cursor-follow/use-cursor-position.tsx",
+          "path": "vendor/smoothui/registry/component/other/cursor-follow/files/components/smoothui/cursor-follow/use-cursor-position.tsx",
+          "sha256": "3d5010a0f74bdd39afebec936b88f6ee63abb0ee6f7e4d7ad9a4c76e5e045d61",
+          "bytes": 450
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Dynamic Island",
+      "slug": "dynamic-island",
+      "registry_name": "dynamic-island",
+      "registry_title": "Dynamic Island",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/dynamic-island.json",
+      "registry_json": "vendor/smoothui/registry/component/other/dynamic-island/registry.json",
+      "sha256": "aca0704e2c15e3fdd98173231254de626b5634386504a4ed815fed37662bc799",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/lib.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/dynamic-island/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/dynamic-island/files/components/smoothui/dynamic-island/index.tsx",
+          "sha256": "06475acdd7b5db022ed0604d9b33118adffcc0fb8e49c10edc7378c48a7ae8bf",
+          "bytes": 9119
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Expandable Cards",
+      "slug": "expandable-cards",
+      "registry_name": "expandable-cards",
+      "registry_title": "Expandable Cards",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/expandable-cards.json",
+      "registry_json": "vendor/smoothui/registry/component/other/expandable-cards/registry.json",
+      "sha256": "5b9d90dfb68a17b5d294c810b69dbf3f84a25172ff1c559cdb71483cd5b1ff2d",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registry_dependencies": [],
+      "files": [
+        {
+          "target": "components/smoothui/expandable-cards/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/expandable-cards/files/components/smoothui/expandable-cards/index.tsx",
+          "sha256": "38983c5d87f797ebff9292fd96370836cc89d692408dea1cfd4c01547fae6d56",
+          "bytes": 8568
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Figma Comment",
+      "slug": "figma-comment",
+      "registry_name": "figma-comment",
+      "registry_title": "Figma Comment",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/figma-comment.json",
+      "registry_json": "vendor/smoothui/registry/component/other/figma-comment/registry.json",
+      "sha256": "350d97c98f0001167d5fda577bddd45ec0beacb98c64bb28ceeec62fa04f2e2c",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/avatar.json",
+        "https://smoothui.dev/r/data.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/figma-comment/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/figma-comment/files/components/smoothui/figma-comment/index.tsx",
+          "sha256": "40f41371ce8e8ee1b5b6b175034de55ce97261731f574e9ae66c862a5544d50b",
+          "bytes": 8596
+        },
+        {
+          "target": "components/smoothui/figma-comment/use-click-outside.tsx",
+          "path": "vendor/smoothui/registry/component/other/figma-comment/files/components/smoothui/figma-comment/use-click-outside.tsx",
+          "sha256": "2854c45009f72343e4727ebaa7a632dcf1a13f75c4e7c48aac725acf15d6118b",
+          "bytes": 1073
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Glow Hover Cards",
+      "slug": "glow-hover-card",
+      "registry_name": "glow-hover-card",
+      "registry_title": "Glow Hover Card",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/glow-hover-card.json",
+      "registry_json": "vendor/smoothui/registry/component/other/glow-hover-card/registry.json",
+      "sha256": "91cce8668b7ede7f7336a52ce7e10b0f54f59069c7cd3fbcfc0c517e7089e209",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/glow-hover-card/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/glow-hover-card/files/components/smoothui/glow-hover-card/index.tsx",
+          "sha256": "62338c2415eb7be95a1f68eb65df9483d98bf5c18d97a5775b2844c88adcb1fb",
+          "bytes": 8478
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "GitHub Stars Animation",
+      "slug": "github-stars-animation",
+      "registry_name": "github-stars-animation",
+      "registry_title": "Github Stars Animation",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/github-stars-animation.json",
+      "registry_json": "vendor/smoothui/registry/component/other/github-stars-animation/registry.json",
+      "sha256": "49486bad455e77793d5a10882e4b58ba897f19cb436325f9928d25345628330f",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registry_dependencies": [],
+      "files": [
+        {
+          "target": "components/smoothui/github-stars-animation/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/github-stars-animation/files/components/smoothui/github-stars-animation/index.tsx",
+          "sha256": "94b26d1bf2860ab716d17b2d275fdc1b9da6b2bd9e1ab69544889e27ef5ce311",
+          "bytes": 8405
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Image Metadata Preview",
+      "slug": "image-metadata-preview",
+      "registry_name": "image-metadata-preview",
+      "registry_title": "Image Metadata Preview",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/image-metadata-preview.json",
+      "registry_json": "vendor/smoothui/registry/component/other/image-metadata-preview/registry.json",
+      "sha256": "80c0f52af74f0320700628f6e0238aa2d0673ad37083e7811cb4d91c4264f747",
+      "dependencies": [
+        "motion",
+        "lucide-react",
+        "react-use-measure"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/image-metadata-preview/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/image-metadata-preview/files/components/smoothui/image-metadata-preview/index.tsx",
+          "sha256": "d47e670c7ee5afadf73bf77c076c1a3df43539f234fc5f15a769a4c2f62498f7",
+          "bytes": 6884
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Infinite Slider",
+      "slug": "infinite-slider",
+      "registry_name": "infinite-slider",
+      "registry_title": "Infinite Slider",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/infinite-slider.json",
+      "registry_json": "vendor/smoothui/registry/component/other/infinite-slider/registry.json",
+      "sha256": "b26c924f08bafa7ede2edf7ed438641c923620c55cf0887ab457ac4d714e3c6a",
+      "dependencies": [
+        "motion",
+        "react-use-measure"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/lib.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/infinite-slider/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/infinite-slider/files/components/smoothui/infinite-slider/index.tsx",
+          "sha256": "5576cf35ed95a0585a47750cf0ebeaedce13ffdfb1c3118a71db2a65b4d060ee",
+          "bytes": 3317
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Interactive Image Selector",
+      "slug": "interactive-image-selector",
+      "registry_name": "interactive-image-selector",
+      "registry_title": "Interactive Image Selector",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/interactive-image-selector.json",
+      "registry_json": "vendor/smoothui/registry/component/other/interactive-image-selector/registry.json",
+      "sha256": "b34bc8fcdff5cbe77eabf865240e8fcc89bb5c78f5bcfa1f5626586118089071",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/interactive-image-selector/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/interactive-image-selector/files/components/smoothui/interactive-image-selector/index.tsx",
+          "sha256": "6aca69f3cf070eda84e4da18543375cbd366eef305d5e7fc7f7b14f4d1a2cb7f",
+          "bytes": 9824
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Job Listing Component",
+      "slug": "job-listing-component",
+      "registry_name": "job-listing-component",
+      "registry_title": "Job Listing Component",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/job-listing-component.json",
+      "registry_json": "vendor/smoothui/registry/component/other/job-listing-component/registry.json",
+      "sha256": "f4dfd1e9846458ad2e9003839fcf9455498f5f6afcc9ddc5e53167c26e9a7d30",
+      "dependencies": [
+        "motion",
+        "usehooks-ts"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/job-listing-component/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/job-listing-component/files/components/smoothui/job-listing-component/index.tsx",
+          "sha256": "0735640c1fe1abb0cc404229b8ff61506b79cbcbf76efc323c46a0c5cb7e24ef",
+          "bytes": 12184
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Number Flow",
+      "slug": "number-flow",
+      "registry_name": "number-flow",
+      "registry_title": "Number Flow",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/number-flow.json",
+      "registry_json": "vendor/smoothui/registry/component/other/number-flow/registry.json",
+      "sha256": "a4bc64cf1f2066da7d42b943876f94879906ce5c1d45563b18113fcff46c4f21",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/number-flow/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/number-flow/files/components/smoothui/number-flow/index.tsx",
+          "sha256": "5a343f45cc0150c895b93574fc048894b750ffd9681128d7c767c75e47abdee6",
+          "bytes": 7909
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Phototab",
+      "slug": "phototab",
+      "registry_name": "phototab",
+      "registry_title": "Phototab",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/phototab.json",
+      "registry_json": "vendor/smoothui/registry/component/other/phototab/registry.json",
+      "sha256": "808b1f630212580bbab429500fb29399dac5d63eefafa51410a122b0b928a45b",
+      "dependencies": [
+        "motion",
+        "@radix-ui/react-tabs"
+      ],
+      "registry_dependencies": [],
+      "files": [
+        {
+          "target": "components/smoothui/phototab/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/phototab/files/components/smoothui/phototab/index.tsx",
+          "sha256": "4d1ffc1e97b74f7d47e6b764cd1a978eeb2d27ff6cd095d6087f71bef142ebda",
+          "bytes": 5655
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Power Off Slide",
+      "slug": "power-off-slide",
+      "registry_name": "power-off-slide",
+      "registry_title": "Power Off Slide",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/power-off-slide.json",
+      "registry_json": "vendor/smoothui/registry/component/other/power-off-slide/registry.json",
+      "sha256": "d9aecb43f7ab0411a71cc3c04063c67d69a62c4d70ed82f0c3c611df169c5a60",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registry_dependencies": [],
+      "files": [
+        {
+          "target": "components/smoothui/power-off-slide/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/power-off-slide/files/components/smoothui/power-off-slide/index.tsx",
+          "sha256": "418af5c70996d51d37904594be3d74b7161726487fb3b48b4b970bc32e90e6d0",
+          "bytes": 3567
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Price Flow",
+      "slug": "price-flow",
+      "registry_name": "price-flow",
+      "registry_title": "Price Flow",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/price-flow.json",
+      "registry_json": "vendor/smoothui/registry/component/other/price-flow/registry.json",
+      "sha256": "94daf35f4a31d69a168cf49285c05c756f174f58851f7c86d9202119a9235712",
+      "dependencies": [],
+      "registry_dependencies": [],
+      "files": [
+        {
+          "target": "components/smoothui/price-flow/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/price-flow/files/components/smoothui/price-flow/index.tsx",
+          "sha256": "56159dcd31f3b680cc9c21db7533a5f9c87a3f3a08d33ae31dc574d9f936709f",
+          "bytes": 3685
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Rich Popover",
+      "slug": "rich-popover",
+      "registry_name": "rich-popover",
+      "registry_title": "Rich Popover",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/rich-popover.json",
+      "registry_json": "vendor/smoothui/registry/component/other/rich-popover/registry.json",
+      "sha256": "18220ca1288d5bac8695a13883c000046d31b3fe9e1e82276ff518899a66510a",
+      "dependencies": [
+        "motion",
+        "lucide-react",
+        "@radix-ui/react-popover"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/rich-popover/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/rich-popover/files/components/smoothui/rich-popover/index.tsx",
+          "sha256": "097c76941742afd9639329e394fa64a50a1295b6d67767a60d6d97f769b92029",
+          "bytes": 5672
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Reviews Carousel",
+      "slug": "reviews-carousel",
+      "registry_name": "reviews-carousel",
+      "registry_title": "Reviews Carousel",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/reviews-carousel.json",
+      "registry_json": "vendor/smoothui/registry/component/other/reviews-carousel/registry.json",
+      "sha256": "76eae8a7d20556bfd6586f4bee85e538cbd967572e240421abe2b5eb6fc73158",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/reviews-carousel/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/reviews-carousel/files/components/smoothui/reviews-carousel/index.tsx",
+          "sha256": "2c046e6942dc4f4771d34ca2043b6540b8c70a094287bd23595af76a666ce615",
+          "bytes": 8194
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Siri Orb",
+      "slug": "siri-orb",
+      "registry_name": "siri-orb",
+      "registry_title": "Siri Orb",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/siri-orb.json",
+      "registry_json": "vendor/smoothui/registry/component/other/siri-orb/registry.json",
+      "sha256": "75680d8f0e90665ada5751cbb7aa898d061b72076896eb33e152b26237dc0c66",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/ai-core.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/siri-orb/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/siri-orb/files/components/smoothui/siri-orb/index.tsx",
+          "sha256": "560cf3300197952ac6004bb134ec4f79c36f7452ef22c4e134b5b7921208a7dd",
+          "bytes": 14531
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Social Selector",
+      "slug": "social-selector",
+      "registry_name": "social-selector",
+      "registry_title": "Social Selector",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/social-selector.json",
+      "registry_json": "vendor/smoothui/registry/component/other/social-selector/registry.json",
+      "sha256": "34b6abce4c29be796d048e2e227bc9df090a3f13dc2610bd25ae8e657ee143e7",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [],
+      "files": [
+        {
+          "target": "components/smoothui/social-selector/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/social-selector/files/components/smoothui/social-selector/index.tsx",
+          "sha256": "75abec04013a63de8e02ad1d67e5eaebdaffc18883d44d3a9a00775aff87799f",
+          "bytes": 7384
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Scrollable Card Stack",
+      "slug": "scrollable-card-stack",
+      "registry_name": "scrollable-card-stack",
+      "registry_title": "Scrollable Card Stack",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/scrollable-card-stack.json",
+      "registry_json": "vendor/smoothui/registry/component/other/scrollable-card-stack/registry.json",
+      "sha256": "79fc5f9e435f64926e39cbc9edfc2b28899c6ebb23daff6a0c93a62ea8621653",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/scrollable-card-stack/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/scrollable-card-stack/files/components/smoothui/scrollable-card-stack/index.tsx",
+          "sha256": "73ebd637355bf280059e7820427bd6073844220d47a25ef78996a329d38baf02",
+          "bytes": 16835
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "Switchboard Card",
+      "slug": "switchboard-card",
+      "registry_name": "switchboard-card",
+      "registry_title": "Switchboard Card",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/switchboard-card.json",
+      "registry_json": "vendor/smoothui/registry/component/other/switchboard-card/registry.json",
+      "sha256": "5f4a936a495b295c1a15a3df3c587fe44526d9c9ea9c6abf101cca5b6fc08540",
+      "dependencies": [],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/switchboard-card/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/switchboard-card/files/components/smoothui/switchboard-card/index.tsx",
+          "sha256": "a5060399dd0c238d538c1bee4d088a8065a2f42f9276fe028fdaba488ffd3e6e",
+          "bytes": 10486
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "component",
+      "category": "other",
+      "label": "User Account Avatar",
+      "slug": "user-account-avatar",
+      "registry_name": "user-account-avatar",
+      "registry_title": "User Account Avatar",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/user-account-avatar.json",
+      "registry_json": "vendor/smoothui/registry/component/other/user-account-avatar/registry.json",
+      "sha256": "7a39223b4b34080e9a30af9ec272e5df7fefea3b1d66f023a4ad34371d29d817",
+      "dependencies": [
+        "motion",
+        "lucide-react",
+        "@radix-ui/react-popover"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/user-account-avatar/index.tsx",
+          "path": "vendor/smoothui/registry/component/other/user-account-avatar/files/components/smoothui/user-account-avatar/index.tsx",
+          "sha256": "2e404c787cd3b4dfdcb9105b55eda92e19c394fc4a6afc723a09eedfac301073",
+          "bytes": 11230
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "faqs",
+      "label": "faq-1",
+      "slug": "faq-1",
+      "registry_name": "faq-1",
+      "registry_title": "Faq 1",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/faq-1.json",
+      "registry_json": "vendor/smoothui/registry/block/faqs/faq-1/registry.json",
+      "sha256": "63c7d5169cd2a901b2dc9c7709589716b345def38235cbef29bfde954d1c7046",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/faq-1/index.tsx",
+          "path": "vendor/smoothui/registry/block/faqs/faq-1/files/components/smoothui/faq-1/index.tsx",
+          "sha256": "164272f585c333652e90a881452d10b92d394857f66e1ecf9ad58f73b5e053c2",
+          "bytes": 8890
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "faqs",
+      "label": "faq-2",
+      "slug": "faq-2",
+      "registry_name": "faq-2",
+      "registry_title": "Faq 2",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/faq-2.json",
+      "registry_json": "vendor/smoothui/registry/block/faqs/faq-2/registry.json",
+      "sha256": "e626e556e70ebaedef5e63a8913f72989b765ae7ec7953d720a3b1c94b162a33",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/accordion.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/faq-2/index.tsx",
+          "path": "vendor/smoothui/registry/block/faqs/faq-2/files/components/smoothui/faq-2/index.tsx",
+          "sha256": "291a785f283ca0db7b2bc7cc3948cc6972f9220f3ff561307cdc8b945d4ba901",
+          "bytes": 5460
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "faqs",
+      "label": "faq-3",
+      "slug": "faq-3",
+      "registry_name": "faq-3",
+      "registry_title": "Faq 3",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/faq-3.json",
+      "registry_json": "vendor/smoothui/registry/block/faqs/faq-3/registry.json",
+      "sha256": "ef2668a5eb62d02b8a0cf1cf43f2f29fb910fc390926a0b9b7f9f6e684749f1d",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/accordion.json",
+        "https://smoothui.dev/r/field.json",
+        "https://smoothui.dev/r/input.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/faq-3/index.tsx",
+          "path": "vendor/smoothui/registry/block/faqs/faq-3/files/components/smoothui/faq-3/index.tsx",
+          "sha256": "41dd92525a416f7ba420eec5419fa6a3e82727efe187fb9723ead859b0f31aad",
+          "bytes": 6119
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "faqs",
+      "label": "faq-4",
+      "slug": "faq-4",
+      "registry_name": "faq-4",
+      "registry_title": "Faq 4",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/faq-4.json",
+      "registry_json": "vendor/smoothui/registry/block/faqs/faq-4/registry.json",
+      "sha256": "7951f2f325cfc833cba065ec77cfdc63d7432e125fb7bff4fb11954d95bb8a67",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/accordion.json",
+        "https://smoothui.dev/r/tabs.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/faq-4/index.tsx",
+          "path": "vendor/smoothui/registry/block/faqs/faq-4/files/components/smoothui/faq-4/index.tsx",
+          "sha256": "5b8b6c8e040bd3694fbe1b47dc4c84fae7a7c04bfbbbf5a1be110f8db7aa41d5",
+          "bytes": 7040
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "footer",
+      "label": "footer-1",
+      "slug": "footer-1",
+      "registry_name": "footer-1",
+      "registry_title": "Footer 1",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/footer-1.json",
+      "registry_json": "vendor/smoothui/registry/block/footer/footer-1/registry.json",
+      "sha256": "99352a1dea8dab161f403c66bc6df9aac0890cf724cd765daf4dfaeca7d9012e",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/footer-1/index.tsx",
+          "path": "vendor/smoothui/registry/block/footer/footer-1/files/components/smoothui/footer-1/index.tsx",
+          "sha256": "434da652f97087f9feaead1d6b5152cbbb4f33265fba031dfd4870d4b0882eb2",
+          "bytes": 14818
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "footer",
+      "label": "footer-2",
+      "slug": "footer-2",
+      "registry_name": "footer-2",
+      "registry_title": "Footer 2",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/footer-2.json",
+      "registry_json": "vendor/smoothui/registry/block/footer/footer-2/registry.json",
+      "sha256": "637c7be8c985c2fa7d63a7e32f3fbd6f1351ffb8073595dd5178156124f8c28c",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json",
+        "https://smoothui.dev/r/shared.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/footer-2/index.tsx",
+          "path": "vendor/smoothui/registry/block/footer/footer-2/files/components/smoothui/footer-2/index.tsx",
+          "sha256": "7536be25fc508bf8bde1579103ce6eb18e7870739a5a656c4a0f1c6f1b19f6c3",
+          "bytes": 18598
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "footer",
+      "label": "footer-3",
+      "slug": "footer-3",
+      "registry_name": "footer-3",
+      "registry_title": "Footer 3",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/footer-3.json",
+      "registry_json": "vendor/smoothui/registry/block/footer/footer-3/registry.json",
+      "sha256": "fa324805f31d8ca50cb388325f6f7c71c697fef432eb5cb651bbbd857ad27190",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json",
+        "https://smoothui.dev/r/shared.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/footer-3/index.tsx",
+          "path": "vendor/smoothui/registry/block/footer/footer-3/files/components/smoothui/footer-3/index.tsx",
+          "sha256": "86c231e5ccc53be1ae48493c17eacb64ba8afc3dca296b76c42f81cfb549d874",
+          "bytes": 7247
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "footer",
+      "label": "footer-4",
+      "slug": "footer-4",
+      "registry_name": "footer-4",
+      "registry_title": "Footer 4",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/footer-4.json",
+      "registry_json": "vendor/smoothui/registry/block/footer/footer-4/registry.json",
+      "sha256": "f7ff848d01e2727cd64d61684aad8bc62d07d3e5637144be8a6c443795410dd7",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/footer-4/index.tsx",
+          "path": "vendor/smoothui/registry/block/footer/footer-4/files/components/smoothui/footer-4/index.tsx",
+          "sha256": "4dd05de5231349f096e7db53ab222253143be52c81c1e618b9d7882ab8c81dc0",
+          "bytes": 3720
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "hero",
+      "label": "header-1",
+      "slug": "header-1",
+      "registry_name": "header-1",
+      "registry_title": "Header 1",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/header-1.json",
+      "registry_json": "vendor/smoothui/registry/block/hero/header-1/registry.json",
+      "sha256": "3dd063c9a1fe54044a22af08356f2189657e926221cca02cef97caa3b38c992e",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json",
+        "https://smoothui.dev/r/shared.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/header-1/index.tsx",
+          "path": "vendor/smoothui/registry/block/hero/header-1/files/components/smoothui/header-1/index.tsx",
+          "sha256": "927f03e5731fe68e20221cf55288345a394487116ed66abc6bad34e7693c80a1",
+          "bytes": 5521
+        },
+        {
+          "target": "components/smoothui/header-1/hero-grid.module.css",
+          "path": "vendor/smoothui/registry/block/hero/header-1/files/components/smoothui/header-1/hero-grid.module.css",
+          "sha256": "91f68e607ba4824c83b7bc240f7549c400b86ce9a15ba829e630263e5017582b",
+          "bytes": 1473
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "hero",
+      "label": "header-2",
+      "slug": "header-2",
+      "registry_name": "header-2",
+      "registry_title": "Header 2",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/header-2.json",
+      "registry_json": "vendor/smoothui/registry/block/hero/header-2/registry.json",
+      "sha256": "954090c14a40c069c12769cfad671ed2fdd68b06cb07642ab9843a82ba761796",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json",
+        "https://smoothui.dev/r/shared.json",
+        "https://smoothui.dev/r/data.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/header-2/index.tsx",
+          "path": "vendor/smoothui/registry/block/hero/header-2/files/components/smoothui/header-2/index.tsx",
+          "sha256": "284bad3ce060e6478b48838ea56b121f98996b38c8618a21fea284d04915d6c0",
+          "bytes": 12454
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "hero",
+      "label": "header-3",
+      "slug": "header-3",
+      "registry_name": "header-3",
+      "registry_title": "Header 3",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/header-3.json",
+      "registry_json": "vendor/smoothui/registry/block/hero/header-3/registry.json",
+      "sha256": "b00197488dd3348ae7418241ddba9e537682bf68dcf4847365acd0b3858acec1",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/avatar.json",
+        "https://smoothui.dev/r/smooth-button.json",
+        "https://smoothui.dev/r/shared.json",
+        "https://smoothui.dev/r/data.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/header-3/index.tsx",
+          "path": "vendor/smoothui/registry/block/hero/header-3/files/components/smoothui/header-3/index.tsx",
+          "sha256": "4fbd898df2733c56f3d7fe6fd7fc06cdcb5044d218b9ce0ea45f3d988c06cd83",
+          "bytes": 6831
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "hero",
+      "label": "header-4",
+      "slug": "header-4",
+      "registry_name": "header-4",
+      "registry_title": "Header 4",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/header-4.json",
+      "registry_json": "vendor/smoothui/registry/block/hero/header-4/registry.json",
+      "sha256": "dd1afc02454d2da2e563efa56ac0b3fe4f7bf5af57da20fa4c5cf6e64eb76299",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json",
+        "https://smoothui.dev/r/shared.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/header-4/index.tsx",
+          "path": "vendor/smoothui/registry/block/hero/header-4/files/components/smoothui/header-4/index.tsx",
+          "sha256": "008225f3c4d4dcabba7f4bdc7533dd1e2f31ec77ca2f4e130229ab942994d374",
+          "bytes": 4152
+        },
+        {
+          "target": "components/smoothui/header-4/hero-grid.module.css",
+          "path": "vendor/smoothui/registry/block/hero/header-4/files/components/smoothui/header-4/hero-grid.module.css",
+          "sha256": "4f1401272a3490494164d975fedacaabbd7dd1c84bca62f1a9769f155e297bb1",
+          "bytes": 2993
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "hero",
+      "label": "header-5",
+      "slug": "header-5",
+      "registry_name": "header-5",
+      "registry_title": "Header 5",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/header-5.json",
+      "registry_json": "vendor/smoothui/registry/block/hero/header-5/registry.json",
+      "sha256": "62d9db41d4e8c63f581d0f0f51eee3b491442ea98f72bb7be43bf22a8a904122",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/header-5/index.tsx",
+          "path": "vendor/smoothui/registry/block/hero/header-5/files/components/smoothui/header-5/index.tsx",
+          "sha256": "73fb7ff77c574b9433c9ad17446fc71eace80fb46db46c76ae54570a1947e13c",
+          "bytes": 3978
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "hero",
+      "label": "header-6",
+      "slug": "header-6",
+      "registry_name": "header-6",
+      "registry_title": "Header 6",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/header-6.json",
+      "registry_json": "vendor/smoothui/registry/block/hero/header-6/registry.json",
+      "sha256": "b7658553ac5d8bd59865093119061869f0430d88126c6379cb5d266fb794be1e",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [],
+      "files": [
+        {
+          "target": "components/smoothui/header-6/index.tsx",
+          "path": "vendor/smoothui/registry/block/hero/header-6/files/components/smoothui/header-6/index.tsx",
+          "sha256": "4e1cd0585fde626ed0ca8a966e6f6f29a40dd82adf3263874903a2426f7c7435",
+          "bytes": 2041
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "logo-clouds",
+      "label": "logo-cloud-1",
+      "slug": "logo-cloud-1",
+      "registry_name": "logo-cloud-1",
+      "registry_title": "Logo Cloud 1",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/logo-cloud-1.json",
+      "registry_json": "vendor/smoothui/registry/block/logo-clouds/logo-cloud-1/registry.json",
+      "sha256": "11795394c98023d12afd1ce501f1757cc462bc019ec2038bb0689821b0c5e7ef",
+      "dependencies": [],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/shared.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/logo-cloud-1/index.tsx",
+          "path": "vendor/smoothui/registry/block/logo-clouds/logo-cloud-1/files/components/smoothui/logo-cloud-1/index.tsx",
+          "sha256": "3c4056dd7b6ff9ad0f78f99762f547128abe9ba08e9a3e96962a615532775dff",
+          "bytes": 1604
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "logo-clouds",
+      "label": "logo-cloud-2",
+      "slug": "logo-cloud-2",
+      "registry_name": "logo-cloud-2",
+      "registry_title": "Logo Cloud 2",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/logo-cloud-2.json",
+      "registry_json": "vendor/smoothui/registry/block/logo-clouds/logo-cloud-2/registry.json",
+      "sha256": "d3876859a0bafb24a912c79a121be9ec2b129e7022a37724143db7fe195c831a",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/shared.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/logo-cloud-2/index.tsx",
+          "path": "vendor/smoothui/registry/block/logo-clouds/logo-cloud-2/files/components/smoothui/logo-cloud-2/index.tsx",
+          "sha256": "260e99cea308d555e37d603e64ba2c8f755cde8e6e71c7b586cbdb84f0643f80",
+          "bytes": 7937
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "logo-clouds",
+      "label": "logo-cloud-3",
+      "slug": "logo-cloud-3",
+      "registry_name": "logo-cloud-3",
+      "registry_title": "Logo Cloud 3",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/logo-cloud-3.json",
+      "registry_json": "vendor/smoothui/registry/block/logo-clouds/logo-cloud-3/registry.json",
+      "sha256": "6d9a62f02dbb08deb7b411c45cb0097bc31fa6afbffe36b6c591620b4634124a",
+      "dependencies": [],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/shared.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/logo-cloud-3/index.tsx",
+          "path": "vendor/smoothui/registry/block/logo-clouds/logo-cloud-3/files/components/smoothui/logo-cloud-3/index.tsx",
+          "sha256": "c08fc71a2e91d8db6ad9d6e7901f4e0e79a98c180f54cce470384a46569dd847",
+          "bytes": 3923
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "logo-clouds",
+      "label": "logo-cloud-4",
+      "slug": "logo-cloud-4",
+      "registry_name": "logo-cloud-4",
+      "registry_title": "Logo Cloud 4",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/logo-cloud-4.json",
+      "registry_json": "vendor/smoothui/registry/block/logo-clouds/logo-cloud-4/registry.json",
+      "sha256": "5f34ee50176032454bfa6ba5d67e90e0bba15f71557c9d6a15a2303319399781",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/shared.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/logo-cloud-4/index.tsx",
+          "path": "vendor/smoothui/registry/block/logo-clouds/logo-cloud-4/files/components/smoothui/logo-cloud-4/index.tsx",
+          "sha256": "59f9ff7d2d162a9fef3eee1ac17f001ed68ab54f2c7a8734329df4386c955b50",
+          "bytes": 5398
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "pricing",
+      "label": "pricing-1",
+      "slug": "pricing-1",
+      "registry_name": "pricing-1",
+      "registry_title": "Pricing 1",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/pricing-1.json",
+      "registry_json": "vendor/smoothui/registry/block/pricing/pricing-1/registry.json",
+      "sha256": "e508867c5cdb60eca8a27b97d62c0ee14446965a1f5a601b2b249eec871a231b",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json",
+        "https://smoothui.dev/r/toggle-group.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/pricing-1/index.tsx",
+          "path": "vendor/smoothui/registry/block/pricing/pricing-1/files/components/smoothui/pricing-1/index.tsx",
+          "sha256": "852865bb3014ae118253c2ea16a48577b1ac3df11d79fe6bd40ae9cc22633eec",
+          "bytes": 9989
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "pricing",
+      "label": "pricing-2",
+      "slug": "pricing-2",
+      "registry_name": "pricing-2",
+      "registry_title": "Pricing 2",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/pricing-2.json",
+      "registry_json": "vendor/smoothui/registry/block/pricing/pricing-2/registry.json",
+      "sha256": "0f9ed49e2afd32b7b2cf30262c26a3056cada2de0ba93180968afdc443a50328",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json",
+        "https://smoothui.dev/r/toggle-group.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/pricing-2/index.tsx",
+          "path": "vendor/smoothui/registry/block/pricing/pricing-2/files/components/smoothui/pricing-2/index.tsx",
+          "sha256": "a7bb852ee40d42b448f3b137b8329b20e56fde92879070454130a93bbfa73d6a",
+          "bytes": 18306
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "pricing",
+      "label": "pricing-3",
+      "slug": "pricing-3",
+      "registry_name": "pricing-3",
+      "registry_title": "Pricing 3",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/pricing-3.json",
+      "registry_json": "vendor/smoothui/registry/block/pricing/pricing-3/registry.json",
+      "sha256": "fb63a469c0fb4f45e16df9dc55a4ea68957ad36bc677be16256759f16029ba3b",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json",
+        "https://smoothui.dev/r/toggle-group.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/pricing-3/index.tsx",
+          "path": "vendor/smoothui/registry/block/pricing/pricing-3/files/components/smoothui/pricing-3/index.tsx",
+          "sha256": "2ad5dfc7e9813eb52c66ff1d8fc98e26e317e49f38a1b6fba00674c38d7cb057",
+          "bytes": 14248
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "stats",
+      "label": "stats-1",
+      "slug": "stats-1",
+      "registry_name": "stats-1",
+      "registry_title": "Stats 1",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/stats-1.json",
+      "registry_json": "vendor/smoothui/registry/block/stats/stats-1/registry.json",
+      "sha256": "e6c2e45d4887031c5bc792658d7b1f5f99cf0ed046dea62053ee1cf201867b76",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/stats-1/index.tsx",
+          "path": "vendor/smoothui/registry/block/stats/stats-1/files/components/smoothui/stats-1/index.tsx",
+          "sha256": "e444956a6f30ae6d9ba24393c5b8314d813022e5594a97f29326c18cfb2d9585",
+          "bytes": 4253
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "stats",
+      "label": "stats-2",
+      "slug": "stats-2",
+      "registry_name": "stats-2",
+      "registry_title": "Stats 2",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/stats-2.json",
+      "registry_json": "vendor/smoothui/registry/block/stats/stats-2/registry.json",
+      "sha256": "be70ab3ae79c7ac4a03e92bb3cea6a7518b1df5540b78bda0d10487a766d5524",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/stats-2/index.tsx",
+          "path": "vendor/smoothui/registry/block/stats/stats-2/files/components/smoothui/stats-2/index.tsx",
+          "sha256": "3fbe802b9897312ee4735eb02c4b9163916bcfab2c112b365337fff80ab84d3b",
+          "bytes": 7967
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "team-sections",
+      "label": "team-1",
+      "slug": "team-1",
+      "registry_name": "team-1",
+      "registry_title": "Team 1",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/team-1.json",
+      "registry_json": "vendor/smoothui/registry/block/team-sections/team-1/registry.json",
+      "sha256": "78e156418ba872f7540643ea28e53dccc6fe9421e15348184bb8589bbe9db5f8",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/data.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/team-1/index.tsx",
+          "path": "vendor/smoothui/registry/block/team-sections/team-1/files/components/smoothui/team-1/index.tsx",
+          "sha256": "874ab513f12f0fe7c08e382889566f6ec65907f97ec677071e578b83f4775834",
+          "bytes": 4980
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "team-sections",
+      "label": "team-2",
+      "slug": "team-2",
+      "registry_name": "team-2",
+      "registry_title": "Team 2",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/team-2.json",
+      "registry_json": "vendor/smoothui/registry/block/team-sections/team-2/registry.json",
+      "sha256": "81fc54073bad9cf2d0a0b31d3e66f7395bcb018b9012bad9fb4c8977ef094336",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json",
+        "https://smoothui.dev/r/data.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/team-2/index.tsx",
+          "path": "vendor/smoothui/registry/block/team-sections/team-2/files/components/smoothui/team-2/index.tsx",
+          "sha256": "42af625f1151277aa3341b8a00f83cc9a3642461eea04def170f075e7a3ae0c8",
+          "bytes": 8179
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "testimonials",
+      "label": "testimonials-1",
+      "slug": "testimonials-1",
+      "registry_name": "testimonials-1",
+      "registry_title": "Testimonials 1",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/testimonials-1.json",
+      "registry_json": "vendor/smoothui/registry/block/testimonials/testimonials-1/registry.json",
+      "sha256": "48d05e92ec8702f08d7e4e859018785253f292e66bf3f8175bb1747ab33c2484",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/data.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/testimonials-1/index.tsx",
+          "path": "vendor/smoothui/registry/block/testimonials/testimonials-1/files/components/smoothui/testimonials-1/index.tsx",
+          "sha256": "a8d968cbdbacc64ff8baa6ed9a7a356f6d510f4813e236a73a1db2f644e3dc6a",
+          "bytes": 6640
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "testimonials",
+      "label": "testimonials-2",
+      "slug": "testimonials-2",
+      "registry_name": "testimonials-2",
+      "registry_title": "Testimonials 2",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/testimonials-2.json",
+      "registry_json": "vendor/smoothui/registry/block/testimonials/testimonials-2/registry.json",
+      "sha256": "41caddbc3451eac77ac8055590a6223730848723d0dc643ac5425e3b1936d773",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/avatar.json",
+        "https://smoothui.dev/r/smooth-button.json",
+        "https://smoothui.dev/r/data.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/testimonials-2/index.tsx",
+          "path": "vendor/smoothui/registry/block/testimonials/testimonials-2/files/components/smoothui/testimonials-2/index.tsx",
+          "sha256": "f5820cbdfe0589e4e475ae9715ff0912b34a5b3b9a1b0b63ec20b1ba08607969",
+          "bytes": 10192
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "block",
+      "category": "testimonials",
+      "label": "testimonials-3",
+      "slug": "testimonials-3",
+      "registry_name": "testimonials-3",
+      "registry_title": "Testimonials 3",
+      "registry_type": "registry:block",
+      "registry_url": "https://smoothui.dev/r/testimonials-3.json",
+      "registry_json": "vendor/smoothui/registry/block/testimonials/testimonials-3/registry.json",
+      "sha256": "6361f3f613f8ce1a7eba386a6a3ed46ccf91db3539d6e0f407716c5f7b6a4d49",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/avatar.json",
+        "https://smoothui.dev/r/data.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/testimonials-3/index.tsx",
+          "path": "vendor/smoothui/registry/block/testimonials/testimonials-3/files/components/smoothui/testimonials-3/index.tsx",
+          "sha256": "38d7c09a8c8118a9191f0feb73a05f59ce5fefde384e2860a07db2d5cea33920",
+          "bytes": 7332
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "dependency",
+      "category": "shared-support",
+      "label": "SmoothUI Tokens",
+      "slug": "tokens",
+      "registry_name": "tokens",
+      "registry_title": "SmoothUI Tokens",
+      "registry_type": "registry:theme",
+      "registry_url": "https://smoothui.dev/r/tokens.json",
+      "registry_json": "vendor/smoothui/registry/dependencies/tokens/registry.json",
+      "sha256": "80e0cdb8a08a20a4165ad5bd57cc37ec242c38dd5eec0422e54a222fe1a535be",
+      "dependencies": [],
+      "registry_dependencies": [],
+      "files": [],
+      "has_css": true
+    },
+    {
+      "type": "dependency",
+      "category": "shared-support",
+      "label": "Lib",
+      "slug": "lib",
+      "registry_name": "lib",
+      "registry_title": "Lib",
+      "registry_type": "registry:lib",
+      "registry_url": "https://smoothui.dev/r/lib.json",
+      "registry_json": "vendor/smoothui/registry/dependencies/lib/registry.json",
+      "sha256": "bec72665ab7d68d3855d72bf4de5e23a7decfac3717d108213bfbe63e520d7d3",
+      "dependencies": [],
+      "registry_dependencies": [],
+      "files": [
+        {
+          "target": "components/smoothui/lib/animation.ts",
+          "path": "vendor/smoothui/registry/dependencies/lib/files/components/smoothui/lib/animation.ts",
+          "sha256": "f3f79efc17ae941a53754d99534649f04c0c18c9b6dbf7b811159a797b4e1528",
+          "bytes": 4492
+        },
+        {
+          "target": "components/smoothui/lib/springs.ts",
+          "path": "vendor/smoothui/registry/dependencies/lib/files/components/smoothui/lib/springs.ts",
+          "sha256": "1f1cf62d0fdf38a2b5869586c2be20a3383cab97241e80eb8af096d213896ae0",
+          "bytes": 1177
+        },
+        {
+          "target": "components/smoothui/lib/use-fluid-hover.ts",
+          "path": "vendor/smoothui/registry/dependencies/lib/files/components/smoothui/lib/use-fluid-hover.ts",
+          "sha256": "817aaa55fdc4cb05ed1177ed38a10c991d67f2a73d0152b0832fe7a95790f09b",
+          "bytes": 14315
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "dependency",
+      "category": "shared-support",
+      "label": "Morph Surface",
+      "slug": "morph-surface",
+      "registry_name": "morph-surface",
+      "registry_title": "Morph Surface",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/morph-surface.json",
+      "registry_json": "vendor/smoothui/registry/dependencies/morph-surface/registry.json",
+      "sha256": "9f3b354fbb32f3d9cfa46d082794012f6568ad6abf8d954618addcdb967b35b1",
+      "dependencies": [
+        "class-variance-authority",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json",
+        "https://smoothui.dev/r/siri-orb.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/morph-surface/index.tsx",
+          "path": "vendor/smoothui/registry/dependencies/morph-surface/files/components/smoothui/morph-surface/index.tsx",
+          "sha256": "c21e3ae497748438c29d051473b1473eecbaea9dd2a5770c6f07d4489db86c93",
+          "bytes": 9118
+        },
+        {
+          "target": "components/smoothui/morph-surface/use-click-outside.tsx",
+          "path": "vendor/smoothui/registry/dependencies/morph-surface/files/components/smoothui/morph-surface/use-click-outside.tsx",
+          "sha256": "bc3f0b98f6c00969dc334bf5e20bbf380a7f99c468c48e39df6b673f8e8f4f07",
+          "bytes": 1073
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "dependency",
+      "category": "shared-support",
+      "label": "Ai Core",
+      "slug": "ai-core",
+      "registry_name": "ai-core",
+      "registry_title": "Ai Core",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/ai-core.json",
+      "registry_json": "vendor/smoothui/registry/dependencies/ai-core/registry.json",
+      "sha256": "0d89de7071c7da6e06fc325b65a247a8ff4e3ee8ba2b85c576bda4b9a1398c18",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [],
+      "files": [
+        {
+          "target": "components/smoothui/ai-core/index.tsx",
+          "path": "vendor/smoothui/registry/dependencies/ai-core/files/components/smoothui/ai-core/index.tsx",
+          "sha256": "28b7020d185b0b013aff8e1e3075c282bc80550615ac1d757e054a978dcd7416",
+          "bytes": 11469
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "dependency",
+      "category": "shared-support",
+      "label": "Data",
+      "slug": "data",
+      "registry_name": "data",
+      "registry_title": "Data",
+      "registry_type": "registry:lib",
+      "registry_url": "https://smoothui.dev/r/data.json",
+      "registry_json": "vendor/smoothui/registry/dependencies/data/registry.json",
+      "sha256": "118a0cf80776e85678db5534c41a0a9f91ba2c1643520d7cbf57e25dd1fef402",
+      "dependencies": [],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/morph-toggle.json"
+      ],
+      "files": [
+        {
+          "target": "lib/smoothui-data/app-icons.ts",
+          "path": "vendor/smoothui/registry/dependencies/data/files/lib/smoothui-data/app-icons.ts",
+          "sha256": "4f6e29fe4abc77dbff7a3654b31e473f65365a055ed3abf8d345f6a45c9257da",
+          "bytes": 9498
+        },
+        {
+          "target": "lib/smoothui-data/cast.ts",
+          "path": "vendor/smoothui/registry/dependencies/data/files/lib/smoothui-data/cast.ts",
+          "sha256": "966624f932bfc453d909ff5f6e329aaf70be830681de4be402ed52ff825d1153",
+          "bytes": 20390
+        },
+        {
+          "target": "lib/smoothui-data/component-meta.ts",
+          "path": "vendor/smoothui/registry/dependencies/data/files/lib/smoothui-data/component-meta.ts",
+          "sha256": "037ef5603f5fa09df46088eceaae26d55fdee8d7fd959af9f6cc9353a9873abc",
+          "bytes": 5368
+        },
+        {
+          "target": "lib/smoothui-data/index.ts",
+          "path": "vendor/smoothui/registry/dependencies/data/files/lib/smoothui-data/index.ts",
+          "sha256": "31b3f38c5db66a183008a5f3e079d4a0c054f79909133bbcdf856129afdb4947",
+          "bytes": 7054
+        },
+        {
+          "target": "lib/smoothui-data/people.ts",
+          "path": "vendor/smoothui/registry/dependencies/data/files/lib/smoothui-data/people.ts",
+          "sha256": "e8c2bfb4746116400463804465fa40aa6acb6cb968cd49366399561b969c24aa",
+          "bytes": 8838
+        },
+        {
+          "target": "lib/smoothui-data/products.ts",
+          "path": "vendor/smoothui/registry/dependencies/data/files/lib/smoothui-data/products.ts",
+          "sha256": "8dab7ea8c2103740e500b9d93660f926087c236dbacc828cdc736983ed8c9338",
+          "bytes": 636
+        },
+        {
+          "target": "lib/smoothui-data/scenes.ts",
+          "path": "vendor/smoothui/registry/dependencies/data/files/lib/smoothui-data/scenes.ts",
+          "sha256": "ad6df5afbd7b63c2da9a9ca80db1b3001913b20325b39241f08a40919da0475b",
+          "bytes": 8548
+        },
+        {
+          "target": "lib/smoothui-data/smoothui-schema.ts",
+          "path": "vendor/smoothui/registry/dependencies/data/files/lib/smoothui-data/smoothui-schema.ts",
+          "sha256": "8eea9565cc5a51fab92ac5db4402efe6644d216fa56cb1875d986b8a23d23358",
+          "bytes": 6236
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "dependency",
+      "category": "shared-support",
+      "label": "Avatar",
+      "slug": "avatar",
+      "registry_name": "avatar",
+      "registry_title": "Avatar",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/avatar.json",
+      "registry_json": "vendor/smoothui/registry/dependencies/avatar/registry.json",
+      "sha256": "a4d95a07140aeaf237033431f92ec3d0fc60ac7095961445b9f476ce4aa172f2",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registry_dependencies": [],
+      "files": [
+        {
+          "target": "components/smoothui/avatar/index.tsx",
+          "path": "vendor/smoothui/registry/dependencies/avatar/files/components/smoothui/avatar/index.tsx",
+          "sha256": "4e4106aebc79e0988a39f931ab922081c574ef46f0954419f4c8d5eaeb0665aa",
+          "bytes": 6778
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "dependency",
+      "category": "shared-support",
+      "label": "Accordion",
+      "slug": "accordion",
+      "registry_name": "accordion",
+      "registry_title": "Accordion",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/accordion.json",
+      "registry_json": "vendor/smoothui/registry/dependencies/accordion/registry.json",
+      "sha256": "73be08f9995a80324baafda2aa9bfdf8abff46b2b64c3846b62e07b8106c965f",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react",
+        "motion"
+      ],
+      "registry_dependencies": [],
+      "files": [
+        {
+          "target": "components/smoothui/accordion/index.tsx",
+          "path": "vendor/smoothui/registry/dependencies/accordion/files/components/smoothui/accordion/index.tsx",
+          "sha256": "4bb101d8aeef3a518c856cbe61da867e8efe9619ab817a1ea0c371a8be5e8e7f",
+          "bytes": 4619
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "dependency",
+      "category": "shared-support",
+      "label": "Field",
+      "slug": "field",
+      "registry_name": "field",
+      "registry_title": "Field",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/field.json",
+      "registry_json": "vendor/smoothui/registry/dependencies/field/registry.json",
+      "sha256": "20eb9e26f2dfe55aa22a6c64ad1d722adf49f4b54724170c8cf85f34bbdb6107",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/field/index.tsx",
+          "path": "vendor/smoothui/registry/dependencies/field/files/components/smoothui/field/index.tsx",
+          "sha256": "90523a34225c20dc7488bc61d1922cfa06ebc56181fbaf2514f56c7c5216ac90",
+          "bytes": 2343
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "dependency",
+      "category": "shared-support",
+      "label": "Input",
+      "slug": "input",
+      "registry_name": "input",
+      "registry_title": "Input",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/input.json",
+      "registry_json": "vendor/smoothui/registry/dependencies/input/registry.json",
+      "sha256": "4495d2aee70c6063b8d6fe6b60d148f2baae9250f20e96b4bec689e9bc6ec189",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/input/index.tsx",
+          "path": "vendor/smoothui/registry/dependencies/input/files/components/smoothui/input/index.tsx",
+          "sha256": "b706f3672989708aa44736e1bf63b4cc39c43d5511dae39ddcebe06eb1bf883d",
+          "bytes": 1337
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "dependency",
+      "category": "shared-support",
+      "label": "Tabs",
+      "slug": "tabs",
+      "registry_name": "tabs",
+      "registry_title": "Tabs",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/tabs.json",
+      "registry_json": "vendor/smoothui/registry/dependencies/tabs/registry.json",
+      "sha256": "406e9d8e577df152e30d31ca24d687e6f8eebb7f87331bcd2ef450d4964d71b9",
+      "dependencies": [
+        "@base-ui/react",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/tabs/index.tsx",
+          "path": "vendor/smoothui/registry/dependencies/tabs/files/components/smoothui/tabs/index.tsx",
+          "sha256": "ccbeae81084064bc4c9657685566f2db1d747a90b9f9dfe3b7b18064df93c317",
+          "bytes": 6087
+        },
+        {
+          "target": "components/smoothui/tabs/use-active-tab-indicator.ts",
+          "path": "vendor/smoothui/registry/dependencies/tabs/files/components/smoothui/tabs/use-active-tab-indicator.ts",
+          "sha256": "084bea86fd61390e990672379b812f0b4ef08ec0acb99c52a346435ffd0f831c",
+          "bytes": 3800
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "dependency",
+      "category": "shared-support",
+      "label": "Shared",
+      "slug": "shared",
+      "registry_name": "shared",
+      "registry_title": "Shared",
+      "registry_type": "registry:component",
+      "registry_url": "https://smoothui.dev/r/shared.json",
+      "registry_json": "vendor/smoothui/registry/dependencies/shared/registry.json",
+      "sha256": "7d8525c21575c6bd1a7454e75993231fbeabd16b3378d8335a0d227cad3cf92e",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/smooth-button.json",
+        "https://smoothui.dev/r/field.json",
+        "https://smoothui.dev/r/input.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/shared/animated-group.tsx",
+          "path": "vendor/smoothui/registry/dependencies/shared/files/components/smoothui/shared/animated-group.tsx",
+          "sha256": "638ca9504d70042d69c090f100cfb0a62b02dbbf12a06b00d7cff8b0b15ac292",
+          "bytes": 3703
+        },
+        {
+          "target": "components/smoothui/shared/animated-text.tsx",
+          "path": "vendor/smoothui/registry/dependencies/shared/files/components/smoothui/shared/animated-text.tsx",
+          "sha256": "7a7bf885c45a52dd29d72028b1abad0500125c683154a19fd2df044fc1850676",
+          "bytes": 1192
+        },
+        {
+          "target": "components/smoothui/shared/hero-header.tsx",
+          "path": "vendor/smoothui/registry/dependencies/shared/files/components/smoothui/shared/hero-header.tsx",
+          "sha256": "db564464d9f64ba1462b023700a8f402a186748600e14a44cb9afbd21b4ddff2",
+          "bytes": 10985
+        },
+        {
+          "target": "components/smoothui/shared/index.ts",
+          "path": "vendor/smoothui/registry/dependencies/shared/files/components/smoothui/shared/index.ts",
+          "sha256": "e23436349e38bd71cdbb4271edf7d220e235d01d0f82c42ab13d2d403a11e885",
+          "bytes": 483
+        },
+        {
+          "target": "components/smoothui/shared/logos.tsx",
+          "path": "vendor/smoothui/registry/dependencies/shared/files/components/smoothui/shared/logos.tsx",
+          "sha256": "3ac273a5515604e6a8789fa522758b934fdf5cd12c4262e02d707e67c3cd92e3",
+          "bytes": 102951
+        },
+        {
+          "target": "components/smoothui/shared/newsletter-form.tsx",
+          "path": "vendor/smoothui/registry/dependencies/shared/files/components/smoothui/shared/newsletter-form.tsx",
+          "sha256": "d7207946db717e45255d301c07ccda307a28185807d8d6b9eda637b3fabe3abb",
+          "bytes": 3203
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "dependency",
+      "category": "shared-support",
+      "label": "Toggle Group",
+      "slug": "toggle-group",
+      "registry_name": "toggle-group",
+      "registry_title": "Toggle Group",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/toggle-group.json",
+      "registry_json": "vendor/smoothui/registry/dependencies/toggle-group/registry.json",
+      "sha256": "60f672c3cd176eeb10e7443b2c26ae2d6be02078c616f72e0e088f7797ecf584",
+      "dependencies": [
+        "@base-ui/react",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/toggle.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/toggle-group/index.tsx",
+          "path": "vendor/smoothui/registry/dependencies/toggle-group/files/components/smoothui/toggle-group/index.tsx",
+          "sha256": "0be04c410577d340d272c2c273adca7f19b4167e5b886f8cfd173ee976045ce9",
+          "bytes": 2043
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "dependency",
+      "category": "shared-support",
+      "label": "Morph Toggle",
+      "slug": "morph-toggle",
+      "registry_name": "morph-toggle",
+      "registry_title": "Morph Toggle",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/morph-toggle.json",
+      "registry_json": "vendor/smoothui/registry/dependencies/morph-toggle/registry.json",
+      "sha256": "1a03ba580d91a7ef5ce09f29dcd1b8a5a32a26caa63f0b1bd44557608dafc474",
+      "dependencies": [
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/morph-toggle/index.tsx",
+          "path": "vendor/smoothui/registry/dependencies/morph-toggle/files/components/smoothui/morph-toggle/index.tsx",
+          "sha256": "b42e145b9ce4eac7258f61aa6e2fad12f664081fe506e077f4cb2786ac15cb5e",
+          "bytes": 4988
+        }
+      ],
+      "has_css": false
+    },
+    {
+      "type": "dependency",
+      "category": "shared-support",
+      "label": "Toggle",
+      "slug": "toggle",
+      "registry_name": "toggle",
+      "registry_title": "Toggle",
+      "registry_type": "registry:ui",
+      "registry_url": "https://smoothui.dev/r/toggle.json",
+      "registry_json": "vendor/smoothui/registry/dependencies/toggle/registry.json",
+      "sha256": "2022d6e7385f664aa5a872b40744754d0f08d44ffb7962cb0d94cf824849188a",
+      "dependencies": [
+        "@base-ui/react",
+        "motion"
+      ],
+      "registry_dependencies": [
+        "https://smoothui.dev/r/lib.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "files": [
+        {
+          "target": "components/smoothui/toggle/index.tsx",
+          "path": "vendor/smoothui/registry/dependencies/toggle/files/components/smoothui/toggle/index.tsx",
+          "sha256": "cfb587c9cbbbc8691cf5d7d3233e1ecd1ac5430609a2c7b68c4b85da2dbac63c",
+          "bytes": 3231
+        }
+      ],
+      "has_css": false
+    }
+  ]
+}
