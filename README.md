@@ -57,6 +57,8 @@ The single-file Liquid Glass WebGL2 component is retained from its shadcn regist
 
 The Svelte-only `@sveltecraft/annotate@0.0.2` package is preserved separately from the React app at [`vendor/sveltecraft-annotate/`](vendor/sveltecraft-annotate/ATTRIBUTION.md), including upstream source and npm release files.
 
+The free Snapcn registry is preserved as 63 separate Remotion component files plus its 3 shared UI entries in [`vendor/snapcn/`](vendor/snapcn/CATALOG.md), with a category catalog and MIT attribution.
+
 ## Quick start
 
 ```bash
