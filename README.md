@@ -23,7 +23,7 @@ It is a guide and a code base to copy from, not a hosted product.
 |---|---|
 | **Reference** | 158 screenshots in [`reference/screenshots/`](reference/screenshots) (lossless WebP), each mapped to the code that rebuilds it in [`docs/SCREENSHOT_INDEX.md`](docs/SCREENSHOT_INDEX.md) |
 | **Pages** | 108 routes in 20 feature modules: [`docs/ROUTES.md`](docs/ROUTES.md) |
-| **Components** | 214 Spike/Materialm UI component files: [`docs/COMPONENT_INDEX.md`](docs/COMPONENT_INDEX.md), plus 26 separate source-pulled animated icon components |
+| **Components** | 214 Spike/Materialm UI component files: [`docs/COMPONENT_INDEX.md`](docs/COMPONENT_INDEX.md), plus the 26 source-pulled Hugeicons Animated icons and 14 `shadcn-animated` registry components (with two separate support primitives) |
 | **Theme** | Measured colour, type, radius, shadow and layout tokens: [`docs/THEME_TOKENS.md`](docs/THEME_TOKENS.md) |
 | **Extra components** | Components added beyond the screenshots, each named and documented: **ThemeRevealToggle** (animated light/dark mode switch with a blob page reveal), see [`docs/COMPONENTS.md`](docs/COMPONENTS.md#extra-components-not-in-the-reference-screenshots) |
 | **Customizer** | Every Settings option and how to add more: [`docs/CUSTOMIZER.md`](docs/CUSTOMIZER.md) |
@@ -60,6 +60,8 @@ The Svelte-only `@sveltecraft/annotate@0.0.2` package is preserved separately fr
 The free Snapcn registry is preserved as 63 separate Remotion component files plus its 3 shared UI entries in [`vendor/snapcn/`](vendor/snapcn/CATALOG.md), with a category catalog and MIT attribution.
 
 The Solid Glass stylesheet, 12 agent components, workspace block, and separate Base Nova source references are organized under [`vendor/solid-glass/`](vendor/solid-glass/CATALOG.md), with their MIT license notices.
+
+The **shadcn-animated** npm source is preserved as 14 separate registry components plus two support primitives, the upstream registry and shared utility, under [`vendor/shadcn-animated/`](vendor/shadcn-animated/CATALOG.md). Its individual files remain unchanged and MIT attribution is recorded. Tailwind/shadcn dependencies are not installed into the host MUI app; see the [module guide](src/modules/shadcn-animated/README.md).
 
 ## Quick start
 
