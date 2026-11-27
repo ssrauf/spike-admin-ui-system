@@ -38,9 +38,9 @@ spike-admin-ui-system/
 │   ├── build-solar-subset.mjs    bundles the Solar icons used in src/ (also a Vite plugin)
 │   ├── generate-icon-catalog.mjs → icons/
 │   ├── generate-image-specs.mjs  → docs/IMAGE_SPECIFICATIONS.md, image-specs.json/.csv
-│   ├── generate-index-docs.mjs   → docs/ROUTES.md, SCREENSHOT_INDEX.md, COMPONENT_INDEX.md
+│   ├── generate-index-docs.mjs → docs/ROUTES.md, SCREENSHOT_INDEX.md, COMPONENT_INDEX.md
 │   └── dev/                      verification tools (snap.py, icon_match.py, solar.cjs, shot-geometry.json)
-├── vendor/                       pinned third-party source/registry snapshots, catalogs and attribution
+├── vendor/                       pinned third-party source/registry snapshots, catalogs and attribution, including the isolated Cooked-folio app
 └── src/
     ├── main.tsx                  entry: providers (Customizer → Theme → i18n → Router)
     ├── App.tsx

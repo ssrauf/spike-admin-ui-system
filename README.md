@@ -47,7 +47,7 @@ Treat it as MIT-advertised, keep the attribution, credit WrapPixel, and confirm 
 
 The guide-listed **26 Hugeicons Animated** icons have been pulled from the public shadcn registry and preserved as individual source files in five category folders: [`src/modules/hugeicons-animated/`](src/modules/hugeicons-animated/README.md). The project does not re-create their SVGs. To repeat the exact install, use [`scripts/install-hugeicons-animated.sh`](scripts/install-hugeicons-animated.sh); source and MIT attribution are recorded in [`vendor/hugeicons-animated/ATTRIBUTION.md`](vendor/hugeicons-animated/ATTRIBUTION.md).
 
-## Other source-pulled components
+## Other source-pulled components and projects
 
 The mindmapcn registry component is preserved in its own module at [`src/modules/mindmapcn/`](src/modules/mindmapcn/README.md). It is upstream's single-file package, not rewritten or split. Its MIT attribution, registry snapshot and compatibility note are in [`vendor/mindmapcn/`](vendor/mindmapcn/ATTRIBUTION.md).
 
@@ -66,6 +66,8 @@ The **shadcn-animated** npm source is preserved as 14 separate registry componen
 The official **Cloudflare Kumo** v2.19.1 source package and published npm archive are preserved separately under [`vendor/cloudflare-kumo/`](vendor/cloudflare-kumo/CATALOG.md). Its 49 granular component entrypoints, generated Base UI re-exports, and three CLI blocks are kept as distinct source categories. The [use-case guide](vendor/cloudflare-kumo/USE_CASES.md) gives ecommerce and portfolio scenarios for every entrypoint; the group remains isolated from the host MUI app.
 
 The official MIT-licensed **SmoothUI** package and exact registry responses are preserved separately under [`vendor/smoothui/`](vendor/smoothui/CATALOG.md): the pinned upstream package source, 44 current components, 28 requested block variants, a deprecated AI-input alias, and their registry dependency closure. The catalog records renamed entries and unavailable Matrix Card; [use cases](vendor/smoothui/USE_CASES.md) describe where each current component and block fits. SmoothUI remains source-only and is not wired into the host MUI app.
+
+The complete **Cooked-folio** developer-portfolio project is preserved as an exact 94-file upstream snapshot in [`vendor/cooked-folio/`](vendor/cooked-folio/CATALOG.md). It is an independent MIT-licensed Next.js/Tailwind app, not a component port or part of the host MUI build; see its [attribution](vendor/cooked-folio/ATTRIBUTION.md), [dependencies and environment requirements](vendor/cooked-folio/DEPENDENCIES.md), and [use cases](vendor/cooked-folio/USE_CASES.md).
 
 ## Quick start
 
