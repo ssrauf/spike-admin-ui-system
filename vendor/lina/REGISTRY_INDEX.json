@@ -1,0 +1,75 @@
+{
+  "source_repository": "https://github.com/SameerJS6/lina",
+  "pinned_commit": "6c1934820003c6289dd603ea9bceb0de066c8489",
+  "license": "MIT (exact upstream license preserved at upstream-metadata/LICENSE)",
+  "variants": [
+    {
+      "name": "lina-radix",
+      "title": "Radix Adaptive Scroll Area",
+      "type": "registry:ui",
+      "registry_url": "https://lina.sameer.sh/r/lina-radix.json",
+      "manifest_path": "radix/registry.json",
+      "manifest_bytes": 9915,
+      "manifest_sha256": "937856f91ae1813f17cee6efb7c1c5f056f3f3ef0afc762e2669080604a5c8a3",
+      "dependencies": [
+        "@radix-ui/react-scroll-area"
+      ],
+      "dev_dependencies": [
+        "tw-animate-css"
+      ],
+      "files": [
+        {
+          "registry_path": "registry/radix-ui/scroll-area.tsx",
+          "local_path": "radix/files/registry/radix-ui/scroll-area.tsx",
+          "bytes": 7769,
+          "sha256": "87cd54b71e745b62868ed459bb03a494deeae3c64d926e941c4c8080d4e49f17",
+          "matches_pinned_repository_after_newline_normalization": true,
+          "registry_newline_style": "CRLF"
+        },
+        {
+          "registry_path": "hooks/use-has-primary-touch.tsx",
+          "local_path": "radix/files/hooks/use-has-primary-touch.tsx",
+          "bytes": 851,
+          "sha256": "a0f1e24a9971a3ab80d7de262b16e4f7f378cd0a5b56ed4a7b897a40a965d288",
+          "matches_pinned_repository_after_newline_normalization": true,
+          "registry_newline_style": "CRLF"
+        }
+      ]
+    },
+    {
+      "name": "lina-base",
+      "title": "Base UI Adaptive Scroll Area",
+      "type": "registry:ui",
+      "registry_url": "https://lina.sameer.sh/r/lina-base.json",
+      "manifest_path": "base/registry.json",
+      "manifest_bytes": 10033,
+      "manifest_sha256": "81fde2af1b9c2d068bd740bcb45aea99c4b5d088185ee524742d635eb9dd363d",
+      "dependencies": [
+        "@base-ui-components/react"
+      ],
+      "dev_dependencies": [
+        "tw-animate-css"
+      ],
+      "files": [
+        {
+          "registry_path": "registry/base-ui/scroll-area.tsx",
+          "local_path": "base/files/registry/base-ui/scroll-area.tsx",
+          "bytes": 7855,
+          "sha256": "ae0d023929ce0b55a4a12a68ba8914e0813dc35dc3579ab6a0c5e7c8bfaece90",
+          "matches_pinned_repository_after_newline_normalization": true,
+          "registry_newline_style": "CRLF"
+        },
+        {
+          "registry_path": "hooks/use-has-primary-touch.tsx",
+          "local_path": "base/files/hooks/use-has-primary-touch.tsx",
+          "bytes": 851,
+          "sha256": "a0f1e24a9971a3ab80d7de262b16e4f7f378cd0a5b56ed4a7b897a40a965d288",
+          "matches_pinned_repository_after_newline_normalization": true,
+          "registry_newline_style": "CRLF"
+        }
+      ]
+    }
+  ],
+  "upstream_license_bytes": 1069,
+  "upstream_license_sha256": "9817ee93a5cabc420489ddf56c43408f2d96207d4398b48bf8a33e57175bacc2"
+}
