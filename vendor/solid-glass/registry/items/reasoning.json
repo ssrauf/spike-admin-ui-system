@@ -1,0 +1,18 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "reasoning",
+  "title": "Reasoning",
+  "description": "The model's thinking, folded away by default.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/ui/reasoning.tsx",
+      "content": "import { ChevronRight } from \"lucide-react\"\n\nimport { cn } from \"@/lib/utils\"\n\n/**\n * The model's thinking, folded away by default: it explains an answer but is\n * not the answer. While the turn is still thinking with no answer yet, the\n * header says so, so the wait does not look like nothing is happening.\n */\nfunction Reasoning({\n  children,\n  thinking = false,\n  label = \"Thought process\",\n  thinkingLabel = \"Thinking…\",\n  defaultOpen = false,\n  className,\n}: {\n  children: string\n  thinking?: boolean\n  label?: string\n  thinkingLabel?: string\n  defaultOpen?: boolean\n  className?: string\n}) {\n  return (\n    <details data-slot=\"reasoning\" open={defaultOpen || undefined} className={cn(\"group/reasoning\", className)}>\n      <summary className=\"flex w-fit cursor-pointer list-none items-center gap-1.5 text-[12.5px] text-muted-foreground transition-colors outline-none select-none hover:text-foreground focus-visible:text-foreground [&::-webkit-details-marker]:hidden\">\n        <span className={cn(thinking && \"status-shimmer\")}>{thinking ? thinkingLabel : label}</span>\n        <ChevronRight className=\"size-3.5 transition-transform group-open/reasoning:rotate-90\" />\n      </summary>\n      <p className=\"mt-2 border-l-2 border-border pl-3 text-[13px] leading-relaxed whitespace-pre-wrap text-muted-foreground\">\n        {children}\n      </p>\n    </details>\n  )\n}\n\nexport { Reasoning }\n",
+      "type": "registry:ui"
+    }
+  ],
+  "type": "registry:ui"
+}

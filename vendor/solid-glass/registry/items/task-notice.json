@@ -1,0 +1,16 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "task-notice",
+  "title": "Task Notice",
+  "description": "News of something ending behind the conversation: a dot for how it went, a line for what it was.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/ui/task-notice.tsx",
+      "content": "import { cn } from \"@/lib/utils\"\n\nexport type Notice = {\n  id: string\n  /** What ended, in a few words. */\n  title: string\n  status: \"completed\" | \"failed\" | \"stopped\"\n  /** Said after the title, fainter: how long it ran, say. */\n  note?: string\n}\n\n/**\n * News of something ending behind the conversation — a background command,\n * a subagent, a schedule coming due. It is set in the grey of the lines that\n * say what the agent did, with a dot for how it went, because that is what it\n * is: the reason the agent is about to speak. It is not something the user\n * said, and not an announcement across the thread.\n *\n * Hue means finished or stopped; nothing here moves.\n */\nfunction TaskNotice({ notices, className }: { notices: Notice[]; className?: string }) {\n  if (!notices.length) return null\n  return (\n    <div data-slot=\"task-notice\" className={cn(\"flex flex-col gap-1\", className)}>\n      {notices.map((notice) => (\n        <div key={notice.id} className=\"flex max-w-full items-center gap-2 text-[12.5px] text-muted-foreground\">\n          <span\n            aria-hidden=\"true\"\n            className={cn(\n              \"size-1.5 shrink-0 rounded-full\",\n              notice.status === \"completed\"\n                ? \"bg-emerald-500/80\"\n                : notice.status === \"failed\"\n                  ? \"bg-destructive\"\n                  : \"bg-muted-foreground/60\"\n            )}\n          />\n          <span className=\"truncate\">\n            {notice.title}\n            {notice.note && <span className=\"text-muted-foreground/70\"> · {notice.note}</span>}\n          </span>\n        </div>\n      ))}\n    </div>\n  )\n}\n\nexport { TaskNotice }\n",
+      "type": "registry:ui"
+    }
+  ],
+  "type": "registry:ui"
+}

@@ -59,6 +59,8 @@ The Svelte-only `@sveltecraft/annotate@0.0.2` package is preserved separately fr
 
 The free Snapcn registry is preserved as 63 separate Remotion component files plus its 3 shared UI entries in [`vendor/snapcn/`](vendor/snapcn/CATALOG.md), with a category catalog and MIT attribution.
 
+The Solid Glass stylesheet, 12 agent components, workspace block, and separate Base Nova source references are organized under [`vendor/solid-glass/`](vendor/solid-glass/CATALOG.md), with their MIT license notices.
+
 ## Quick start
 
 ```bash

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dot-loader",
+  "title": "Dot Loader",
+  "description": "Three dots flashing in turn: the smallest sign that something is still running.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/ui/dot-loader.tsx",
+      "content": "import { cn } from \"@/lib/utils\"\n\n/**\n * Three dots flashing in sequence. The only thing in the UI that says \"still\n * running\" — status colour is reserved for runs that have stopped.\n */\nexport function DotLoader({\n  className,\n  dotClassName,\n}: {\n  className?: string\n  dotClassName?: string\n}) {\n  return (\n    <span className={cn(\"flex items-center gap-[2px]\", className)}>\n      {[0, 1, 2].map((index) => (\n        <span\n          key={index}\n          style={{ animationDelay: index * 160 + \"ms\" }}\n          className={cn(\n            \"size-[3px] animate-dot-flash rounded-full bg-status-running\",\n            dotClassName\n          )}\n        />\n      ))}\n    </span>\n  )\n}\n",
+      "type": "registry:ui"
+    }
+  ],
+  "type": "registry:ui"
+}
