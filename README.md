@@ -53,6 +53,8 @@ The mindmapcn registry component is preserved in its own module at [`src/modules
 
 The full TailwindAdmin React free dashboard source is preserved separately under [`vendor/tailwind-admin/`](vendor/tailwind-admin/ATTRIBUTION.md); it remains a standalone Vite project.
 
+The single-file Liquid Glass WebGL2 component is retained from its shadcn registry in [`src/modules/liquid-glass/`](src/modules/liquid-glass/README.md), with its registry snapshot and MIT notice.
+
 ## Quick start
 
 ```bash
