@@ -23,7 +23,7 @@ It is a guide and a code base to copy from, not a hosted product.
 |---|---|
 | **Reference** | 158 screenshots in [`reference/screenshots/`](reference/screenshots) (lossless WebP), each mapped to the code that rebuilds it in [`docs/SCREENSHOT_INDEX.md`](docs/SCREENSHOT_INDEX.md) |
 | **Pages** | 108 routes in 20 feature modules: [`docs/ROUTES.md`](docs/ROUTES.md) |
-| **Components** | 214 Spike/Materialm UI component files: [`docs/COMPONENT_INDEX.md`](docs/COMPONENT_INDEX.md), plus the 26 source-pulled Hugeicons Animated icons and 14 `shadcn-animated` registry components (with two separate support primitives) |
+| **Components** | 214 Spike/Materialm UI component files: [`docs/COMPONENT_INDEX.md`](docs/COMPONENT_INDEX.md), plus 26 Hugeicons Animated icons, 14 `shadcn-animated` registry components, and 49 Kumo npm component entrypoints |
 | **Theme** | Measured colour, type, radius, shadow and layout tokens: [`docs/THEME_TOKENS.md`](docs/THEME_TOKENS.md) |
 | **Extra components** | Components added beyond the screenshots, each named and documented: **ThemeRevealToggle** (animated light/dark mode switch with a blob page reveal), see [`docs/COMPONENTS.md`](docs/COMPONENTS.md#extra-components-not-in-the-reference-screenshots) |
 | **Customizer** | Every Settings option and how to add more: [`docs/CUSTOMIZER.md`](docs/CUSTOMIZER.md) |
@@ -62,6 +62,8 @@ The free Snapcn registry is preserved as 63 separate Remotion component files pl
 The Solid Glass stylesheet, 12 agent components, workspace block, and separate Base Nova source references are organized under [`vendor/solid-glass/`](vendor/solid-glass/CATALOG.md), with their MIT license notices.
 
 The **shadcn-animated** npm source is preserved as 14 separate registry components plus two support primitives, the upstream registry and shared utility, under [`vendor/shadcn-animated/`](vendor/shadcn-animated/CATALOG.md). Its individual files remain unchanged and MIT attribution is recorded. Tailwind/shadcn dependencies are not installed into the host MUI app; see the [module guide](src/modules/shadcn-animated/README.md).
+
+The official **Cloudflare Kumo** v2.19.1 source package and published npm archive are preserved separately under [`vendor/cloudflare-kumo/`](vendor/cloudflare-kumo/CATALOG.md). Its 49 granular component entrypoints, generated Base UI re-exports, and three CLI blocks are kept as distinct source categories. The [use-case guide](vendor/cloudflare-kumo/USE_CASES.md) gives ecommerce and portfolio scenarios for every entrypoint; the group remains isolated from the host MUI app.
 
 ## Quick start
 
