@@ -51,6 +51,8 @@ The guide-listed **26 Hugeicons Animated** icons have been pulled from the publi
 
 The mindmapcn registry component is preserved in its own module at [`src/modules/mindmapcn/`](src/modules/mindmapcn/README.md). It is upstream's single-file package, not rewritten or split. Its MIT attribution, registry snapshot and compatibility note are in [`vendor/mindmapcn/`](vendor/mindmapcn/ATTRIBUTION.md).
 
+The full TailwindAdmin React free dashboard source is preserved separately under [`vendor/tailwind-admin/`](vendor/tailwind-admin/ATTRIBUTION.md); it remains a standalone Vite project.
+
 ## Quick start
 
 ```bash
