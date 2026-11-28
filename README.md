@@ -75,6 +75,8 @@ The complete **Cooked-folio** developer-portfolio project is preserved as an exa
 
 The complete **shadcn-components-blocks** project snapshot is preserved separately under [`vendor/shadcn-components-blocks/`](vendor/shadcn-components-blocks/CATALOG.md): 46 supplied categories and 105 example pages, plus one upstream-only Toggle example. It is not integrated into the host MUI app. The supplied registry host was unavailable during review, and no upstream license was found, so this is a private source reference—not verified open source or cleared for redistribution. See its [use cases](vendor/shadcn-components-blocks/USE_CASES.md), [dependencies](vendor/shadcn-components-blocks/DEPENDENCIES.md), and [attribution notes](vendor/shadcn-components-blocks/ATTRIBUTION.md).
 
+The complete **Crenspire Glass UI** source project is preserved under [`vendor/glass-ui/`](vendor/glass-ui/CATALOG.md), including 49 separate liquid-glass components, the shared engine, and 51 registry JSON files that were checked byte-for-byte against the live registry. It remains isolated from the host MUI app. The upstream README claims MIT, but the pinned repo contains no LICENSE file or package license field; see the [attribution note](vendor/glass-ui/ATTRIBUTION.md) before use beyond private reference. [Per-component use cases](vendor/glass-ui/USE_CASES.md), [dependencies](vendor/glass-ui/DEPENDENCIES.md), and [registry verification](vendor/glass-ui/REGISTRY_VERIFICATION.md) are documented.
+
 ## Quick start
 
 ```bash
