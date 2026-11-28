@@ -208,6 +208,8 @@ in the `extras` module (`src/modules/extras/`).
 
 **Cooked-folio** is a complete MIT-licensed Next.js 14/React 18/Tailwind portfolio project, not an individual component or a port into this app. Its exact pinned upstream tree is under [`vendor/cooked-folio/upstream-source/`](../vendor/cooked-folio/upstream-source/); it is not wired into the host MUI app. Review its [catalog](../vendor/cooked-folio/CATALOG.md), [attribution](../vendor/cooked-folio/ATTRIBUTION.md), [dependency and environment notes](../vendor/cooked-folio/DEPENDENCIES.md), and [use cases](../vendor/cooked-folio/USE_CASES.md) before using it.
 
+**shadcn-components-blocks** is preserved as an exact 290-entry upstream Next.js/React/Tailwind source snapshot in [`vendor/shadcn-components-blocks/upstream-source/`](../vendor/shadcn-components-blocks/upstream-source/). It contains the 46 user-listed categories and 105 example pages, plus a separate upstream-only Toggle example. The source remains isolated from the host MUI app; the supplied registry host was unavailable and no upstream license was found. See its [catalog](../vendor/shadcn-components-blocks/CATALOG.md), [per-category use cases](../vendor/shadcn-components-blocks/USE_CASES.md), [dependencies](../vendor/shadcn-components-blocks/DEPENDENCIES.md), and [attribution](../vendor/shadcn-components-blocks/ATTRIBUTION.md).
+
 Rule for every new extra component: give it a clear name, put it in its own folder with a README (purpose, effect,
-customising table), export it from the group's `index.ts`, add a demo page under `src/modules/extras/`, list it here,
+customising table); export it from the group's `index.ts`, add a demo page under `src/modules/extras/`, list it here,
 then run `npm run docs`.

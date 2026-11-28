@@ -73,6 +73,8 @@ The two **Lina Adaptive ScrollArea** variants—Radix and Base UI—are preserve
 
 The complete **Cooked-folio** developer-portfolio project is preserved as an exact 94-file upstream snapshot in [`vendor/cooked-folio/`](vendor/cooked-folio/CATALOG.md). It is an independent MIT-licensed Next.js/Tailwind app, not a component port or part of the host MUI build; see its [attribution](vendor/cooked-folio/ATTRIBUTION.md), [dependencies and environment requirements](vendor/cooked-folio/DEPENDENCIES.md), and [use cases](vendor/cooked-folio/USE_CASES.md).
 
+The complete **shadcn-components-blocks** project snapshot is preserved separately under [`vendor/shadcn-components-blocks/`](vendor/shadcn-components-blocks/CATALOG.md): 46 supplied categories and 105 example pages, plus one upstream-only Toggle example. It is not integrated into the host MUI app. The supplied registry host was unavailable during review, and no upstream license was found, so this is a private source reference—not verified open source or cleared for redistribution. See its [use cases](vendor/shadcn-components-blocks/USE_CASES.md), [dependencies](vendor/shadcn-components-blocks/DEPENDENCIES.md), and [attribution notes](vendor/shadcn-components-blocks/ATTRIBUTION.md).
+
 ## Quick start
 
 ```bash
