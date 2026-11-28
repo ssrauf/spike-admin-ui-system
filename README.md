@@ -77,6 +77,8 @@ The complete **shadcn-components-blocks** project snapshot is preserved separate
 
 The complete **Crenspire Glass UI** source project is preserved under [`vendor/glass-ui/`](vendor/glass-ui/CATALOG.md), including 49 separate liquid-glass components, the shared engine, and 51 registry JSON files that were checked byte-for-byte against the live registry. It remains isolated from the host MUI app. The upstream README claims MIT, but the pinned repo contains no LICENSE file or package license field; see the [attribution note](vendor/glass-ui/ATTRIBUTION.md) before use beyond private reference. [Per-component use cases](vendor/glass-ui/USE_CASES.md), [dependencies](vendor/glass-ui/DEPENDENCIES.md), and [registry verification](vendor/glass-ui/REGISTRY_VERIFICATION.md) are documented.
 
+The full **captions.events** real-time captioning app is preserved separately under [`vendor/captions-events/`](vendor/captions-events/CATALOG.md), including its Next.js UI, Supabase migrations, OAuth configuration guide, and blank environment template. It is not integrated into the host MUI app. Its repository is public, but no license file or package license field was found, so redistribution rights are unverified. The Supabase migrations allow public reads of event and caption rows; review the [data-access and setup notes](vendor/captions-events/DEPENDENCIES.md), [use cases](vendor/captions-events/USE_CASES.md), and [attribution](vendor/captions-events/ATTRIBUTION.md) before using real event data.
+
 ## Quick start
 
 ```bash
