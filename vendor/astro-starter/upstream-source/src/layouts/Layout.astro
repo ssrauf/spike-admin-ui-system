@@ -1,0 +1,161 @@
+---
+import { APP_ENV, SITE_URL } from "astro:env/server";
+import { SEO } from "astro-seo";
+
+interface Props {
+  title?: string;
+  description?: string;
+  noindex?: boolean;
+}
+
+// Site identity: replace these when adopting the starter.
+const DEFAULT_TITLE = "Astro Starter";
+const DEFAULT_DESCRIPTION =
+  "SEO-optimized Astro starter with typed env config, sitemap and social cards.";
+const AUTHOR = "Ali Piry";
+const TWITTER_HANDLE = "@alipiry";
+
+const siteUrl = SITE_URL;
+const {
+  title,
+  description = DEFAULT_DESCRIPTION,
+  noindex = false,
+} = Astro.props;
+
+const allowIndexing = APP_ENV === "production" && !noindex;
+const robotsContent = allowIndexing ? "index, follow" : "noindex, nofollow";
+
+const isIndexPage = Astro.url.pathname === "/";
+
+const pageTitle = isIndexPage ? DEFAULT_TITLE : title || DEFAULT_TITLE;
+const titleTemplate = isIndexPage ? "%s" : `%s | ${DEFAULT_TITLE}`;
+const canonicalUrl = new URL(Astro.url.pathname, siteUrl).toString();
+
+// "<" escaped so a title containing "</script>" cannot break out of the tag.
+const jsonLd = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: DEFAULT_TITLE,
+  url: siteUrl,
+}).replace(/</g, "\\u003c");
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <SEO
+      title={pageTitle}
+      titleDefault={DEFAULT_TITLE}
+      titleTemplate={titleTemplate}
+      description={description}
+      canonical={canonicalUrl}
+      noindex={!allowIndexing}
+      nofollow={!allowIndexing}
+      openGraph={{
+        basic: {
+          title: pageTitle,
+          type: "website",
+          image: `${siteUrl}/og.png`,
+          url: canonicalUrl,
+        },
+        image: {
+          alt: DEFAULT_TITLE,
+          width: 1600,
+          height: 800,
+          type: "image/png",
+        },
+        optional: {
+          description,
+          siteName: DEFAULT_TITLE,
+          locale: "en_US",
+        },
+      }}
+      twitter={{
+        card: "summary_large_image",
+        site: TWITTER_HANDLE,
+        creator: TWITTER_HANDLE,
+        title: pageTitle,
+        description,
+        image: `${siteUrl}/og.png`,
+        imageAlt: DEFAULT_TITLE,
+      }}
+      extend={{
+        meta: [
+          { name: "author", content: AUTHOR },
+          {
+            name: "keywords",
+            content:
+              "astro, web development, javascript, typescript, modern web",
+          },
+          { name: "googlebot", content: robotsContent },
+          { name: "theme-color", content: "#000000" },
+          { name: "msapplication-TileColor", content: "#000000" },
+        ],
+        link: [
+          {
+            rel: "apple-touch-icon",
+            sizes: "180x180",
+            href: "/apple-touch-icon.png",
+          },
+          {
+            rel: "icon",
+            type: "image/svg+xml",
+            href: "/favicon.svg",
+          },
+          {
+            rel: "icon",
+            type: "image/png",
+            sizes: "32x32",
+            href: "/favicon-32x32.png",
+          },
+          {
+            rel: "icon",
+            type: "image/png",
+            sizes: "16x16",
+            href: "/favicon-16x16.png",
+          },
+          {
+            rel: "icon",
+            type: "image/x-icon",
+            href: "/favicon.ico",
+          },
+          { rel: "manifest", href: "/site.webmanifest" },
+        ],
+      }}
+    />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <script type="application/ld+json" set:html={jsonLd} />
+  </head>
+  <body>
+    <!-- Target: give your page's <main> id="main". -->
+    <a class="skip-link" href="#main">
+      Skip to content
+    </a>
+    <slot />
+  </body>
+</html>
+
+<style>
+  html,
+  body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .skip-link {
+    position: absolute;
+    left: 0.5rem;
+    top: -4rem;
+    padding: 0.5rem 1rem;
+    background: #fff;
+    color: #000;
+    z-index: 10;
+  }
+
+  .skip-link:focus {
+    top: 0.5rem;
+  }
+</style>

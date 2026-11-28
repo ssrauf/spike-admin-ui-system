@@ -1,0 +1,14 @@
+# Ignore artifacts:
+dist
+.astro
+.claude
+
+# Standard
+**/.git
+**/.svn
+**/.hg
+**/node_modules
+
+# lockfiles
+pnpm-lock.yaml
+yarn.lock

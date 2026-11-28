@@ -79,6 +79,8 @@ The complete **Crenspire Glass UI** source project is preserved under [`vendor/g
 
 The full **captions.events** real-time captioning app is preserved separately under [`vendor/captions-events/`](vendor/captions-events/CATALOG.md), including its Next.js UI, Supabase migrations, OAuth configuration guide, and blank environment template. It is not integrated into the host MUI app. Its repository is public, but no license file or package license field was found, so redistribution rights are unverified. The Supabase migrations allow public reads of event and caption rows; review the [data-access and setup notes](vendor/captions-events/DEPENDENCIES.md), [use cases](vendor/captions-events/USE_CASES.md), and [attribution](vendor/captions-events/ATTRIBUTION.md) before using real event data.
 
+The complete **Astro Starter** template is preserved as a separate 40-file project at [`vendor/astro-starter/`](vendor/astro-starter/CATALOG.md). Its MIT license, SEO layout, icon assets, GitHub quality/build workflows, and Husky hooks are retained unchanged; its [catalog](vendor/astro-starter/CATALOG.md), [portfolio/blog/marketing/documentation use cases](vendor/astro-starter/USE_CASES.md), [dependency and Node/pnpm requirements](vendor/astro-starter/DEPENDENCIES.md), and [attribution](vendor/astro-starter/ATTRIBUTION.md) are documented. Do not install it inside the vendor folder because its prepare script can configure Git hooks; clone it into a separate working directory.
+
 ## Quick start
 
 ```bash
